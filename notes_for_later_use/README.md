@@ -14,7 +14,7 @@ flowchart LR
     E4["S02E04 reminders (11)"] --> L4["Week 2, Lecture 4: A2A and multi-agent collaboration"]
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
-    E7["S03E02 reminders (12)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
+    E7["S03E02 reminders (13)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -146,3 +146,4 @@ Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environm
 | [2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md](2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md) | Review the change-visualization tools on 2027-01-13 | Check the show-me pilot, CodeRabbit Explain availability and repository activity | maturity, pilot, show-me, Playwright | 16 |
 | [2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md](2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md) | Choose my lenses and read the code-graph tools | Decide the graph, the lenses and the coverage script; read tools before any install | knowledge graph, lens, code graph | 17 |
 | [2026-12-13-build-my-first-lab-s03e02-note-18.md](2026-12-13-build-my-first-lab-s03e02-note-18.md) | Build my first lab | Pick one hand-judged behaviour, build a small lab, decide what moves into an eval | lab, scenarios, checks, artifacts | 18 |
+| [2026-12-13-try-split-and-merge-context-exploration-s03e02-note-19.md](2026-12-13-try-split-and-merge-context-exploration-s03e02-note-19.md) | Try split-and-merge context exploration | Run the six-step exploration on one question and compare with one prompt | tree of thoughts, subagents, merge | 19 |
