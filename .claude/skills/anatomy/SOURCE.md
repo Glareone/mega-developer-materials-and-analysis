@@ -14,4 +14,4 @@ Page: https://skills.wheresryan.sh/anatomy
 
 ## Status
 
-Under review, not installed, not enabled. It sits outside `.claude/skills/` so no agent loads it. It would run `node` and headless Chrome if installed. Review note: `Week3_Lecture_2_SDLC_Development_Environment/11_Anatomy_Skill_Draws_An_Idea_As_A_Working_Machine_At_A_High_Cost.md`.
+Enabled as a project skill since 2026-12-13, scripts not reviewed. Without `kit/`, `scripts/` and `references/` it cannot build a figure, and its build and capture steps would run `node` and headless Chrome. Review note: `Week3_Lecture_2_SDLC_Development_Environment/11_Anatomy_Skill_Draws_An_Idea_As_A_Working_Machine_At_A_High_Cost.md`.

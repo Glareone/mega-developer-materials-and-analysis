@@ -88,5 +88,5 @@ My view: I would use it for one or two figures I present, not for notes. It does
 
 ## Sources
 
-- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), my copy in `.agents/skills-under-review/anatomy/`
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), my copy in `.claude/skills/anatomy/`
 - Section 4 is my own reasoning.

@@ -32,6 +32,7 @@ reviews:
     # vendored third-party skills (see SOURCE.md and LICENSE files inside)
     - "!.claude/skills/explainer/**"
     - "!.claude/skills/knowledge/**"
+    - "!.claude/skills/anatomy/**"
     - "!**/img/**"
 
   path_instructions:
