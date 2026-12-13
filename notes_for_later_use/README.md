@@ -14,7 +14,7 @@ flowchart LR
     E4["S02E04 reminders (11)"] --> L4["Week 2, Lecture 4: A2A and multi-agent collaboration"]
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
-    E7["S03E02 reminders (4)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
+    E7["S03E02 reminders (7)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -138,3 +138,6 @@ Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environm
 | [2026-12-13-review-coderabbit-checks-for-description-evidence-risk-s03e02-note-07.md](2026-12-13-review-coderabbit-checks-for-description-evidence-risk-s03e02-note-07.md) | Review the CodeRabbit checks | Try the warning-mode checks for description, evidence and door label on past PRs, then raise the trusted ones | CodeRabbit, custom check, merge risk, door, evidence | 07 |
 | [2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md](2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md) | Try grill-with-docs on a real plan | Read the tweet, install with my yes, run it on one fuzzy plan and decide: adopt, adapt or drop | grill-with-docs, interview, glossary, ADR | 08 |
 | [2026-12-13-organize-my-principles-of-work-s03e02-note-09.md](2026-12-13-organize-my-principles-of-work-s03e02-note-09.md) | Organize my principles of work | Pick a short list of names, decide where they live, give each a when-to-open line and an enforcer | principles, pstack, AI Working Guide, steering | 09 |
+| [2026-12-13-review-anatomy-skill-copy-s03e02-note-11.md](2026-12-13-review-anatomy-skill-copy-s03e02-note-11.md) | Review the anatomy skill copy | Read the omitted scripts and decide on install | anatomy, skill review, SVG | 11 |
+| [2026-12-13-try-show-me-for-design-and-pr-outlines-s03e02-note-12.md](2026-12-13-try-show-me-for-design-and-pr-outlines-s03e02-note-12.md) | Try show-me for design and PR outlines | Read the tweet, try it on a design talk and a PR outline | show-me, visual-pr, Mermaid | 12 |
+| [2026-12-13-try-an-interactive-review-page-for-a-change-s03e02-note-13.md](2026-12-13-try-an-interactive-review-page-for-a-change-s03e02-note-13.md) | Try an interactive review page for a change | Test on one small change: cost, PR use, hosting | review page, visual diff, presenting | 13 |
