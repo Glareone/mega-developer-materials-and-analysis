@@ -6,3 +6,4 @@ Copy [template.md](template.md) for each scope and add it to the table. Enforcem
 
 | Guide | Scope | Status |
 |---|---|---|
+| [course-knowledge-base.md](course-knowledge-base.md) | Agents working in the course knowledge base | draft |

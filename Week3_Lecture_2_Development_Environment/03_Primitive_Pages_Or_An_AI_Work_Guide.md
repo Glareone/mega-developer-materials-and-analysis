@@ -2,7 +2,7 @@
 
 > I use both. A primitive page is one small rule the agent opens when the task touches it. My AI Work Guide is the book of standard operating procedures, as in a bank: the risks, the guardrails that keep the AI system under human control, who owns what, how to ask, and whom to ask. Rules that must always apply stay in AGENTS.md, and enforcement stays in permissions.
 
-Related: [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [Week 3, L1: 03 Act, ask or advise](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) · [Lecture 5: 14 Four risks](../Lecture_5_Workflows_not_tool_sets/14_Four_Risks_Before_The_First_Run.md)
+Related: [04 Evidence before done](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [my template](../docs/ai_working_guide/template.md) and [first guide](../docs/ai_working_guide/course-knowledge-base.md) · [Week 3, L1: 03 Act, ask or advise](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) · [Lecture 5: 14 Four risks](../Lecture_5_Workflows_not_tool_sets/14_Four_Risks_Before_The_First_Run.md)
 
 Source: the lecturer's slide "A small map. The rest is one hop away." (his `docs/principles/` pages), my own description of my AI Work Guide, and the pages in Sources. I have not re-read the guide for this note. Checked 2026-12-13.
 

@@ -11,9 +11,14 @@ Started: 2026-12-13. Folder: `Week3_Lecture_2_Development_Environment/`. Sources
 - **02 AGENTS.md is a map, and I limit its content, not its line count** (2026-12-13) — the lecturer's 20-line CI cap compared with Claude Code (under 200 lines), Codex (32 KiB), agents.md and the ETH Zurich study. Claude Code and Codex docs and the arXiv abstract read; HumanLayer from a search summary.
 - **01 ADRs keep the why in the repo** (2026-12-13) — docs layout, the lecturer's template against MADR 4.0.0 and mine, what I changed and why. MADR, Nygard, Fowler and Azure pages read; Red Hat from a search summary.
 - **03 Primitive pages or an AI Work Guide** (2026-12-13) — two shapes for agent guidance, a comparison, a placement table and a decision diagram. Claude Code skills and memory docs read in part. The guide itself is described from my own account and not re-read.
+- **04 "Done" is a claim until the agent shows evidence** (2026-12-13) — three layers (self-check, independent check, gate), false-success studies, Claude Code best practices, Playwright artifacts and Test Agents via Context7, evidence per kind of change, branch protection as the gate. arXiv abstracts read. A search summary gave different false-success rates from the abstract, so the abstract numbers are used.
+- **05 Enforcement has levels, and text is the weakest** (2026-12-13) — six levels (text, permissions, hooks, sandbox, token scope, repository rules), the `.env` setup placed on the ladder, PR creation moved down in five steps with `gh`, the SDLC view. Claude Code permissions and hooks docs read in part; `gh` manual and GitHub docs through Context7; the Copilot agent claims from a search summary.
+- **AI Working Guide, template and first guide** (2026-12-13) — `docs/ai_working_guide/template.md` (header, what agents can use, risks R1 to R4, responsible persons, R1/R2, R3, R4, decision log) and `course-knowledge-base.md`, the guide for this repository, status draft. Built from `AGENTS.md`, the skill `SOURCE.md` pins and my R1 to R4 split.
 - **Docs scaffold and `write-adr` skill** (2026-12-13) — `docs/` with `architecture/`, `runbooks/`, `decisions/` and a template based on MADR 4.0.0 (date-prefixed names, FR/NFR, consequences, decision log). The skills `knowledge`, `explainer`, `review-loop` moved to `.claude/skills/`, links updated.
 
 ### Gaps
+
+- The PR-shape note (what a PR contains, how others shape agent PRs) waits for the lecturer's screenshot, which my session cannot read from the Desktop.
 
 - Note 03 needs the real content of the AI Work Guide (R1 to R4, guardrails, shared responsibilities, how to ask, whom to confirm) to replace the comparison drawn from my description.
 - The S03E02 lesson text and transcript were not read.
