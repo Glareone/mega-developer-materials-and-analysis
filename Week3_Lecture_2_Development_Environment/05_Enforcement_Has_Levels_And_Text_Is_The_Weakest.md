@@ -2,7 +2,7 @@
 
 > A rule in AGENTS.md or a skill only guides. I count how many layers between the agent and the action are out of the agent's reach. For PR creation I move the control down one level at a time: text, agent permissions, hooks, sandbox, the token, then repository rules.
 
-Related: [03 Primitive pages or an AI Work Guide](03_Primitive_Pages_Or_An_AI_Work_Guide.md) · [04 "Done" is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [Week 3, L1: 03 Act, ask or advise](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) · [my AI Working Guide](../docs/ai_working_guide/course-knowledge-base.md)
+Related: [06 PR template and doors](06_PR_Template_Door_Decides_What_The_PR_Must_Show.md) · [03 Primitive pages or an AI Work Guide](03_Primitive_Pages_Or_An_AI_Work_Guide.md) · [04 "Done" is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [Week 3, L1: 03 Act, ask or advise](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) · [my AI Working Guide](../docs/ai_working_guide/course-knowledge-base.md)
 
 Source: the Claude Code permissions and hooks docs, the GitHub CLI manual and GitHub docs through Context7. Checked 2026-12-13.
 
