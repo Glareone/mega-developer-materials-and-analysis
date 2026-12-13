@@ -2,7 +2,7 @@
 
 > A lab is a small place, a single HTML file, an app or a module, where I run a scenario, see the result, and leave records the coding agent can read. It shortens the loop because nothing is rebuilt or set up by hand. It is the one form in this lecture where I experience the behaviour, not a picture of it.
 
-Related: [14 Five tools compared](14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md) · [04 Done is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [13 Interactive review page](13_An_Interactive_Review_Page_Lets_The_Human_Judge_A_Change_Before_It_Is_Built.md) · [03 Primitive pages or an AI Work Guide](03_Primitive_Pages_Or_An_AI_Work_Guide.md) · [W2 L5 17 An eval](../Week2_Lecture_5_Agent_Reliability/17_An_Eval_Is_Target_Dataset_Cases_Scorer_And_Result_And_A_Good_One_Measures_A_Whole_Category_So_A_Score_Predicts_Cases_I_Have_Not_Written.md) · [W2 L5 14 Replay](../Week2_Lecture_5_Agent_Reliability/14_Replay_Is_Evidence_Only_As_A_Controlled_Experiment_One_Changed_Thing_A_Placebo_Edit_Stubbed_Tools_And_Counts_And_A_Confirmed_Fix_Becomes_A_Regression_Case.md)
+Related: [21 Agent verifies, Browserbase, Agent Computer](21_Agent_Verifies_Browserbase_AgentComputer.md) · [14 Five tools compared](14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md) · [04 Done is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [13 Interactive review page](13_An_Interactive_Review_Page_Lets_The_Human_Judge_A_Change_Before_It_Is_Built.md) · [03 Primitive pages or an AI Work Guide](03_Primitive_Pages_Or_An_AI_Work_Guide.md) · [W2 L5 17 An eval](../Week2_Lecture_5_Agent_Reliability/17_An_Eval_Is_Target_Dataset_Cases_Scorer_And_Result_And_A_Good_One_Measures_A_Whole_Category_So_A_Score_Predicts_Cases_I_Have_Not_Written.md) · [W2 L5 14 Replay](../Week2_Lecture_5_Agent_Reliability/14_Replay_Is_Evidence_Only_As_A_Controlled_Experiment_One_Changed_Thing_A_Placebo_Edit_Stubbed_Tools_And_Counts_And_A_Confirmed_Fix_Becomes_A_Regression_Case.md)
 
 Source: the lecture's description of a lab and its figure, OpenAI's harness engineering post and Anthropic's "Building effective agents", both read on 2026-12-13. I built and ran nothing.
 
@@ -46,7 +46,7 @@ flowchart LR
 
 | What makes a loop slow | What a lab does | Source of the idea |
 |---|---|---|
-| Starting the app and its state for every try | Runs one scenario with no setup | OpenAI made the app bootable per git worktree, so Codex drove one instance per change |
+| Starting the app and its state for every try | Runs one scenario with no setup | OpenAI made the app bootable per git worktree, so Codex drove one instance per change. Hosted browsers and machines for this: [note 21](21_Agent_Verifies_Browserbase_AgentComputer.md) |
 | Building the case by hand | Scenarios are data, and "run all" crosses them | My proposal |
 | Judging by eye | Checks give pass or fail | Claude Code asks for a pass-or-fail check ([note 04](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md)) |
 | The agent cannot see the result | A run record with fixed fields | Anthropic: agents need "ground truth" from the environment at each step |

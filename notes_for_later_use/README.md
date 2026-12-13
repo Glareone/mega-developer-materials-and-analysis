@@ -14,7 +14,7 @@ flowchart LR
     E4["S02E04 reminders (11)"] --> L4["Week 2, Lecture 4: A2A and multi-agent collaboration"]
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
-    E7["S03E02 reminders (13)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
+    E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -147,3 +147,6 @@ Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environm
 | [2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md](2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md) | Choose my lenses and read the code-graph tools | Decide the graph, the lenses and the coverage script; read tools before any install | knowledge graph, lens, code graph | 17 |
 | [2026-12-13-build-my-first-lab-s03e02-note-18.md](2026-12-13-build-my-first-lab-s03e02-note-18.md) | Build my first lab | Pick one hand-judged behaviour, build a small lab, decide what moves into an eval | lab, scenarios, checks, artifacts | 18 |
 | [2026-12-13-try-split-and-merge-context-exploration-s03e02-note-19.md](2026-12-13-try-split-and-merge-context-exploration-s03e02-note-19.md) | Try split-and-merge context exploration | Run the six-step exploration on one question and compare with one prompt | tree of thoughts, subagents, merge | 19 |
+| [2026-12-13-prototype-a-tree-controller-in-langgraph-s03e02-note-20.md](2026-12-13-prototype-a-tree-controller-in-langgraph-s03e02-note-20.md) | Prototype a tree controller in LangGraph, and test arena and swarm | Compare one attempt, arena, swarm partition, swarm race and my controller on one design choice and one coverage question | LangGraph, tree of thoughts, controller | 20 |
+| [2026-12-13-trial-cloud-browser-and-cloud-computer-against-playwright-s03e02-note-21.md](2026-12-13-trial-cloud-browser-and-cloud-computer-against-playwright-s03e02-note-21.md) | Trial a cloud browser and a cloud computer against Playwright | Run one trusted spec locally, on Browserbase and on Agent Computer, and compare | Playwright, Browserbase, Agent Computer | 21 |
+| [2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md](2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md) | Shared method for experiments on reasoning patterns and verification | The method the three experiments share: scoring, cost, controls and a stop rule | experiments, tree of thoughts, verification | 19, 20, 21 |
