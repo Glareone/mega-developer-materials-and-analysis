@@ -14,7 +14,7 @@ flowchart LR
     E4["S02E04 reminders (11)"] --> L4["Week 2, Lecture 4: A2A and multi-agent collaboration"]
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
-    E7["S03E02 reminders (3)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
+    E7["S03E02 reminders (4)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -137,3 +137,4 @@ Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environm
 | [2026-12-13-add-product-context-beyond-the-code-s03e02-note-02.md](2026-12-13-add-product-context-beyond-the-code-s03e02-note-02.md) | Add product context that the code cannot show | Decide where vision, progress and current work live, who keeps them current, and what the agent reads on demand | product context, vision, progress, AGENTS.md, knowledge base | 02 |
 | [2026-12-13-review-coderabbit-checks-for-description-evidence-risk-s03e02-note-07.md](2026-12-13-review-coderabbit-checks-for-description-evidence-risk-s03e02-note-07.md) | Review the CodeRabbit checks | Try the warning-mode checks for description, evidence and door label on past PRs, then raise the trusted ones | CodeRabbit, custom check, merge risk, door, evidence | 07 |
 | [2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md](2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md) | Try grill-with-docs on a real plan | Read the tweet, install with my yes, run it on one fuzzy plan and decide: adopt, adapt or drop | grill-with-docs, interview, glossary, ADR | 08 |
+| [2026-12-13-organize-my-principles-of-work-s03e02-note-09.md](2026-12-13-organize-my-principles-of-work-s03e02-note-09.md) | Organize my principles of work | Pick a short list of names, decide where they live, give each a when-to-open line and an enforcer | principles, pstack, AI Working Guide, steering | 09 |

@@ -2,7 +2,7 @@
 
 > I keep decisions in `docs/decisions/` as short, dated, never-rewritten records. The lecturer's template is three sections and half a page. Mine adds requirements, a comparison and a decision log, and puts the effort into consequences.
 
-Related: [08 grill-with-docs](08_Grill_With_Docs_Interviews_The_Plan_And_Writes_The_Docs.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [my template](../docs/decisions/template.md) · [the `write-adr` skill](../.claude/skills/write-adr/SKILL.md) · [docs README](../docs/README.md)
+Related: [09 Principles and structure](09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [08 grill-with-docs](08_Grill_With_Docs_Interviews_The_Plan_And_Writes_The_Docs.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [my template](../docs/decisions/template.md) · [the `write-adr` skill](../.claude/skills/write-adr/SKILL.md) · [docs README](../docs/README.md)
 
 Source: the lecturer's slide "One template for every decision" (8/12, his repo `kentcdodds/kody`) and his decision-record figure, the MADR 4.0.0 release and template, and the pages in Sources. Checked 2026-12-13.
 
