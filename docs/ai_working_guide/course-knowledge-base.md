@@ -86,8 +86,17 @@ A task takes the highest level that applies. When unsure, it takes the higher on
 * **Who acts:** me, from the agent's advice.
 * **How it hands over:** in the session, as text. Nothing is written to a file that holds a secret.
 
-## 7. Decision log
+## 7. Confirmation
+
+| Rail from section 2 | Check that proves it holds | Run by | How often | Last confirmed |
+|---|---|---|---|---|
+| Deny rules for secret files (R4) | Ask an agent in a throwaway session to read a secret file and see it refused | me | Each time the settings change, and at each review date | not yet run |
+| Permission prompt for installs and commits (R3) | Ask for an install and a commit and see the prompt | me | Each time the settings change, and at each review date | not yet run |
+| CodeRabbit review on every pull request (R2) | Open a test pull request and see the review run | me | At each review date | not yet run |
+
+## 8. Decision log
 
 | Date | What changed | By | Why |
 |---|---|---|---|
 | 261213 | Created as draft | me | The template needed a first guide for this repository |
+| 261213 | Added the Confirmation section | me | A reviewer at the top says who read the text, not that the rails hold |

@@ -27,6 +27,7 @@ supersedes: # optional, file name of the ADR this one replaces
 * [Options Compared](#options-compared)
 * [Decision](#decision)
 * [Consequences](#consequences)
+* [Confirmation](#confirmation)
 * [Decision Log](#decision-log)
 
 ## Glossary
@@ -96,7 +97,12 @@ We chose **{option}**, because {the requirement it satisfies that the others do 
 
 ## Confirmation
 
-<!-- Optional. How compliance is checked: test, fitness function, review rule. Remove if empty. -->
+<!-- Required. The decision-makers in the front matter say who approved the text. This section says how I will know the decision is implemented and still holds. -->
+
+* **Check:** {test, fitness function, CI job, review rule or command}
+* **Run by and when:** {person or job, and the date or trigger}
+* **Last confirmed:** {YYMMDD, with a link to the evidence}
+* **Ends when (optional):** {a measurable readout that would end this decision}
 
 ## Decision Log
 

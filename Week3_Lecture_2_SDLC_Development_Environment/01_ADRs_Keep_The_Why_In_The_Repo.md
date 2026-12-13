@@ -2,9 +2,9 @@
 
 > I keep decisions in `docs/decisions/` as short, dated, never-rewritten records. The lecturer's template is three sections and half a page. Mine adds requirements, a comparison and a decision log, and puts the effort into consequences.
 
-Related: [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [my template](../docs/decisions/template.md) · [the `write-adr` skill](../.claude/skills/write-adr/SKILL.md) · [docs README](../docs/README.md)
+Related: [08 grill-with-docs](08_Grill_With_Docs_Interviews_The_Plan_And_Writes_The_Docs.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [my template](../docs/decisions/template.md) · [the `write-adr` skill](../.claude/skills/write-adr/SKILL.md) · [docs README](../docs/README.md)
 
-Source: the lecturer's slide "One template for every decision" (8/12, his repo `kentcdodds/kody`), the MADR 4.0.0 release and template, and the pages in Sources. Checked 2026-12-13.
+Source: the lecturer's slide "One template for every decision" (8/12, his repo `kentcdodds/kody`) and his decision-record figure, the MADR 4.0.0 release and template, and the pages in Sources. Checked 2026-12-13.
 
 ## Glossary
 
@@ -17,6 +17,8 @@ Source: the lecturer's slide "One template for every decision" (8/12, his repo `
 | Revisit-if | The concrete condition that reopens a decision | Trigger, review date | A calendar reminder |
 | Decision log | A table at the end of one ADR: date, what changed, by whom, why | Change history | Git history, which records every edit |
 | Runbook | Steps to operate or fix one thing | Playbook | An ADR, which explains why |
+| Exit criterion | A dated, measurable readout that ends a decision | Revisit trigger | A reminder to look again |
+| Declined record | An ADR that records something ruled out, so it is not proposed again | Rejected ADR | A superseded one |
 
 ## 1. The problem
 
@@ -54,6 +56,36 @@ flowchart TD
 | Consequences | What stays simple, what gets harder, revisit-if | Good and bad bullets | Better, worse, risks, follow-up, revisit-if |
 | When not to write | Stated | Not stated | Not stated yet |
 
+### The lecturer's second figure: what the agent no longer has to ask
+
+![The lecturer's decision-record figure](img/decision-record-what-the-agent-no-longer-asks.png)
+
+```mermaid
+flowchart LR
+    O["Owner explains<br/>a choice"] --> W["Agent writes<br/>the record"]
+    W --> R["Next agent reads it<br/>before coding"]
+    R --> C["Change fits, or a new record<br/>replaces the old one"]
+    C --> O
+    style W fill:#d44,stroke:#d44,color:#fff
+    style R fill:#d44,stroke:#d44,color:#fff
+```
+
+- **Important:** a `decisions/` folder with `0000-template`, numbered records (`no-...`, `declined-...`) and a `historical/` folder. The record has a header (number, title, status, date), Context, Decision "with paths to the code", Consequences (trade-offs, what it rules out, when to revisit) and a dashed, optional **Exit criterion**, "a measurable readout that ends it". The agent writes the record, and the next agent reads it before coding.
+- **Not important:** the red dots, the dotted corner.
+
+Each record part answers a question the agent would otherwise ask, and my template covers it unevenly:
+
+| The agent no longer asks | Record part | In my template |
+|---|---|---|
+| Was this already declined? | Status, title | Yes: status `rejected` |
+| Is this still in force? | Status | Yes: status and decision log |
+| Why is it like this? | Context | Yes: context and requirements |
+| What shape must stay? | Decision, with paths to the code | No field for paths to the code |
+| What must I leave alone? | Consequences: what it rules out | Partly: "what gets worse", no line for parts that look redundant but are deliberate |
+| When does this end? | Exit criterion | Partly: "when to revisit" is a trigger, not a measurable readout |
+
+The three gaps are my analysis of my template against the figure.
+
 ## 4. What I changed and why
 
 | Change | Reason | Backed by |
@@ -65,6 +97,7 @@ flowchart TD
 | Executive summary on top | The key points first, details later | Fowler: "inverted pyramid" |
 | Decision log | Updates stay visible without rewriting the decision | Azure: append-only |
 | ToC and glossary, optional | Only big ADRs need them | My own |
+| Confirmation, required | Decision-makers at the top say who approved the text on a date. They do not say the decision was implemented or still holds. Confirmation names the check, who runs it, when, and when it was last confirmed | MADR template: "how the implementation / compliance of the ADR can/will be confirmed", included in many ADRs |
 
 ## 5. Industry check
 
@@ -82,6 +115,7 @@ flowchart TD
 
 - Should the skill add the lecturer's two rules: write after the decision, and skip UI tweaks, library picks the code already shows, and "because a PR shipped"?
 - Should there be two tiers: the lecturer's three sections for small decisions, the full template for big ones?
+- Should my template get paths to the code in the decision, a line for deliberate-looking redundancy, and a measurable exit criterion beside the revisit trigger?
 
 ## Summary
 
@@ -97,6 +131,7 @@ Decisions live in the repo, one file each, dated and never rewritten. The conseq
 | 4 | Record the alternatives ruled out | **Agrees** | [Azure Well-Architected](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record) | 2026-12-13 |
 | 5 | Consequences feed later decisions | **Agrees** | [Nygard](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions) | 2026-12-13 |
 | 6 | Date prefix instead of a number | **Lecture-specific, my choice**. MADR names files with a number | [MADR](https://adr.github.io/madr) | 2026-12-13 |
+| 8 | A dated exit criterion, paths to the code and a `historical/` folder in a record | **Lecture-specific**. MADR 4.0.0 has a Confirmation part for checking compliance, which is a different purpose | `img/decision-record-what-the-agent-no-longer-asks.png`, [MADR 4.0.0 template](https://github.com/adr/madr/tree/4.0.0/template) | 2026-12-13 |
 | 7 | The `architecture/`, `runbooks/` split | **Unverified**. No source read for it. Verify before presenting | none | 2026-12-13 |
 
 ## Sources
@@ -104,4 +139,4 @@ Decisions live in the repo, one file each, dated and never rewritten. The conseq
 - [MADR 4.0.0 release](https://github.com/adr/madr/releases/tag/4.0.0) and its [template](https://github.com/adr/madr/tree/4.0.0/template), read
 - [Nygard, Documenting architecture decisions](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions), [Fowler](https://martinfowler.com/bliki/ArchitectureDecisionRecord.html), [Azure Well-Architected](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record), read in part
 - [Red Hat](https://www.redhat.com/architect/architecture-decision-records), search summary
-- The lecturer's slide, copied to `img/adr-template-slide.png`. Sections 2 and 4 are my own reasoning.
+- The lecturer's slides, copied to `img/adr-template-slide.png` and `img/decision-record-what-the-agent-no-longer-asks.png`. Sections 2 and 4 are my own reasoning.

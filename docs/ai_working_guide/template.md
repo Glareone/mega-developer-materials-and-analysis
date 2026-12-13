@@ -82,7 +82,15 @@ A task takes the highest level that applies. When unsure, it takes the higher on
 * **Who acts:** the R4 owner, a human, from the agent's advice
 * **How it hands over:** {the format of the advice, and where it goes}
 
-## 7. Decision log
+## 7. Confirmation
+
+<!-- Required. The reviewer at the top read this text on one date. This section shows that each rail still holds. A permission rule can be deleted, a token widened, a hook switched off. -->
+
+| Rail from section 2 | Check that proves it holds | Run by | How often | Last confirmed |
+|---|---|---|---|---|
+| {permission rule, hook, token scope, repository rule} | {try the forbidden action and see it refused, or read the setting} | {name or job} | {interval or trigger} | {YYMMDD and evidence link} |
+
+## 8. Decision log
 
 <!-- Every update to this guide: what changed, by whom, why. A changed rule gets a row. -->
 

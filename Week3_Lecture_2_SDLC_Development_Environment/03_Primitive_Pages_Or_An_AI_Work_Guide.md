@@ -93,6 +93,10 @@ flowchart TD
 - **The always-loaded file stays small.** Claude Code sets a target under 200 lines, so the guide cannot live there.
 - **Text does not enforce.** My [note 03 of Week 3, Lecture 1](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) reached the same point from Claude Code permissions and OWASP.
 
+## Why the guide has a Confirmation section
+
+The creator and reviewer at the top say who wrote the text and who read it, on one date. A guide describes rails that can drift: a deny rule deleted, a token widened, a hook switched off. Confirmation lists each rail with a check that proves it holds, who runs it, how often, and the date it was last confirmed. It also turns a rule into something I can test, as in [note 05](05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) and [note 04](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md). The template is in [`docs/ai_working_guide/template.md`](../docs/ai_working_guide/template.md).
+
 ## Cautions
 
 - I describe the guide from memory of its structure. Its R1 to R4 may differ from the fleet-lab R1 to R4 in Lecture 5, so I do not equate them.

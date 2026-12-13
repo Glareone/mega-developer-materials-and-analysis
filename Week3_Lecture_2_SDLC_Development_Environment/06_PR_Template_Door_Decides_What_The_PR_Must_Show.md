@@ -2,7 +2,7 @@
 
 > Every PR states its intent, its door (two-way or one-way) and its cleanup. A two-way PR ships and changes if wrong. A one-way PR must show why, the way back or why none, and a second look. CodeRabbit can check the description against that rule, and GitHub decides whether the check blocks the merge.
 
-Related: [05 Enforcement has levels](05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [04 "Done" is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [Week 3, L1: 04 PR quality starts in the ticket](../Week3_Lecture_1_Product_Engineering/04_PR_Quality_Starts_In_The_Ticket.md)
+Related: [07 CodeRabbit configuration](07_CodeRabbit_Checks_The_Description_And_Rates_The_Risk.md) · [05 Enforcement has levels](05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [04 "Done" is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [Week 3, L1: 04 PR quality starts in the ticket](../Week3_Lecture_1_Product_Engineering/04_PR_Quality_Starts_In_The_Ticket.md)
 
 Source: the lecturer's slide "The PR template is the intent contract" (11/12, his repo `kentcdodds/kody`), the CodeRabbit pre-merge-check docs, and the pages in Sources. Checked 2026-12-13.
 
