@@ -4,7 +4,7 @@
 
 Related: [11 Known techniques](11_Knowledge_Base_Problems_And_Known_Techniques.md) · [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [10 Demos: reaching the right files](10_Demos_Reaching_The_Right_Files.md) · [14 Task board](14_Broader_Context_Task_Board.md) · [Lecture 1: 17 Ambient and durable agents](../Lecture_1_Mechanics_Behind_Generative_AI/17_ambient_durable_agents.md) · [Lecture 2: 3 Lifecycle hooks](../Lecture_2_Context_Agents_md_Skills_Tools/3_lifecycle_hooks.md)
 
-Source: lecture text on schedules and events. Course examples (READMEs read, not run): [cleanup-routine-drift](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/cleanup-routine-drift) and [knowledge-health-check](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/knowledge-health-check). The `knowledge` skill I copied ([`.claude/knowledge/`](../.claude/knowledge/SKILL.md)). Claude Code and GitHub documentation, seen as search summaries. Checked on 2026-11-08, see [Fact-check](#fact-check). **This is design thinking only. I do not set anything up.**
+Source: lecture text on schedules and events. Course examples (READMEs read, not run): [cleanup-routine-drift](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/cleanup-routine-drift) and [knowledge-health-check](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/knowledge-health-check). The `knowledge` skill I copied ([`.claude/skills/knowledge/`](../.claude/skills/knowledge/SKILL.md)). Claude Code and GitHub documentation, seen as search summaries. Checked on 2026-11-08, see [Fact-check](#fact-check). **This is design thinking only. I do not set anything up.**
 
 ## 1. The problem
 
@@ -194,7 +194,7 @@ Updates can run on a schedule or on an event. The lesson from the course example
 - Lecture text on schedules and events, its flow diagram (described in text, redrawn here), and the lecture picture of the six event sources (copied to `img/`)
 - [cleanup-routine-drift](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/cleanup-routine-drift) and [knowledge-health-check](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/knowledge-health-check) (READMEs only)
 - [Lecture 1: 17 Ambient and durable agents](../Lecture_1_Mechanics_Behind_Generative_AI/17_ambient_durable_agents.md)
-- The `knowledge` skill: [`.claude/knowledge/`](../.claude/knowledge/SKILL.md) (`SKILL.md`, `references/upkeep.md`, `references/scale.md`)
+- The `knowledge` skill: [`.claude/skills/knowledge/`](../.claude/skills/knowledge/SKILL.md) (`SKILL.md`, `references/upkeep.md`, `references/scale.md`)
 - [GitHub webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads) and [events that trigger workflows](https://docs.github.com/actions/learn-github-actions/events-that-trigger-workflows) (search summaries)
 - [Claude Code scheduled tasks](https://code.claude.com/docs/en/routines) (search summary, cached pages)
 - Sections 5 (design rules), 6 (the table of what to keep) and 8 (my repo) are my own reasoning

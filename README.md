@@ -111,20 +111,20 @@ For a topic that runs across lectures. Each link opens one note, and the folder 
 
 ## Example skills
 
-### Example skills I keep (not enabled)
+### Example skills I keep
 
-These are pinned, verbatim copies of other people's skills, kept as examples of good structure. Claude Code loads project skills from `.claude/skills/`, so these folders are **not loaded**. Each has a `SOURCE.md` with the repository, commit, version and license. Read the code before you enable or run anything.
-
-| Folder | What it is |
-|---|---|
-| [.claude/explainer/](.claude/explainer/SOURCE.md) | The `explainer` skill: Markdown with data blocks to an interactive HTML page |
-| [.claude/knowledge/](.claude/knowledge/SOURCE.md) | The `knowledge` skill: designs a knowledge base and leaves it a skill of its own |
-
-### Example skills I wrote (not enabled)
+These are pinned, verbatim copies of other people's skills, kept as examples of good structure. They sit in `.claude/skills/`, where Claude Code loads project skills, and I have not reviewed their scripts. Each has a `SOURCE.md` with the repository, commit, version and license. Read the code before you enable or run anything.
 
 | Folder | What it is |
 |---|---|
-| [.claude/review-loop/](.claude/review-loop/README.md) | A `review-loop` skill and a read-only `review-second-eyes` agent (`model: claude-sonnet-5-5` in its header): independent review before the PR, then the PR until CI and bots are green, `MAX = 3` rounds per loop, no merge. Built from [Lecture 5: 02](Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md). Not run yet |
+| [.claude/skills/explainer/](.claude/skills/explainer/SOURCE.md) | The `explainer` skill: Markdown with data blocks to an interactive HTML page |
+| [.claude/skills/knowledge/](.claude/skills/knowledge/SOURCE.md) | The `knowledge` skill: designs a knowledge base and leaves it a skill of its own |
+
+### Example skills I wrote
+
+| Folder | What it is |
+|---|---|
+| [.claude/skills/review-loop/](.claude/skills/review-loop/README.md) | A `review-loop` skill and a read-only `review-second-eyes` agent (`model: claude-sonnet-5-5` in its header): independent review before the PR, then the PR until CI and bots are green, `MAX = 3` rounds per loop, no merge. Built from [Lecture 5: 02](Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md). Not run yet. The agent file is not yet in `.claude/agents/` |
 | [.agents/fleet-lab/](.agents/fleet-lab/README.md) | `fleet-plan`, `fleet-run` and `fleet-worker` skills for Pi and Claude Code, a Pi runner script (a worktree per item, `xargs -P` cap), a Claude worker agent with `isolation: worktree`, and an installer that puts the skills in `.agents/skills/` with `.claude/skills/` symlinks. Built from [Lecture 5: 09](Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md). Windows versions (`install.ps1`, `run-pi-workers.ps1`). Shell logic tested with a stub `pi`. No model run yet. Read [Lecture 5: 10](Lecture_5_Workflows_not_tool_sets/10_Fleet_Lab_Threat_Model.md) before any run |
 
 ## The lecturer's reference setup

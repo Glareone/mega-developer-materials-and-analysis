@@ -59,7 +59,7 @@ Skip style nits.
 | **"What you did not check"** | The human sees the holes in the review, not only its findings |
 | **Evidence with file and line** | I can verify a finding in seconds, so noise is cheap to discard |
 
-A runnable version of this design is in [`.claude/review-loop/`](../.claude/review-loop/README.md): the procedure as a skill, the reviewer as an agent with its model in the header, git history and PR comments read through `git` and `gh`. It is not enabled and has not been run.
+A runnable version of this design is in [`.claude/skills/review-loop/`](../.claude/skills/review-loop/README.md): the procedure as a skill, the reviewer as an agent with its model in the header, git history and PR comments read through `git` and `gh`. The skill is in `.claude/skills/`, the agent file is not yet in `.claude/agents/`, and none of it has been run.
 
 ### The revision loop
 

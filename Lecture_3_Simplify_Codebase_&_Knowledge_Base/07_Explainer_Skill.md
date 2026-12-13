@@ -4,7 +4,7 @@
 
 Related: [6 Beyond Markdown](06_Beyond_Markdown_mdx_svx.md) · [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [13 Knowledge skill anatomy](13_Knowledge_Skill_Anatomy.md) · [Lecture 2: 5 Skills](../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md) · [7 Skill shaper](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md)
 
-Source: the skill itself, copied to [`.claude/explainer/`](../.claude/explainer/SKILL.md) (see [`SOURCE.md`](../.claude/explainer/SOURCE.md)). I read `SKILL.md` and one template. I did **not** run it and did **not** review its scripts.
+Source: the skill itself, copied to [`.claude/skills/explainer/`](../.claude/skills/explainer/SKILL.md) (see [`SOURCE.md`](../.claude/skills/explainer/SOURCE.md)). I read `SKILL.md` and one template. I did **not** run it and did **not** review its scripts.
 
 ## 1. The problem
 
@@ -125,7 +125,7 @@ Checked on **2026-11-07**. Verdicts: **agrees** / **differs** / **lecture-specif
 
 ## Cautions
 
-- **Not enabled, not run, not reviewed.** The copy lives at `.claude/explainer/`, which Claude Code does not load as a skill. Review the scripts before moving it to `.claude/skills/`.
+- **Enabled, not run, not reviewed.** The copy lives at `.claude/skills/explainer/`, where Claude Code loads project skills. I did not review its scripts. Review them before running any.
 - **Pinned.** Commit `43b5981`. Do not auto-update.
 - **Executable code.** The engine launches Chrome for some commands. Check that before running.
 - **Widgets are code.** Never put untrusted text in a `widget` body (the skill says this itself).
@@ -145,7 +145,7 @@ The explainer skill is a good model of a skill: it names the reader and the fail
 ## Sources
 
 - The skill: [overment/skills, explainer](https://github.com/overment/skills/tree/main/skills/explainer), copied at commit `43b598199f2c843b3a874590c3c92338d9b6af6c` (2026-10-02), MIT
-- My copy and its status: [`.claude/explainer/SOURCE.md`](../.claude/explainer/SOURCE.md)
+- My copy and its status: [`.claude/skills/explainer/SOURCE.md`](../.claude/skills/explainer/SOURCE.md)
 - Lecture text "Beyond Markdown" and the lecture's example description
 - Lecture image "knowledge base steers the model" (copied to `img/`)
 - Section 5 (my view), the "not limited" reading in section 6, and section 7 (ADR idea) are my own reasoning, not from the lecture or the skill's author

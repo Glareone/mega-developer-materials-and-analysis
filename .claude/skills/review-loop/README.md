@@ -1,4 +1,4 @@
-# review-loop (my own example, not enabled)
+# review-loop (my own example)
 
 An example skill and agent for an independent review before and after a pull request. It follows my notes [Lecture 5: 02 Before the merge](../../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md), [11 The reviewer agent](../../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) and [01 Skill or agent for exploring](../../Lecture_5_Workflows_not_tool_sets/01_Skill_Or_Agent_For_Explore_Loops.md), and the lecturer's `sol-loop` ([13, the seven edits](../../Lecture_5_Workflows_not_tool_sets/13_How_The_Sol_Loop_Got_Here.md#2-how-the-sol-loop-got-here-seven-edits)).
 
@@ -22,9 +22,9 @@ The loop is not inside the agent: fixing needs write access and the reviewer is 
 
 ## How to enable it
 
-Claude Code loads project skills from `.claude/skills/` and project agents from `.claude/agents/`, so this folder is not loaded as it stands. To use it in a repository:
+Claude Code loads project skills from `.claude/skills/` and project agents from `.claude/agents/`. The skill is already in the right place here. The agent file is not. To use it in a repository:
 
-1. Copy `SKILL.md` to `.claude/skills/review-loop/SKILL.md`.
+1. Copy `SKILL.md` to `.claude/skills/review-loop/SKILL.md` (already done in this repository).
 2. Copy `agents/review-second-eyes.md` to `.claude/agents/review-second-eyes.md`.
 3. Check that `gh` is installed and signed in (`gh auth status`).
 4. Allow the read-only commands in the project's permission settings, so the reviewer is not asked each time: `git log`, `git show`, `git diff`, `git blame`, `gh pr view`, `gh pr diff`, `gh pr checks`, `gh api` (GET). Keep `gh pr merge`, `gh pr comment`, `git push` and `git commit` out of the reviewer's allowance.

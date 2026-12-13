@@ -30,8 +30,8 @@ reviews:
 
   path_filters:
     # vendored third-party skills (see SOURCE.md and LICENSE files inside)
-    - "!.claude/explainer/**"
-    - "!.claude/knowledge/**"
+    - "!.claude/skills/explainer/**"
+    - "!.claude/skills/knowledge/**"
     - "!**/img/**"
 
   path_instructions:

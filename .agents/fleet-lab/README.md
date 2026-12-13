@@ -1,6 +1,6 @@
 # fleet-lab: a small agent fleet for Pi and Claude Code
 
-Three skills that plan, run and do work items in parallel, each item in its own git worktree and branch, plus a Claude Code launcher and an installer. The design, the four levels and the fact-check are in [Lecture 5: 09 A local fleet lab](../../Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md). Review of the finished branches uses [review-loop](../../.claude/review-loop/README.md).
+Three skills that plan, run and do work items in parallel, each item in its own git worktree and branch, plus a Claude Code launcher and an installer. The design, the four levels and the fact-check are in [Lecture 5: 09 A local fleet lab](../../Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md). Review of the finished branches uses [review-loop](../../.claude/skills/review-loop/README.md).
 
 | File | What it is |
 |---|---|
