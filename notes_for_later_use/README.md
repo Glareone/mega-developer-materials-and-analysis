@@ -14,7 +14,7 @@ flowchart LR
     E4["S02E04 reminders (11)"] --> L4["Week 2, Lecture 4: A2A and multi-agent collaboration"]
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
-    E7["S03E02 reminders (7)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
+    E7["S03E02 reminders (12)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -141,3 +141,8 @@ Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environm
 | [2026-12-13-review-anatomy-skill-copy-s03e02-note-11.md](2026-12-13-review-anatomy-skill-copy-s03e02-note-11.md) | Review the anatomy skill copy | Read the omitted scripts and decide on install | anatomy, skill review, SVG | 11 |
 | [2026-12-13-try-show-me-for-design-and-pr-outlines-s03e02-note-12.md](2026-12-13-try-show-me-for-design-and-pr-outlines-s03e02-note-12.md) | Try show-me for design and PR outlines | Read the tweet, try it on a design talk and a PR outline | show-me, visual-pr, Mermaid | 12 |
 | [2026-12-13-try-an-interactive-review-page-for-a-change-s03e02-note-13.md](2026-12-13-try-an-interactive-review-page-for-a-change-s03e02-note-13.md) | Try an interactive review page for a change | Test on one small change: cost, PR use, hosting | review page, visual diff, presenting | 13 |
+| [2026-12-13-write-a-state-grid-and-try-three-layer-comparison-s03e02-note-14.md](2026-12-13-write-a-state-grid-and-try-three-layer-comparison-s03e02-note-14.md) | Write a state grid and try the three-layer comparison | Try on one real screen, then decide on screenshot baselines and a PR rule | visual comparison, state grid, Playwright | 14 |
+| [2026-12-13-add-a-coverage-check-to-my-readmes-s03e02-note-15.md](2026-12-13-add-a-coverage-check-to-my-readmes-s03e02-note-15.md) | Add a coverage check to my READMEs | Compare folder files with README rows, and try three levels on a work codebase | zoom levels, coverage, C4 | 15 |
+| [2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md](2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md) | Review the change-visualization tools on 2027-01-13 | Check the show-me pilot, CodeRabbit Explain availability and repository activity | maturity, pilot, show-me, Playwright | 16 |
+| [2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md](2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md) | Choose my lenses and read the code-graph tools | Decide the graph, the lenses and the coverage script; read tools before any install | knowledge graph, lens, code graph | 17 |
+| [2026-12-13-build-my-first-lab-s03e02-note-18.md](2026-12-13-build-my-first-lab-s03e02-note-18.md) | Build my first lab | Pick one hand-judged behaviour, build a small lab, decide what moves into an eval | lab, scenarios, checks, artifacts | 18 |
