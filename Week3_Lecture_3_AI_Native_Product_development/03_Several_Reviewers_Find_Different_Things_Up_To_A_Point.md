@@ -1,4 +1,4 @@
-# 02. Several reviewers find different things, up to a point
+# 03. Several reviewers find different things, up to a point
 
 > Reviewers overlap only partly, so a second one adds coverage, and a security scanner or a deterministic check covers ground a general reviewer misses. A third reviewer added little in the one study that tested it. Mature teams run specialist reviewers under a coordinator that removes duplicates and false positives, tier the depth by risk, and keep a human as the approver.
 

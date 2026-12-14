@@ -1,4 +1,4 @@
-# 03. Improving a skill: fixed steps go into code, the skill stays small, it must actually run, and I measure with and without
+# 02. PR review skill blueprint: fixed steps go into code, the skill stays small, it must actually run, and I measure with and without
 
 > Six levers improve a skill: keep it focused, move fixed steps into code (Stripe's blueprint), compile the procedure into a harness, make sure the model invokes it, and compare runs with and without it. Each has evidence from 2026 sources, and each connects to notes I already have.
 
