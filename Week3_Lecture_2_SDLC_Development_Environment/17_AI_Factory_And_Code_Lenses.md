@@ -87,7 +87,7 @@ I read the abstracts only. The papers are months old, and I did not reproduce a 
 
 | Option | For | Against |
 |---|---|---|
-| Plain Markdown: READMEs, `Related:` lines, a coverage script | I have it, nothing to install, agents read it | I maintain the grids |
+| Plain Markdown: READMEs and `Related:` lines. A coverage script is proposed in note 15 and does not exist yet | The Markdown exists, nothing to install, agents read it | I maintain the grids, and the check is not running |
 | A code-graph tool for work code | Built automatically from source | New, unverified here, and it needs my yes to install |
 
 My proposal: Markdown for the course repository, and a read-first look at a code-graph tool for work code.

@@ -101,7 +101,7 @@ We chose **{option}**, because {the requirement it satisfies that the others do 
 
 * **Check:** {test, fitness function, CI job, review rule or command}
 * **Run by and when:** {person or job, and the date or trigger}
-* **Last confirmed:** {YYMMDD, with a link to the evidence}
+* **Last confirmed:** {YYMMDD, with a link to the evidence, or `not yet confirmed: the decision is not implemented`}
 * **Ends when (optional):** {a measurable readout that would end this decision}
 
 ## Decision Log

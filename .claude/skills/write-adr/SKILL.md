@@ -32,13 +32,13 @@ Use `docs/decisions/template.md` as the skeleton. Read it each time. Do not copy
 
 - **Executive Summary:** always present, written last. Problem, decision, main cost, revisit trigger. Three to five lines.
 - **Table of Contents and Glossary:** optional. Keep them for big ADRs, where they help navigation. Remove them from small ADRs.
-- **Confirmation:** always present. Names the check that shows the decision is implemented and still holds, who or what runs it, when, and the date it was last confirmed with a link to the evidence. A name in the front matter says who approved the text, not that the decision holds.
+- **Confirmation:** always present. Names the check that shows the decision is implemented and still holds, who or what runs it, when, and the date it was last confirmed with a link to the evidence. Before the decision is implemented, write `not yet confirmed: the decision is not implemented`. A name in the front matter says who approved the text, not that the decision holds.
 - **Decision Log:** every update to the ADR (status change, wording fix, new link) gets a row: date, what changed, by whom, why. A changed decision is not a log row. It is a new ADR.
 
 ## Rules
 
 - Write from the facts the user gave. Mark anything unverified as "verify before presenting" and cite the source.
 - Keep it short: one screen per section. Plain words.
-- Remove optional sections that have nothing in them (Confirmation, More Information). Leave no placeholders.
+- Remove optional sections that have nothing in them (More Information). Confirmation is never removed. Leave no placeholders.
 - No business secrets, customer data or credentials. Abstract them.
 - Set `status: proposed` on a new ADR. The user accepts it.

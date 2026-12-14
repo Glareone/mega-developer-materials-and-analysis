@@ -1,6 +1,6 @@
 # 7. CodeRabbit checks the description and rates the risk, and a human decides the one-way door
 
-> I configure CodeRabbit to check that the description is sufficient, that evidence is shown, and that the door label matches the diff. It also rates merge risk and review effort. These checks route the review. They do not replace a human on a one-way door or the CI that proves the code works.
+> I propose to configure CodeRabbit to check that the description is sufficient, that evidence is shown, and that the door label matches the diff, and to rate merge risk and review effort. The checked-in `.coderabbit.yaml` does not have these checks yet. Once set, they would route the review. They do not replace a human on a one-way door or the CI that proves the code works.
 
 Related: [06 PR template and doors](06_PR_Template_Door_Decides_What_The_PR_Must_Show.md) · [05 Enforcement has levels](05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [04 "Done" is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [Week 3, L1: 04 PR quality starts in the ticket](../Week3_Lecture_1_Product_Engineering/04_PR_Quality_Starts_In_The_Ticket.md)
 

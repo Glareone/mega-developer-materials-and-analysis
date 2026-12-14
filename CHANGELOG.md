@@ -7,6 +7,8 @@ What's done, what's in progress, and what gaps remain. This is the only place th
 Started: 2026-12-13. Folder: `Week3_Lecture_2_SDLC_Development_Environment/`. Sources: two lesson slides (ADR template, AGENTS.md map).
 
 ### Done
+- **CodeRabbit review of PR 24** (2026-12-14) — 28 of 30 findings fixed after checking each against the files: review-loop README and explainer SOURCE links (one more directory level), Confirmation always required in the ADR skill and `not yet confirmed` allowed in the template, ADR supersession wording, canary file for the secret-deny check, R1 without test runs (any execution needs approval), the explainer note's enable-versus-review wording, the 5 and 10 run counts, a no-spec control for H5, section 6 reference, root README row and counts, Playwright `retain-on-failure` for trace and video (Playwright docs via Context7), the `gh pr create --dry-run` push warning, the proposal wording in note 07, an unverified tweet comment in note 12, the CI-required merge block in note 14, the proposed coverage script in note 17, fixed scenarios in note 18, runner-dependent data location in note 21, the lecture diagram, and note 08's separate run approval. Declined: the `draft` status of the AI working guide, which is the document's lifecycle field like an ADR status and not work progress.
+- **Status moved here from notes** (2026-12-14): the copied skills (`anatomy`, `explainer`, `review-loop`) are enabled in `.claude/skills/` and their scripts are not reviewed; `review-loop` has not been run and its agent file is not yet in `.claude/agents/`; `write-adr` has not been run on a real decision.
 
 - **02 AGENTS.md is a map, and I limit its content, not its line count** (2026-12-13) — the lecturer's 20-line CI cap compared with Claude Code (under 200 lines), Codex (32 KiB), agents.md and the ETH Zurich study. Claude Code and Codex docs and the arXiv abstract read; HumanLayer from a search summary.
 - **01 ADRs keep the why in the repo** (2026-12-13) — docs layout, the lecturer's template against MADR 4.0.0 and mine, what I changed and why. MADR, Nygard, Fowler and Azure pages read; Red Hat from a search summary.
@@ -39,7 +41,7 @@ Started: 2026-12-13. Folder: `Week3_Lecture_2_SDLC_Development_Environment/`. So
 
 ### Gaps
 
-
+- Over the 150-line limit and not yet trimmed or split: Lecture 3 notes 11 (206), 12 (200), 13 (208) and 14 (179), and Lecture 5 note 01 (206). Each needs a real split with README rows and links updated, as a separate change.
 - Note 03 needs the real content of the AI Work Guide (R1 to R4, guardrails, shared responsibilities, how to ask, whom to confirm) to replace the comparison drawn from my description.
 - The S03E02 lesson text and transcript were not read.
 

@@ -43,10 +43,12 @@ A public skill or MCP server is listed only after someone has read what it does 
 
 | Level | What it covers | Examples | Agent's role | Enforced by |
 |---|---|---|---|---|
-| R1 | {read-only or local, fully reversible, no sensitive data} | {reading code, running tests} | **Acts** alone | {permissions, sandbox} |
+| R1 | {read-only or local, fully reversible, no sensitive data} | {reading code, listing files} | **Acts** alone | {permissions, sandbox} |
 | R2 | {a reversible change on a branch or in a non-production system} | {a refactor on a branch, a draft PR} | **Acts** alone, shows evidence | {branch protection, CI} |
 | R3 | {touches shared state, other teams, or is hard to undo} | {a schema change, a dependency upgrade, a shared config} | **Assists**: prepares, a human decides | {required review, approval prompt} |
 | R4 | {AUTH, authorization, or PROD is involved} | {login and token flows, roles and permissions, production data or deployments} | **Advises only** | {no credentials, no write access, hooks that deny} |
+
+Where the repository rule requires approval before any execution, running tests, scripts or installs needs that approval at every level. Only read-only checks are exempt.
 
 A task takes the highest level that applies. When unsure, it takes the higher one.
 

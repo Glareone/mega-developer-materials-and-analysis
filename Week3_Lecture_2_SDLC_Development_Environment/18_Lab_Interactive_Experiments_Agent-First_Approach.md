@@ -61,7 +61,7 @@ flowchart LR
 | A headless mode that prints the record | The agent does not need the page |
 | Stable artifact paths | The agent finds them every time |
 | Computed checks | A pass or fail is not an opinion |
-| Fixed, synthetic scenarios | A rerun differs only by my change |
+| Fixed, synthetic scenarios | A rerun starts from the same input. A model or an external service can still vary, so I compare several reruns |
 | Real code or prompt under test | A mock proves nothing |
 | An isolated state | A run does not touch my data |
 

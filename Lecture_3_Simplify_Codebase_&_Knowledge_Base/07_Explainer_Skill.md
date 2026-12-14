@@ -59,7 +59,6 @@ Each point is checked against the file. The right column links to a rule I alrea
 - **Size and prerequisites.** 179 files, about 2.3 MB, needs Bun and Chrome. That is a lot to carry for most skills. Most of mine need none of it.
 - **The description is long.** It is about 890 characters and lists many chart types. My [skill shaper note](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md) advises about 250 characters and no lists of examples. The skill follows its own style in the body but not that advice in the description.
 - **One author's tool,** version 0.5.0. Treat it as inspiration, not a standard.
-- **Not reviewed.** I have not read the scripts. Do not enable it before a review.
 - **Works best with strong models.** The lecture says so. I have no source for it.
 
 ## 6. The picture: templates and guidance steer the model
@@ -125,7 +124,7 @@ Checked on **2026-11-07**. Verdicts: **agrees** / **differs** / **lecture-specif
 
 ## Cautions
 
-- **Enabled, not run, not reviewed.** The copy lives at `.claude/skills/explainer/`, where Claude Code loads project skills. I did not review its scripts. Review them before running any.
+- **Enabled, scripts not reviewed.** The copy lives at `.claude/skills/explainer/`, where Claude Code loads project skills, so the model can read it. I run none of its scripts before I review them.
 - **Pinned.** Commit `43b5981`. Do not auto-update.
 - **Executable code.** The engine launches Chrome for some commands. Check that before running.
 - **Widgets are code.** Never put untrusted text in a `widget` body (the skill says this itself).

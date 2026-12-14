@@ -6,7 +6,7 @@ Lecture: S03E02 Translating intent into agent work, part "Steering"
 
 Related: [S03E02 19 Chain, tree and graph of thoughts](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) · [Shared method](2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md) · [Reminders index](README.md)
 
-I want to come back and try the six steps of section 4 on one real question: obvious questions, a list of modules, one subagent per module with evidence paths, a merge that flags conflicts, one inversion pass, and a final answer with evidence. Compare it with a single prompt on the same question: calls, time, and whether the answer changed. Subagents and model calls need my yes.
+I want to come back and try the six steps of section 6 on one real question: obvious questions, a list of modules, one subagent per module with evidence paths, a merge that flags conflicts, one inversion pass, and a final answer with evidence. Compare it with a single prompt on the same question: calls, time, and whether the answer changed. Subagents and model calls need my yes.
 
 ## What I test, in plain words
 

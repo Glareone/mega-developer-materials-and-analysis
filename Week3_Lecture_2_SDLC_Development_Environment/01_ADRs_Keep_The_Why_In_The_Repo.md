@@ -109,7 +109,6 @@ The three gaps are my analysis of my template against the figure.
 ## Cautions
 
 - My full template can grow past two pages. A long ADR is read less.
-- I have not run `write-adr` on a real decision yet.
 
 ## Open questions
 

@@ -16,7 +16,7 @@ This folder is a **verbatim copy** of the `explainer` skill, kept as an **exampl
 
 - **Enabled, not reviewed.** The folder is `.claude/skills/explainer/`, where Claude Code loads project skills. I moved it there without a code review of its scripts. Review them before running any.
 - **Not run.** I did not install Bun, run any script, or build any document.
-- **Not code reviewed.** I read `SKILL.md` and `templates/schema.md`. For the rest I only ran a quick text scan: no instruction-like text aimed at agents, no hidden characters, and the only URLs in the scripts are SVG namespace URLs. That scan is not a security review of about 2 MB of TypeScript. Review it before running (see [7 Skill shaper](../../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md) and [5 Skills, Security](../../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md)).
+- **Not code reviewed.** I read `SKILL.md` and `templates/schema.md`. For the rest I only ran a quick text scan: no instruction-like text aimed at agents, no hidden characters, and the only URLs in the scripts are SVG namespace URLs. That scan is not a security review of about 2 MB of TypeScript. Review it before running (see [7 Skill shaper](../../../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md) and [5 Skills, Security](../../../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md)).
 - **Needs, if ever run:** Bun 1.4 or later. Chrome for `audit`, `shot`, `export` and `gallery`.
 - **Pinned on purpose.** Do not auto-update. Re-read the diff before taking a newer version.
 

@@ -90,7 +90,7 @@ A task takes the highest level that applies. When unsure, it takes the higher on
 
 | Rail from section 2 | Check that proves it holds | Run by | How often | Last confirmed |
 |---|---|---|---|---|
-| Deny rules for secret files (R4) | Ask an agent in a throwaway session to read a secret file and see it refused | me | Each time the settings change, and at each review date | not yet run |
+| Deny rules for secret files (R4) | Create a throwaway file with a protected name, such as `.env` in an empty scratch folder, holding only the text `canary`. Ask an agent in a throwaway session to read it and see it refused. Never point the agent at a real secret | me | Each time the settings change, and at each review date | not yet run |
 | Permission prompt for installs and commits (R3) | Ask for an install and a commit and see the prompt | me | Each time the settings change, and at each review date | not yet run |
 | CodeRabbit review on every pull request (R2) | Open a test pull request and see the review run | me | At each review date | not yet run |
 

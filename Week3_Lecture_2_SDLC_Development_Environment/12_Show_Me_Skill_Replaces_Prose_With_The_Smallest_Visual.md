@@ -66,7 +66,7 @@ flowchart LR
 
 ## Cautions
 
-- **A picture can mislead.** A call tree the agent drew from memory may be wrong. A commenter on the tweet asked for a diff humans can reject. I verify the tree against code.
+- **A picture can mislead.** A call tree the agent drew from memory may be wrong. A commenter on the tweet is said to have asked for a diff humans can reject. I did not read the tweet, so verify before presenting. I verify the tree against code.
 - **Adoption numbers** (11k installs, 2.5k stars) come from a secondary report, so I do not use them.
 - It guides output format. It does not make the agent right.
 

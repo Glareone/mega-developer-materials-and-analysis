@@ -13,6 +13,11 @@ flowchart LR
     D --> DEC["decisions/<br/>ADRs"]
     D --> ARC["architecture/"]
     D --> RUN["runbooks/"]
+    A --> E["Evidence and enforcement:<br/>PR template, CodeRabbit"]
+    E --> V["Verification tools:<br/>Playwright, Browserbase,<br/>Agent Computer"]
+    A --> S["Showing a change:<br/>show-me, review page,<br/>lenses"]
+    A --> L["Lab and<br/>reasoning patterns:<br/>CoT, ToT, GoT, arena, swarm"]
+    L --> V
     style A fill:#d44,stroke:#d44,color:#fff
 ```
 

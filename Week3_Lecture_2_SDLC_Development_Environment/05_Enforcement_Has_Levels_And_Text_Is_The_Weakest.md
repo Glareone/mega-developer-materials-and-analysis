@@ -54,7 +54,7 @@ flowchart TD
 
 - `Read(./.env)` in `deny` is **L1**. The docs say Read and Edit deny rules apply to the built-in file tools, and in Bash commands Claude Code can analyze, also to file commands such as `cat`, `head`, `tail`, `sed` and `tee`. Other forms are not promised.
 - For a boundary that does not depend on command text, the docs point to the **sandbox (L3)**.
-- The strongest control is **L4**: the file or secret is not in reach at all, for example kept outside the working directory. That is my reasoning, not a quote.
+- The strongest control is **L4**: the file or secret is not in reach at all, for example removed from the agent's environment. A path outside the working directory is not enough, because a process can read it when the operating system allows. That is my reasoning, not a quote.
 
 ## 4. Creating a PR: moving the control down
 
@@ -62,7 +62,7 @@ flowchart TD
 |---|---|---|---|
 | Today | The agent prepares title and body, I create the PR | AGENTS.md and skills | L0 |
 | 1 | Add `gh pr create *` to `ask` and see the prompt | Permission rule | L1 |
-| 2 | The agent runs `gh pr create --dry-run` and shows the result | Permission rule | L1 |
+| 2 | The agent runs `gh pr create --dry-run` and shows the result. `gh` says it "may still push git changes", so the branch must already be pushed, or I approve a push first | Permission rule | L1 |
 | 3 | Only `--draft` is allowed. A hook denies a create without it | Hook | L2 |
 | 4 | The agent's `gh` uses a fine-grained token. "Create a pull request" needs "Pull requests: write", and nothing else is granted | Token scope | L4 |
 | 5 | Merge needs review, required checks and code owners, with bypass off | Repository rules | L5 |

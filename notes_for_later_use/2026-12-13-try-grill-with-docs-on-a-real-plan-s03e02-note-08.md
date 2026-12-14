@@ -11,8 +11,9 @@ I had not heard of this concept, and I want to come back to it. Read the tweet t
 ```mermaid
 flowchart LR
     T["Read the tweet"] --> P["Pick one fuzzy plan"]
-    P --> I["Install with my yes and run it"]
-    I --> C{{"Sharper plan, or just slower?"}}
+    P --> I["Install with my yes"]
+    I --> R["Run with a second yes"]
+    R --> C{{"Sharper plan, or just slower?"}}
     C --> D["Adopt, adapt or drop"]
     style C fill:#d44,stroke:#d44,color:#fff
 ```

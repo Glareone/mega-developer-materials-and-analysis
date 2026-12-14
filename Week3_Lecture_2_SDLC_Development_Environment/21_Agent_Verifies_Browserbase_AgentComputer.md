@@ -48,7 +48,7 @@ flowchart LR
 
 | Situation | My choice | Why |
 |---|---|---|
-| UI tests of my own app, in CI | Playwright | Free, native protocol, traces, no data leaves |
+| UI tests of my own app, in CI | Playwright | Free, native protocol, traces. Where the data goes depends on the runner: my machine or a self-hosted runner keeps it, and GitHub-hosted runners are GitHub's machines |
 | Agent checks its own change in a worktree | Playwright, plus an app bootable per worktree | Fits the lab of [note 18](18_Lab_Interactive_Experiments_Agent-First_Approach.md) |
 | Dozens of parallel browsers, or a machine with no display | Browserbase | Concurrency and no local setup |
 | A task on real third-party sites with logins, CAPTCHAs, bot detection | Browserbase | It sells identity and CAPTCHA solving. Local headless browsers get blocked |
@@ -79,7 +79,7 @@ Two consequences. A cloud browser cannot see `localhost`, so testing a branch ne
 | Does my spec behave the same? | The same spec locally and through Browserbase | Pass rate over ten runs each, run time | Same pass rate, and a time I can accept |
 | Do traces survive CDP? | Turn on a Playwright trace on both | Whether the trace opens and shows the steps | The trace is complete |
 | Does parallelism pay? | Twenty copies of the spec, locally and with 3 then 25 browsers | Total time and cost | Faster at a cost I accept |
-| Can an agent verify in it? | An agent fixes a seeded bug, then verifies with the spec, in each environment | Did it catch the bug, steps used, tokens | The agent catches the bug unaided |
+| Can an agent verify in it? | An agent fixes a seeded bug, then verifies with the spec, in each environment. A matched run uses the same agent, bug and environment with no spec | Did it catch the bug with and without the spec, steps used, tokens | It catches the bug with the spec and misses it without |
 | Does a cloud computer hold the whole loop? | App, spec and agent on one Agent Computer machine, port private | Setup time, cost per run | Setup under an hour and a cost I accept |
 
 Controls: the same spec, the same commit, the same model, a seeded bug whose answer I know, and one run with no bug to count false alarms. I record cost and what I had to change.

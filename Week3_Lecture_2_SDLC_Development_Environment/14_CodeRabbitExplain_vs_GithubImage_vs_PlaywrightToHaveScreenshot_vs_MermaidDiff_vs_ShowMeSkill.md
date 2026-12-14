@@ -77,7 +77,7 @@ The red nodes are the proposal. The "now" diagram would hold only `saveKey` and 
 | Intended logic before code exists | `show-me`, or Mermaid | Agree on the shape |
 | What changed in the code | CodeRabbit Explain | Read by entity, then by line |
 | A screen changed | GitHub image diff in the PR | A person looks |
-| A screen must not change | Playwright baseline | A failed run blocks the merge |
+| A screen must not change | Playwright baseline | A failed run blocks the merge only when the test runs in CI and the repository requires that status check |
 | A state is missing | A state grid, written by hand | Look for the empty slot |
 
 ## Cautions

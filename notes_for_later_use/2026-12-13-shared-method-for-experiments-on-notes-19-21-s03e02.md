@@ -11,7 +11,7 @@ The claims in notes 19 to 21 come from papers, vendor posts and docs. None is me
 ```mermaid
 flowchart TD
     T["One task with a known answer or a seeded bug"] --> C["Conditions chosen by the reminder"]
-    C --> R["Repeat each condition 5 times, same model and commit"]
+    C --> R["Repeat each condition 5 times, same model and commit. Flakiness checks use 10"]
     R --> M["Measure: correct facts, false claims, tokens, time, cost"]
     M --> D{{"Does the extra cost buy a measurable gain?"}}
     style D fill:#d44,stroke:#d44,color:#fff
@@ -22,6 +22,7 @@ flowchart TD
 | Score | Code checks first. A judge model second, from another vendor, checked against my own scoring of a sample |
 | Cost | Tokens and wall time per condition, so I can say what a gain costs |
 | Controls | Same model, same commit, a rubric written before the run, and one run with no bug to count false alarms |
+| Run count | 5 per condition. A pass-rate or flakiness check needs more samples, so note 21 uses 10 for that one comparison |
 | Stop rule | If the single prompt matches the tree on three tasks, I keep the simple one |
 
 ## Rules for myself

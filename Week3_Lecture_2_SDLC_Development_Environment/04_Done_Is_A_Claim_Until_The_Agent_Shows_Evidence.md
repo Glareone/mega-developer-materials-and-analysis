@@ -57,9 +57,9 @@ From the Playwright docs (Context7, `/websites/playwright_dev`, `/microsoft/play
 
 | Need | Setting or tool |
 |---|---|
-| A recording of a failed run | `trace: 'on-first-retry'`, opened in the Trace Viewer |
+| A recording of a failed run | `trace: 'retain-on-failure'`, opened in the Trace Viewer. `'on-first-retry'` records only the retry, so it shows nothing when there are no retries and not the first failure |
 | A screenshot of the failure | `screenshot: 'only-on-failure'` |
-| A video | `video: 'on-first-retry'` |
+| A video | `video: 'retain-on-failure'`, with the same limit for `'on-first-retry'` |
 | A visual assertion | `await expect(page).toHaveScreenshot('image.png')` |
 | A plan, tests and repairs | Test Agents (version 1.56): planner writes a Markdown plan, generator writes tests, healer runs them and repairs failing ones |
 | An agent that debugs a test | `npx playwright test --debug=cli` |

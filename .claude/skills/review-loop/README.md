@@ -1,6 +1,6 @@
 # review-loop (my own example)
 
-An example skill and agent for an independent review before and after a pull request. It follows my notes [Lecture 5: 02 Before the merge](../../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md), [11 The reviewer agent](../../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) and [01 Skill or agent for exploring](../../Lecture_5_Workflows_not_tool_sets/01_Skill_Or_Agent_For_Explore_Loops.md), and the lecturer's `sol-loop` ([13, the seven edits](../../Lecture_5_Workflows_not_tool_sets/13_How_The_Sol_Loop_Got_Here.md#2-how-the-sol-loop-got-here-seven-edits)).
+An example skill and agent for an independent review before and after a pull request. It follows my notes [Lecture 5: 02 Before the merge](../../../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md), [11 The reviewer agent](../../../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) and [01 Skill or agent for exploring](../../../Lecture_5_Workflows_not_tool_sets/01_Skill_Or_Agent_For_Explore_Loops.md), and the lecturer's `sol-loop` ([13, the seven edits](../../../Lecture_5_Workflows_not_tool_sets/13_How_The_Sol_Loop_Got_Here.md#2-how-the-sol-loop-got-here-seven-edits)).
 
 | File | What it is |
 |---|---|
@@ -36,5 +36,5 @@ Claude Code loads project skills from `.claude/skills/` and project agents from 
 - **Same family as the author.** If the author is also a Claude model, this reviewer shares its family's blind spots. For risky areas (auth, data, money, migrations) change `model:` to a model from another family, or add a second reviewer.
 - **The `tools` list does not limit Bash commands.** The read-only rule is in the agent's text and in the permission allowlist. Test that a forbidden command is refused before relying on it.
 - **`MAX = 3`** is the lecturer's number for his agreement loop. Applying it to the PR loop is my choice.
-- **Test it before use:** take five past PRs with known problems, run `mode: review`, and count what it finds and what it invents ([02](../../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md), open questions).
+- **Test it before use:** take five past PRs with known problems, run `mode: review`, and count what it finds and what it invents ([02](../../../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md), open questions).
 - **Data:** the diff and the PR comments go to a model. For Aras code check the [AI Solutions Catalog](http://aitools.aras.com/) first.
