@@ -2,6 +2,8 @@
 
 > A **meta-skill** for iteratively shaping new skills, or reshaping one that triggers on the wrong requests. Written by the course author for personal use. It may not fit our needs perfectly, but it is good inspiration and a starting point for shaping our own.
 
+Related: [5 Skills](5_skills.md) · [W2 L1 02 Rethinking the skills](../Week2_Lecture_1_Agent_Primitives/02_Rethinking_The_Skills.md) · [Lecture 5: 04 Executable Markdown](../Lecture_5_Workflows_not_tool_sets/04_Executable_Markdown_Skills_As_Programs.md) · [03 Improving a skill](../Week3_Lecture_3_AI_Native_Product_development/03_Improve_Skills_Code_Focus_Invocation_And_Paired_Evals.md)
+
 Source: [`skills/skill-shaper/SKILL.md`](https://github.com/overment/skills/blob/main/skills/skill-shaper/SKILL.md) in [overment/skills](https://github.com/overment/skills) (MIT license, v0.7.0 when we read it). We read the real `SKILL.md`, its `references/placement.md`, and `evals/skill-shaper.md`.
 
 Builds on [5 Skills](5_skills.md) (short beats detailed, docs by pointer, security) and [6 Router skills](6_router_skills.md).

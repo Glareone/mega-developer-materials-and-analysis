@@ -6,6 +6,8 @@ What's done, what's in progress, and what gaps remain. This is the only place th
 
 ### Done
 
+- **03 Improving a skill** (2026-12-14) — six levers from Stripe's blueprint post, Vercel's skills eval, the Claude Code skills docs and the SkillsBench, AIP and SIGIL abstracts, bound to ten earlier skill notes through their Related lines (Lecture 2 notes 5 and 7 got a Related line, which adds to notes already over 150 lines).
+- **Root README improvement map** (2026-12-14) — four groups across lectures: MCP, harness, AI-native team and process, SDLC and PR review.
 - **01 PR review deterministic skills** and **02 Several reviewers find different things** (2026-12-14) — from the S03E03 transcript, step two. Checked against Anthropic's skills post and docs, the Claude Code hooks guide, LangChain's workflow guide, five arXiv abstracts, and the Devin and Cursor docs. Note 02 then verified the open claims: the third-reviewer result (arXiv 2610.01471, appendix G.1), Bugbot now runs on Composer 2.5 (the "Cursor with Grok" pairing is not documented), and added what Anthropic, OpenAI, Cloudflare, Microsoft, Cursor and Devin do. Devin security strength and Bugbot resolution rate stay vendor or lecture claims; the Martian leaderboard could not be read.
 
 ### Gaps

@@ -2,7 +2,7 @@
 
 > `anatomy` builds interactive isometric figures in which a real-looking machine is the explanation. It is a heavy skill for a few polished figures, not a daily tool. I keep a read-only copy to review.
 
-Related: [12 show-me](12_Show_Me_Skill_Replaces_Prose_With_The_Smallest_Visual.md) · [09 Principles and structure](09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md)
+Related: [12 show-me](12_Show_Me_Skill_Replaces_Prose_With_The_Smallest_Visual.md) · [09 Principles and structure](09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [03 Improving a skill](../Week3_Lecture_3_AI_Native_Product_development/03_Improve_Skills_Code_Focus_Invocation_And_Paired_Evals.md)
 
 Source: [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), MIT, commit `1482e846` (2026-10-18), the page [skills.wheresryan.sh/anatomy](https://skills.wheresryan.sh/anatomy) (the page itself I did not read, only the repository). I read `SKILL.md` (185 lines) and the file list. I did not install or run it. Checked 2026-12-13.
 
