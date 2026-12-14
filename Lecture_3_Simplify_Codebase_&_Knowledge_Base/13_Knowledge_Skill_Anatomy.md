@@ -4,7 +4,7 @@
 
 Related: [11 Known techniques](11_Knowledge_Base_Problems_And_Known_Techniques.md) · [12 Update triggers](12_Knowledge_Event_&_Triggers.md) · [14 Task board](14_Broader_Context_Task_Board.md) · [7 The explainer skill](07_Explainer_Skill.md) · [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [Lecture 2: 5 Skills](../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md) · [7 Skill shaper](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md) · [Lecture 4: 03 Skill and folder orchestration](../Lecture_4_Harness/03_Skill_And_Folder_Orchestration.md) (fleet metadata per skill — harness, scope, model, origin tracking) · [08 Skills as building blocks](../Lecture_5_Workflows_not_tool_sets/08_Skills_As_Building_Blocks.md)
 
-Source: the `knowledge` skill copy in [`.claude/knowledge/`](../.claude/knowledge/SKILL.md) (v0.4.0, pinned, see its [`SOURCE.md`](../.claude/knowledge/SOURCE.md)). I read `SKILL.md`, six reference files and the first 170 lines and the usage text of `check.ts`. I did **not** run it. Checked on 2026-11-08, see [Fact-check](#fact-check).
+Source: the `knowledge` skill copy in [`.claude/skills/knowledge/`](../.claude/skills/knowledge/SKILL.md) (v0.4.0, pinned, see its [`SOURCE.md`](../.claude/skills/knowledge/SOURCE.md)). I read `SKILL.md`, six reference files and the first 170 lines and the usage text of `check.ts`. I did **not** run it. Checked on 2026-11-08, see [Fact-check](#fact-check).
 
 ## 1. The idea in four lines
 
@@ -186,7 +186,7 @@ Checked on **2026-11-08**. Verdicts: **agrees** / **differs** / **outdated** / *
 - **I have not run `check.ts`.** It is not reviewed in full. Read it before running, and run it on a copy first.
 - **One author's design** (v0.4.0), and it changed between versions. Re-read before updating.
 - **Errors only catch what the script can see.** A passing check does not mean the base is true.
-- **Copies are not enabled.** `.claude/knowledge/` is not under `.claude/skills/`, so Claude Code does not load it (placement in [note 7 of Lecture 2](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md), checked September 2026, so re-check).
+- **The copy is enabled.** `.claude/skills/knowledge/` is under `.claude/skills/`, so Claude Code loads it (placement in [note 7 of Lecture 2](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md), checked September 2026, so re-check).
 - **Scope.** The skill is for bases agents maintain. It is not for a codebase's `AGENTS.md`, or for retrieval pipelines.
 - **Data.** My notes hold how I think, not Aras business data. Do not feed company knowledge into a base-building run without checking the [AI Solutions Catalog](http://aitools.aras.com/).
 
@@ -202,7 +202,7 @@ The knowledge skill is a short `SKILL.md` with a table, nine small references op
 
 ## Sources
 
-- The `knowledge` skill copy: [`.claude/knowledge/SKILL.md`](../.claude/knowledge/SKILL.md), `references/` and `scripts/check.ts`, from [overment/skills](https://github.com/overment/skills/tree/main/skills/knowledge) at commit `ab5cc432e435ca51da4ec0b035a4de27ac15ac3d` (MIT)
+- The `knowledge` skill copy: [`.claude/skills/knowledge/SKILL.md`](../.claude/skills/knowledge/SKILL.md), `references/` and `scripts/check.ts`, from [overment/skills](https://github.com/overment/skills/tree/main/skills/knowledge) at commit `ab5cc432e435ca51da4ec0b035a4de27ac15ac3d` (MIT)
 - The tutor's picture of a generated skill (copied to `img/`)
 - [Lecture 2: 5 Skills](../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md) and [7 Skill shaper](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md)
 - Section 7 (the recipe and the ADR layout) is my own reasoning, not from the skill's author

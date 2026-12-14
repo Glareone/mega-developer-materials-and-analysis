@@ -4,7 +4,7 @@
 
 Related: [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [10 Demos: reaching the right files](10_Demos_Reaching_The_Right_Files.md) · [7 The explainer skill](07_Explainer_Skill.md) · [12 Update triggers](12_Knowledge_Event_&_Triggers.md) · [13 Knowledge skill anatomy](13_Knowledge_Skill_Anatomy.md) · [Lecture 2: 5 Skills](../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md) · [7 Skill shaper](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md)
 
-Source: lecture picture of 36 techniques, the lecture text and diagram on the `knowledge` skill, and the skill itself, copied to [`.claude/knowledge/`](../.claude/knowledge/SKILL.md) (see [`SOURCE.md`](../.claude/knowledge/SOURCE.md)). I read `SKILL.md` and five reference files, and ran a small recall test. I did **not** run the skill. Checked on 2026-11-08, see [Fact-check](#fact-check).
+Source: lecture picture of 36 techniques, the lecture text and diagram on the `knowledge` skill, and the skill itself, copied to [`.claude/skills/knowledge/`](../.claude/skills/knowledge/SKILL.md) (see [`SOURCE.md`](../.claude/skills/knowledge/SOURCE.md)). I read `SKILL.md` and five reference files, and ran a small recall test. I did **not** run the skill. Checked on 2026-11-08, see [Fact-check](#fact-check).
 
 ## 1. The problem
 
@@ -179,7 +179,7 @@ Checked on **2026-11-08**. Verdicts: **agrees** / **differs** / **outdated** / *
 
 - **The 36-name list is a model's answer.** Verify any technique before relying on it.
 - **Don't adopt whole systems.** Two techniques that decide the same thing will clash.
-- **The skill is one author's work** (v0.4.0), and its design changed between versions. Not enabled, not run, not code reviewed.
+- **The skill is one author's work** (v0.4.0), and its design changed between versions. Enabled as a project skill, not run, not code reviewed.
 - **Automatic reshaping needs a gate.** The skill asks for a plan and a yes on existing bases. Keep that.
 - **Data scope.** My notes hold how I think, not Aras business data. Do not feed company knowledge into a base-building run without checking the [AI Solutions Catalog](http://aitools.aras.com/).
 - **Dates and names age.** KCS's name, llms.txt adoption and the skill itself may change.
@@ -198,7 +198,7 @@ Name the technique, don't invent one, and choose one per problem. For agents, ab
 ## Sources
 
 - Lecture picture of 36 techniques, lecture text and diagram on the knowledge skill (copied to `img/`)
-- The skill: [overment/skills, knowledge](https://github.com/overment/skills/tree/main/skills/knowledge), copied at commit `ab5cc432e435ca51da4ec0b035a4de27ac15ac3d` (2026-10-02), MIT. My copy: [`.claude/knowledge/SOURCE.md`](../.claude/knowledge/SOURCE.md)
+- The skill: [overment/skills, knowledge](https://github.com/overment/skills/tree/main/skills/knowledge), copied at commit `ab5cc432e435ca51da4ec0b035a4de27ac15ac3d` (2026-10-02), MIT. My copy: [`.claude/skills/knowledge/SOURCE.md`](../.claude/skills/knowledge/SOURCE.md)
 - [Diátaxis](https://diataxis.fr/), [Evergreen notes](https://notes.andymatuschak.org/z5E5QawiXCMbtNtupvxeoEX), [KCS v6 Practices Guide](https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide), [ROT analysis guide](https://www.smashingmagazine.com/2015/06/dealing-with-redundant-out-of-date-trivial-rot-content/) (search summaries)
 - llms.txt: secondary sources only (for example [PPC Land](https://ppc.land/llms-txt-adoption-stalls-as-major-ai-platforms-ignore-proposed-standard/)); check the [llmstxt.org](https://llmstxt.org/) spec and provider documentation
 - Johnny.Decimal, PARA and Folgezettel: blogs and forum threads only, not the originators' own material

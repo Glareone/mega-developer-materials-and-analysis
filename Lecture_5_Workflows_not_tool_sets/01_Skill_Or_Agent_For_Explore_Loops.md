@@ -89,7 +89,7 @@ flowchart LR
 | **Its own thread**, so only the findings return | A skill's text and everything it reads land in my thread |
 | **Context it fetches itself** (git history, the PR and its comments) and a fixed output shape | These travel with the reviewer, so every caller gets the same behavior |
 
-**Where the loop stays:** in the parent. The loop must edit code, and the reviewer is read-only. A subagent also cannot start another subagent (search summary, verify). So the agent is the reviewer, and whatever drives the rounds (a skill, or a rule in `AGENTS.md`) sits in the author's thread. My `review-loop` example follows this split: [`.claude/review-loop/`](../.claude/review-loop/README.md).
+**Where the loop stays:** in the parent. The loop must edit code, and the reviewer is read-only. A subagent also cannot start another subagent (search summary, verify). So the agent is the reviewer, and whatever drives the rounds (a skill, or a rule in `AGENTS.md`) sits in the author's thread. My `review-loop` example follows this split: [`.claude/skills/review-loop/`](../.claude/skills/review-loop/README.md).
 
 ## 5. Would a loop improve exploring?
 

@@ -175,5 +175,5 @@ Keep `AGENTS.md` for what is stable: structure and behavior. Put what changes, s
 - My `AGENTS.md`
 - [Anthropic: Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) (search summary)
 - [Cline: Memory Bank](https://docs.cline.bot/best-practices/memory-bank) (search summary)
-- The `knowledge` skill ([`.claude/knowledge/`](../.claude/knowledge/SKILL.md)), rule 9
+- The `knowledge` skill ([`.claude/skills/knowledge/`](../.claude/skills/knowledge/SKILL.md)), rule 9
 - Sections 5 and 6 (the split, the layout and the illustration for this repo) are my own reasoning

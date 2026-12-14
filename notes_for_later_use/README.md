@@ -14,6 +14,7 @@ flowchart LR
     E4["S02E04 reminders (11)"] --> L4["Week 2, Lecture 4: A2A and multi-agent collaboration"]
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
+    E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -126,3 +127,26 @@ Lecture README: [Week 3, Lecture 1](../Week3_Lecture_1_Product_Engineering/READM
 |---|---|---|---|---|
 | [2026-12-09-put-the-user-can-question-on-every-ticket-s03e01-note-06.md](2026-12-09-put-the-user-can-question-on-every-ticket-s03e01-note-06.md) | Put the user-can question on every ticket | Add the two outcome lines to five real tickets, set check dates, and see what they showed | outcome, ticket, definition of done, check date | 06 |
 | [2026-12-09-read-the-product-engineer-books-s03e01-note-11.md](2026-12-09-read-the-product-engineer-books-s03e01-note-11.md) | Read the product engineer books | Start with Getting Real and make one change after each book | books, Getting Real, Mom Test, Shape Up, Empowered | 11 |
+
+## S03E02: translating intent into agent work
+
+Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environment/README.md)
+
+| File | Name | What to review | Keywords | Note |
+|---|---|---|---|---|
+| [2026-12-13-add-product-context-beyond-the-code-s03e02-note-02.md](2026-12-13-add-product-context-beyond-the-code-s03e02-note-02.md) | Add product context that the code cannot show | Decide where vision, progress and current work live, who keeps them current, and what the agent reads on demand | product context, vision, progress, AGENTS.md, knowledge base | 02 |
+| [2026-12-13-review-coderabbit-checks-for-description-evidence-risk-s03e02-note-07.md](2026-12-13-review-coderabbit-checks-for-description-evidence-risk-s03e02-note-07.md) | Review the CodeRabbit checks | Try the warning-mode checks for description, evidence and door label on past PRs, then raise the trusted ones | CodeRabbit, custom check, merge risk, door, evidence | 07 |
+| [2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md](2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md) | Try grill-with-docs on a real plan | Read the tweet, install with my yes, run it on one fuzzy plan and decide: adopt, adapt or drop | grill-with-docs, interview, glossary, ADR | 08 |
+| [2026-12-13-organize-my-principles-of-work-s03e02-note-09.md](2026-12-13-organize-my-principles-of-work-s03e02-note-09.md) | Organize my principles of work | Pick a short list of names, decide where they live, give each a when-to-open line and an enforcer | principles, pstack, AI Working Guide, steering | 09 |
+| [2026-12-13-review-anatomy-skill-copy-s03e02-note-11.md](2026-12-13-review-anatomy-skill-copy-s03e02-note-11.md) | Review the anatomy skill copy | Read the omitted scripts and decide on install | anatomy, skill review, SVG | 11 |
+| [2026-12-13-try-show-me-for-design-and-pr-outlines-s03e02-note-12.md](2026-12-13-try-show-me-for-design-and-pr-outlines-s03e02-note-12.md) | Try show-me for design and PR outlines | Read the tweet, try it on a design talk and a PR outline | show-me, visual-pr, Mermaid | 12 |
+| [2026-12-13-try-an-interactive-review-page-for-a-change-s03e02-note-13.md](2026-12-13-try-an-interactive-review-page-for-a-change-s03e02-note-13.md) | Try an interactive review page for a change | Test on one small change: cost, PR use, hosting | review page, visual diff, presenting | 13 |
+| [2026-12-13-write-a-state-grid-and-try-three-layer-comparison-s03e02-note-14.md](2026-12-13-write-a-state-grid-and-try-three-layer-comparison-s03e02-note-14.md) | Write a state grid and try the three-layer comparison | Try on one real screen, then decide on screenshot baselines and a PR rule | visual comparison, state grid, Playwright | 14 |
+| [2026-12-13-add-a-coverage-check-to-my-readmes-s03e02-note-15.md](2026-12-13-add-a-coverage-check-to-my-readmes-s03e02-note-15.md) | Add a coverage check to my READMEs | Compare folder files with README rows, and try three levels on a work codebase | zoom levels, coverage, C4 | 15 |
+| [2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md](2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md) | Review the change-visualization tools on 2027-01-13 | Check the show-me pilot, CodeRabbit Explain availability and repository activity | maturity, pilot, show-me, Playwright | 16 |
+| [2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md](2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md) | Choose my lenses and read the code-graph tools | Decide the graph, the lenses and the coverage script; read tools before any install | knowledge graph, lens, code graph | 17 |
+| [2026-12-13-build-my-first-lab-s03e02-note-18.md](2026-12-13-build-my-first-lab-s03e02-note-18.md) | Build my first lab | Pick one hand-judged behaviour, build a small lab, decide what moves into an eval | lab, scenarios, checks, artifacts | 18 |
+| [2026-12-13-try-split-and-merge-context-exploration-s03e02-note-19.md](2026-12-13-try-split-and-merge-context-exploration-s03e02-note-19.md) | Try split-and-merge context exploration | Run the six-step exploration on one question and compare with one prompt | tree of thoughts, subagents, merge | 19 |
+| [2026-12-13-prototype-a-tree-controller-in-langgraph-s03e02-note-20.md](2026-12-13-prototype-a-tree-controller-in-langgraph-s03e02-note-20.md) | Prototype a tree controller in LangGraph, and test arena and swarm | Compare one attempt, arena, swarm partition, swarm race and my controller on one design choice and one coverage question | LangGraph, tree of thoughts, controller | 20 |
+| [2026-12-13-trial-cloud-browser-and-cloud-computer-against-playwright-s03e02-note-21.md](2026-12-13-trial-cloud-browser-and-cloud-computer-against-playwright-s03e02-note-21.md) | Trial a cloud browser and a cloud computer against Playwright | Run one trusted spec locally, on Browserbase and on Agent Computer, and compare | Playwright, Browserbase, Agent Computer | 21 |
+| [2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md](2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md) | Shared method for experiments on reasoning patterns and verification | The method the three experiments share: scoring, cost, controls and a stop rule | experiments, tree of thoughts, verification | 19, 20, 21 |

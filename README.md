@@ -84,7 +84,8 @@ flowchart LR
 | [Week2_Lecture_4_A2A_Multi+Agent+Collaboration](Week2_Lecture_4_A2A_Multi+Agent+Collaboration/) | Week 2, lecture 4 (S02E04) | A2A and multi-agent collaboration: when a task earns a subagent, agents as services, delegation, access to resources | subagent, handoff, judge, fan-out, hierarchy, team, swarm, verifier, recovery, json-rpc, agent card, tool boundary, client and server, exposure, binding, front door, replicas, checkpointer, permissions, contracts, manager agent, self-healing, long runs, autonomy, quorum, replanning, HITL as DAG | 22 | [README](Week2_Lecture_4_A2A_Multi+Agent+Collaboration/README.md) |
 | [Week2_Lecture_5_Agent_Reliability](Week2_Lecture_5_Agent_Reliability/) | Week 2, lecture 5 (S02E05) | Agent reliability: guardrails, observability and evals, with the judge metrics and where they run | tool call validation, pydantic, code mode sandbox, egress proxy, vendor sandboxes, findings from production data, multi-turn cases, eval anatomy, generalization, g-eval, deepeval, deterministic checks, rouge, bertscore, pass^k, jev, hosting options, jev as judge, local eval stack, guardrails, topic scope, strategy for a change comparison, campaign stages, flaky cases, replay as evidence, data residency | 17 | [README](Week2_Lecture_5_Agent_Reliability/README.md) |
 | [Week3_Lecture_1_Product_Engineering](Week3_Lecture_1_Product_Engineering/) | Week 3, lecture 1 (S03E01) | Product engineering: output to outcome, ownership, judgment, primitives and leverage | product engineer, outcome, ownership, software factory, delegation, abstraction, data connections, autonomy levels, permissions, code review, acceptance criteria, change quality, definition of done, subscriptions, primitives, adapters, product manager, learning with mind maps, books | 11 | [README](Week3_Lecture_1_Product_Engineering/README.md) |
-| [notes_for_later_use](notes_for_later_use/) | Weeks 2 and 3, all episodes | Short review reminders: what I want to check, decide or revisit later, by episode and lecture note | review, reminder, open question | 68 | [README](notes_for_later_use/README.md) |
+| [Week3_Lecture_2_SDLC_Development_Environment](Week3_Lecture_2_SDLC_Development_Environment/) | Week 3, lecture 2 (S03E02) | Translating intent into agent work: the AGENTS.md map, decision records, evidence and enforcement, review and visualization of a change, lab experiments, chain, tree and graph of thoughts with arena and swarm, and verification tools such as Playwright, Browserbase and Agent Computer | AGENTS.md, ADR, enforcement, CodeRabbit, show-me, lab, tree of thoughts, arena, swarm, Browserbase, Agent Computer | 21 | [README](Week3_Lecture_2_SDLC_Development_Environment/README.md) |
+| [notes_for_later_use](notes_for_later_use/) | Weeks 2 and 3, all episodes | Short review reminders: what I want to check, decide or revisit later, by episode and lecture note | review, reminder, open question | 84 | [README](notes_for_later_use/README.md) |
 | Course setup | Before lecture 1 | How to connect an agent to the course and start a Challenge, and known sign-in issues | challenge, mcp, sign-in | 2 | [how-to-start-mega-dev-challenge.md](how-to-start-mega-dev-challenge.md), [mega-mcp-auth-issues.md](mega-mcp-auth-issues.md) |
 
 ## Where to find what
@@ -111,20 +112,20 @@ For a topic that runs across lectures. Each link opens one note, and the folder 
 
 ## Example skills
 
-### Example skills I keep (not enabled)
+### Example skills I keep
 
-These are pinned, verbatim copies of other people's skills, kept as examples of good structure. Claude Code loads project skills from `.claude/skills/`, so these folders are **not loaded**. Each has a `SOURCE.md` with the repository, commit, version and license. Read the code before you enable or run anything.
-
-| Folder | What it is |
-|---|---|
-| [.claude/explainer/](.claude/explainer/SOURCE.md) | The `explainer` skill: Markdown with data blocks to an interactive HTML page |
-| [.claude/knowledge/](.claude/knowledge/SOURCE.md) | The `knowledge` skill: designs a knowledge base and leaves it a skill of its own |
-
-### Example skills I wrote (not enabled)
+These are pinned, verbatim copies of other people's skills, kept as examples of good structure. They sit in `.claude/skills/`, where Claude Code loads project skills, so the model can read them. Each has a `SOURCE.md` with the repository, commit, version and license. Read the code before you run anything. The status of each copy is in [CHANGELOG.md](CHANGELOG.md).
 
 | Folder | What it is |
 |---|---|
-| [.claude/review-loop/](.claude/review-loop/README.md) | A `review-loop` skill and a read-only `review-second-eyes` agent (`model: claude-sonnet-5-5` in its header): independent review before the PR, then the PR until CI and bots are green, `MAX = 3` rounds per loop, no merge. Built from [Lecture 5: 02](Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md). Not run yet |
+| [.claude/skills/explainer/](.claude/skills/explainer/SOURCE.md) | The `explainer` skill: Markdown with data blocks to an interactive HTML page |
+| [.claude/skills/knowledge/](.claude/skills/knowledge/SOURCE.md) | The `knowledge` skill: designs a knowledge base and leaves it a skill of its own |
+
+### Example skills I wrote
+
+| Folder | What it is |
+|---|---|
+| [.claude/skills/review-loop/](.claude/skills/review-loop/README.md) | A `review-loop` skill and a read-only `review-second-eyes` agent (`model: claude-sonnet-5-5` in its header): independent review before the PR, then the PR until CI and bots are green, `MAX = 3` rounds per loop, no merge. Built from [Lecture 5: 02](Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md). |
 | [.agents/fleet-lab/](.agents/fleet-lab/README.md) | `fleet-plan`, `fleet-run` and `fleet-worker` skills for Pi and Claude Code, a Pi runner script (a worktree per item, `xargs -P` cap), a Claude worker agent with `isolation: worktree`, and an installer that puts the skills in `.agents/skills/` with `.claude/skills/` symlinks. Built from [Lecture 5: 09](Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md). Windows versions (`install.ps1`, `run-pi-workers.ps1`). Shell logic tested with a stub `pi`. No model run yet. Read [Lecture 5: 10](Lecture_5_Workflows_not_tool_sets/10_Fleet_Lab_Threat_Model.md) before any run |
 
 ## The lecturer's reference setup
