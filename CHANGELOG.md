@@ -2,6 +2,17 @@
 
 What's done, what's in progress, and what gaps remain. This is the only place that tracks the state of the knowledge base. See [AGENTS.md](AGENTS.md).
 
+## Week 3 Lecture 3 — AI-native product development (in progress)
+
+### Done
+
+- **01 PR review deterministic skills** and **02 Several reviewers find different things** (2026-12-14) — from the S03E03 transcript, step two. Checked against Anthropic's skills post and docs, the Claude Code hooks guide, LangChain's workflow guide, five arXiv abstracts, and the Devin and Cursor docs. Note 02 then verified the open claims: the third-reviewer result (arXiv 2610.01471, appendix G.1), Bugbot now runs on Composer 2.5 (the "Cursor with Grok" pairing is not documented), and added what Anthropic, OpenAI, Cloudflare, Microsoft, Cursor and Devin do. Devin security strength and Bugbot resolution rate stay vendor or lecture claims; the Martian leaderboard could not be read.
+
+### Gaps
+
+- The S03E03 lesson text was not read in full, only the transcript's step two. Pillars one and three (quality pull requests, limiting the blast radius), the preview environment and the system recap are not covered yet.
+- The speaker's `ship` package was not read. Its behaviour is his description only.
+
 ## Week 3 Lecture 2 — Translating intent into agent work (in progress)
 
 Started: 2026-12-13. Folder: `Week3_Lecture_2_SDLC_Development_Environment/`. Sources: two lesson slides (ADR template, AGENTS.md map).
