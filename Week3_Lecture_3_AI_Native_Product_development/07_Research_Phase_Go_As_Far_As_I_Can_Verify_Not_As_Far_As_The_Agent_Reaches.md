@@ -35,7 +35,7 @@ flowchart LR
     style S fill:#2a7,stroke:#2a7,color:#fff
 ```
 
-Six inputs sit around me: conventions, prior decisions, product docs, the codebase map, constraints and the market. Red dots mark where exploration of each ends. For prior decisions and constraints a dotted line continues past the dashed edge, labelled "beyond our judgement" (my reading). The principle: go as far as we can still verify, not as far as the agent can reach.
+Six inputs sit around me: conventions, prior decisions, product docs, the codebase map, constraints and the market. Red dots mark where exploration of each ends. For prior decisions and constraints a dotted line continues past the dashed edge, labelled "beyond our judgement" (my reading). The principle: I go as far as I can still verify, not as far as the agent can reach.
 
 | Check before I accept a result | Passes when | Related |
 |---|---|---|
@@ -43,6 +43,8 @@ Six inputs sit around me: conventions, prior decisions, product docs, the codeba
 | Can I name how to check it? | A test, a source or evidence I can open | [05](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) |
 | Do separate explorations agree? | Split, merge and repeat give the same answer | [W3L2 19](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) |
 | Would I sign off on it? | Responsibility stays with me | [W3L1 03](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) |
+
+**Important in the figure:** the edge of what I can verify, not of what the agent reaches. **Not important:** the exact ring sizes.
 
 ## 3. How Lauren Tan supervises an agent that knows more than she does
 
@@ -61,7 +63,7 @@ She says she does not review abstract plans adversarially, because agents invent
 
 ## 4. What the repo and the sources confirm
 
-The skills exist and behave as described for `teach` (it runs `how` and `why`), `how`, `why`, `recall`, `architect` (it points to the arena for a large design), `technical-writing` (Diátaxis plus other standards) and the prototype and multi-phase-plan playbooks. The plan playbook says a PR counts as verified only when unit, live and perf boxes are checked. The specifics I could not confirm are in the fact-check.
+The skills exist. Their behaviour matches the descriptions only in part (see fact-check rows 4 and 5). For `teach` (it runs `how` and `why`), `how`, `why`, `recall`, `technical-writing` (Diátaxis plus other standards) and the prototype and multi-phase-plan playbooks. The plan playbook says a PR counts as verified only when unit, live and perf boxes are checked. The specifics I could not confirm are in the fact-check.
 
 ## 5. What others say
 

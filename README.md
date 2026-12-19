@@ -16,8 +16,8 @@ It is **not a codebase**. The output is Markdown with Mermaid diagrams that I re
 A lecture is one author's view at one moment. It can be outdated, stale, or wrong. So nothing is copied into a note unchecked.
 
 - **I check each key claim against industry standards and current sources.** Vendor docs, specifications, papers and official repositories come first. Blogs and social posts come last.
-- **The checks are current for Q4 2026 to Q1 2027.** Most are dated November 2026. Models, harnesses, prices and vendor docs change within weeks, so a "fact" here is only valid inside that window. Re-check before you present.
-- **Every note ends with a fact-check table.** Each claim gets a verdict, the source and the date:
+- **The checks are current for Q4 2026 to Q1 2027.** Most are dated November and December 2026. Models, harnesses, prices and vendor docs change within weeks, so a "fact" here is only valid inside that window. Re-check before you present.
+- **Every note from Lecture 3 on ends with a fact-check table.** Each claim gets a verdict, the source and the date:
 
 | Verdict | Meaning |
 |---|---|
@@ -30,7 +30,7 @@ A lecture is one author's view at one moment. It can be outdated, stale, or wron
 - **I keep my own reasoning apart.** Each note's Sources section says which parts are mine and not from the lecture or the sources.
 - **I check examples by running them or by reading their results,** and the note says which one I did. A search summary is not a primary source, and the note says when that is all we had.
 
-**Coverage of the checks.** The Lecture 3 and Lecture 4 notes carry full fact-check tables. The Lecture 1 and 2 notes mark their sources and my own reasoning but have no fact-check tables, so their time-sensitive claims (models, tool behavior, limits, versions) have no check date.
+**Coverage of the checks.** The Lecture 3 to Lecture 5 notes and the Week 2 and Week 3 notes carry fact-check tables. The Lecture 1 and 2 notes mark their sources and my own reasoning but have no fact-check tables, so their time-sensitive claims (models, tool behavior, limits, versions) have no check date.
 
 ```mermaid
 flowchart LR
@@ -85,9 +85,9 @@ flowchart LR
 | [Week2_Lecture_5_Agent_Reliability](Week2_Lecture_5_Agent_Reliability/) | Week 2, lecture 5 (S02E05) | Agent reliability: guardrails, observability and evals, with the judge metrics and where they run | tool call validation, pydantic, code mode sandbox, egress proxy, vendor sandboxes, findings from production data, multi-turn cases, eval anatomy, generalization, g-eval, deepeval, deterministic checks, rouge, bertscore, pass^k, jev, hosting options, jev as judge, local eval stack, guardrails, topic scope, strategy for a change comparison, campaign stages, flaky cases, replay as evidence, data residency | 17 | [README](Week2_Lecture_5_Agent_Reliability/README.md) |
 | [Week3_Lecture_1_Product_Engineering](Week3_Lecture_1_Product_Engineering/) | Week 3, lecture 1 (S03E01) | Product engineering: output to outcome, ownership, judgment, primitives and leverage | product engineer, outcome, ownership, software factory, delegation, abstraction, data connections, autonomy levels, permissions, code review, acceptance criteria, change quality, definition of done, subscriptions, primitives, adapters, product manager, learning with mind maps, books | 11 | [README](Week3_Lecture_1_Product_Engineering/README.md) |
 | [Week3_Lecture_2_SDLC_Development_Environment](Week3_Lecture_2_SDLC_Development_Environment/) | Week 3, lecture 2 (S03E02) | Translating intent into agent work: the AGENTS.md map, decision records, evidence and enforcement, review and visualization of a change, lab experiments, chain, tree and graph of thoughts with arena and swarm, and verification tools such as Playwright, Browserbase and Agent Computer | AGENTS.md, ADR, enforcement, CodeRabbit, show-me, lab, tree of thoughts, arena, swarm, Browserbase, Agent Computer | 21 | [README](Week3_Lecture_2_SDLC_Development_Environment/README.md) |
-| [Week3_Lecture_3_AI_Native_Product_development](Week3_Lecture_3_AI_Native_Product_development/) | Week 3, lecture 3 (S03E03) | AI-native product development: deterministic skills, several AI reviewers, a PR review skill blueprint and verification skills | deterministic skill, state machine, script, hook, AI reviewer, CodeRabbit, Bugbot, Devin, blueprint, verification skill, feature map | 10 | [README](Week3_Lecture_3_AI_Native_Product_development/README.md) |
+| [Week3_Lecture_3_AI_Native_Product_development](Week3_Lecture_3_AI_Native_Product_development/) | Week 3, lecture 3 (S03E03) | AI-native product development: deterministic skills, several AI reviewers, a PR review skill blueprint, verification skills and feature maps, background agents and the plan, research with AI, the engineer's position, cloud agents and feedback signals | deterministic skill, AI reviewer, CodeRabbit, Bugbot, Devin, blueprint, verification skill, feature map, background agents, research phase, organization, cloud agents, signals, sandbox | 10 | [README](Week3_Lecture_3_AI_Native_Product_development/README.md) |
 | [notes_for_later_use](notes_for_later_use/) | Weeks 2 and 3, all episodes | Short review reminders: what I want to check, decide or revisit later, by episode and lecture note | review, reminder, open question | 85 | [README](notes_for_later_use/README.md) |
-| [real_researchers](real_researchers/) | Outside the course | Short research on real product questions: why a client pays for my agent, what the market does, and proposals with diagrams | build or buy, MCP, harness, outcome pricing, AG-UI, A2A, personalization | 1 | [README](real_researchers/README.md) |
+| [real_researchers](real_researchers/) | Outside the course | Short research on real product questions: why a client pays for my agent, what the market does, and proposals with diagrams | build or buy, MCP, harness, outcome pricing, AG-UI, A2A, failure-driven checks | 1 | [README](real_researchers/README.md) |
 | Course setup | Before lecture 1 | How to connect an agent to the course and start a Challenge, and known sign-in issues | challenge, mcp, sign-in | 2 | [how-to-start-mega-dev-challenge.md](how-to-start-mega-dev-challenge.md), [mega-mcp-auth-issues.md](mega-mcp-auth-issues.md) |
 
 ## Improvement map
@@ -131,7 +131,7 @@ What the agent can call and what procedures it follows, and how to improve both.
 | Improving skills: code, focus, invocation, evals | [Lecture 2 07 skill shaper how to improve…](Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md), [W2 L2 14 Execution Flows Skill Tool Or…](Week2_Lecture_2_Building_an_Agent/14_Execution_Flows_Skill_Tool_Or_Workflow.md), [Lecture 5 01 Skill Or Agent For Explore…](Lecture_5_Workflows_not_tool_sets/01_Skill_Or_Agent_For_Explore_Loops.md), [Lecture 5 04 Executable Markdown Skills As Programs](Lecture_5_Workflows_not_tool_sets/04_Executable_Markdown_Skills_As_Programs.md), [Lecture 5 08 Skills As Building Blocks](Lecture_5_Workflows_not_tool_sets/08_Skills_As_Building_Blocks.md), [Lecture 3 13 Knowledge Skill Anatomy](Lecture_3_Simplify_Codebase_&_Knowledge_Base/13_Knowledge_Skill_Anatomy.md), [Lecture 4 18 Sharing Approved Skills AI Marketplace](Lecture_4_Harness/18_Sharing_Approved_Skills_AI_Marketplace.md) |
 | Verification skills: create and maintain | [W3 L3 04 Verification Skills Generate The…](Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md), [W3 L3 05 Verification Skills Evidence When…](Week3_Lecture_3_AI_Native_Product_development/05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) |
 | Hooks | [Lecture 2 03 lifecycle hooks](Lecture_2_Context_Agents_md_Skills_Tools/3_lifecycle_hooks.md), [Lecture 2 13 hooks in practice](Lecture_2_Context_Agents_md_Skills_Tools/13_hooks_in_practice.md), [W2 L1 20 Loop Hooks Declared](Week2_Lecture_1_Agent_Primitives/20_Loop_Hooks_Declared.md) |
-| Skills I wrote | [review-loop](.claude/skills/review-loop/README.md), [write-adr](.claude/skills/write-adr/SKILL.md) |
+| Skills I wrote | [review-loop](.claude/skills/review-loop/README.md), [write-adr](.claude/skills/write-adr/SKILL.md), [feature-map](.claude/skills/feature-map/SKILL.md), [create-verification-skill](.claude/skills/create-verification-skill/SKILL.md), [maintain-verification-skill](.claude/skills/maintain-verification-skill/SKILL.md) |
 
 ### 4. Guardrails
 
@@ -172,6 +172,7 @@ How people and agents work together day to day.
 | Team tool stack and automation | [Lecture 4 04 Computers md Fleet Infrastructure](Lecture_4_Harness/04_Computers_md_Fleet_Infrastructure.md), [Lecture 4 09 Teamwork Knowledge Base Tool Stack](Lecture_4_Harness/09_Teamwork_Knowledge_Base_Tool_Stack.md), [Lecture 4 10 Automation Repository Agents](Lecture_4_Harness/10_Automation_Repository_Agents.md), [Lecture 4 11 Cloud Coding Agents](Lecture_4_Harness/11_Cloud_Coding_Agents.md) |
 | Fleets and orchestration | [Lecture 4 07 Multi Agent Coordination](Lecture_4_Harness/07_Multi_Agent_Coordination.md), [Lecture 4 13 Herdr vs Orca Agent Orchestration](Lecture_4_Harness/13_Herdr_vs_Orca_Agent_Orchestration.md), [Lecture 4 14 What Agent Fleets Need Beyond…](Lecture_4_Harness/14_What_Agent_Fleets_Need_Beyond_Spawning.md), [Lecture 5 06 Run The Fleet On A…](Lecture_5_Workflows_not_tool_sets/06_Run_The_Fleet_On_A_Remote_Seat.md), [Lecture 5 07 Herdr Or Orca For My…](Lecture_5_Workflows_not_tool_sets/07_Herdr_Or_Orca_For_My_Fleet.md), [Lecture 5 09 Local Fleet Lab Sandboxes And…](Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md) |
 | Agent-first lab and the AI factory | [W3 L2 17 AI Factory And Code Lenses](Week3_Lecture_2_SDLC_Development_Environment/17_AI_Factory_And_Code_Lenses.md), [W3 L2 18 Lab Interactive Experiments Agent First…](Week3_Lecture_2_SDLC_Development_Environment/18_Lab_Interactive_Experiments_Agent-First_Approach.md), [Lecture 5 03 The Gap Build Speed Vs…](Lecture_5_Workflows_not_tool_sets/03_The_Gap_Build_Speed_Vs_Keeping_Up.md), [Lecture 5 05 Agents Maintain The Tools I…](Lecture_5_Workflows_not_tool_sets/05_Agents_Maintain_The_Tools_I_Review.md) |
+| Scaling past one machine | [W3 L3 09 Cloud Agents](Week3_Lecture_3_AI_Native_Product_development/09_Cloud_Agents.md), [Lecture 4 11 Cloud Coding Agents](Lecture_4_Harness/11_Cloud_Coding_Agents.md) |
 
 ### 7. SDLC and pull request review
 
@@ -186,6 +187,7 @@ From the ticket to the merge: quality, evidence, review, and showing what change
 | Several reviewers and what industry does | [W3 L3 03 Several Reviewers Find Different Things…](Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md) |
 | Showing a change | [W3 L2 11 Anatomy Skill Draws An Idea…](Week3_Lecture_2_SDLC_Development_Environment/11_Anatomy_Skill_Draws_An_Idea_As_A_Working_Machine_At_A_High_Cost.md), [W3 L2 12 Show Me Skill Replaces Prose…](Week3_Lecture_2_SDLC_Development_Environment/12_Show_Me_Skill_Replaces_Prose_With_The_Smallest_Visual.md), [W3 L2 13 An Interactive Review Page Lets…](Week3_Lecture_2_SDLC_Development_Environment/13_An_Interactive_Review_Page_Lets_The_Human_Judge_A_Change_Before_It_Is_Built.md), [W3 L2 14 CodeRabbitExplain vs GithubImage vs PlaywrightToHaveScreenshot…](Week3_Lecture_2_SDLC_Development_Environment/14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md), [W3 L2 15 One Map With Zoom Levels…](Week3_Lecture_2_SDLC_Development_Environment/15_One_Map_With_Zoom_Levels_Counts_And_A_Lens_Lets_Me_Move_Between_Levels.md), [W3 L2 16 Show Diff Change Tools](Week3_Lecture_2_SDLC_Development_Environment/16_Show_Diff_Change_Tools.md) |
 | Exploring with trees and swarms | [W3 L2 19 Chain Tree Graph Of Thoughts…](Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md), [W3 L2 20 Arena Swarm ToT GoT And…](Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md), [W3 L3 06 Background Agents Find Edge Cases…](Week3_Lecture_3_AI_Native_Product_development/06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) |
+| Feedback and signals for agents | [W3 L3 10 Feedback Structures For Agents](Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md), [W3 L3 05 Verification Skills Evidence](Week3_Lecture_3_AI_Native_Product_development/05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) |
 
 ## Where to find what
 
@@ -208,6 +210,7 @@ For a topic that runs across lectures. Each link opens one note, and the folder 
 | Models, routing and cost | [Lecture 4 08](Lecture_4_Harness/08_Settings_Model_Routing_Cost.md), [Lecture 4 17](Lecture_4_Harness/17_Cost_Per_Task.md), [W2 L2 01](Week2_Lecture_2_Building_an_Agent/01_LLM_vs_Classification.md), [W2 L2 11](Week2_Lecture_2_Building_an_Agent/11_Model_Routing_In_LangGraph.md), [W2 L2 13](Week2_Lecture_2_Building_an_Agent/13_LLM_Adapters_And_Gateway.md) |
 | Evals and review | [W2 L1 15](Week2_Lecture_1_Agent_Primitives/15_Trace_A_Run_And_Size_Its_Step_Limit.md), [W2 L1 16](Week2_Lecture_1_Agent_Primitives/16_Evals_For_Agent_Changes.md), [Lecture 5 02](Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md), [W2 L3 12](Week2_Lecture_3_MCP_MCP+Resources_Skills/12_Self_Evolution_Of_Harness_On_Event.md), [W2 L5 01](Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md), [W2 L5 02](Week2_Lecture_5_Agent_Reliability/02_Jev_TypeSafe_Model_Hosted_Only_Cheap_And_Fast_But_Not_A_Replacement_For_An_LLM_Judge.md), [W2 L5 03](Week2_Lecture_5_Agent_Reliability/03_Jev_As_A_Cheap_First_Stage_Judge_Validated_Against_My_Labels.md), [W2 L5 07](Week2_Lecture_5_Agent_Reliability/07_Strategy_Runs_Per_Case_Follow_The_Case_Count_Pairs_Are_Built_Inside_Scenarios_And_A_Failing_Case_Is_Diagnosed_From_Its_Repeats_And_Trace.md), [W2 L5 08](Week2_Lecture_5_Agent_Reliability/08_A_Campaign_Runs_In_Three_Stages_And_I_Validate_With_A_Threshold_To_Gate_Scenarios_To_Locate_And_Cases_To_Explain.md), [W2 L5 09](Week2_Lecture_5_Agent_Reliability/09_A_Flaky_Case_Is_Read_At_Its_First_Divergent_Step_And_The_Models_Own_Explanation_Is_A_Hypothesis_I_Test_By_Replay.md), [W2 L5 14](Week2_Lecture_5_Agent_Reliability/14_Replay_Is_Evidence_Only_As_A_Controlled_Experiment_One_Changed_Thing_A_Placebo_Edit_Stubbed_Tools_And_Counts_And_A_Confirmed_Fix_Becomes_A_Regression_Case.md), [W2 L5 04](Week2_Lecture_5_Agent_Reliability/04_Local_Eval_Stack_With_Only_The_Judge_Endpoint_Exposed.md), [W3L1 04](Week3_Lecture_1_Product_Engineering/04_PR_Quality_Starts_In_The_Ticket.md), [W3L1 05](Week3_Lecture_1_Product_Engineering/05_Change_Quality_Recommendations.md), [W3L1 06](Week3_Lecture_1_Product_Engineering/06_Done_Means_The_User_Can.md) |
 | Knowledge base | [Lecture 3 01](Lecture_3_Simplify_Codebase_&_Knowledge_Base/01_Simplify_First_Knowledge_Guardrails.md), [Lecture 3 05](Lecture_3_Simplify_Codebase_&_Knowledge_Base/05_Knowledge_As_Files_For_Agents.md), [Lecture 3 13](Lecture_3_Simplify_Codebase_&_Knowledge_Base/13_Knowledge_Skill_Anatomy.md), [Lecture 5 05](Lecture_5_Workflows_not_tool_sets/05_Agents_Maintain_The_Tools_I_Review.md) |
+| Verification, edge cases, research phase, signals (W3 L3) | [W3 L3 04](Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md), [W3 L3 06](Week3_Lecture_3_AI_Native_Product_development/06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md), [W3 L3 07](Week3_Lecture_3_AI_Native_Product_development/07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md), [W3 L3 10](Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md) |
 
 ## Example skills
 
@@ -218,6 +221,7 @@ These are pinned, verbatim copies of other people's skills, kept as examples of 
 | Folder | What it is |
 |---|---|
 | [.claude/skills/explainer/](.claude/skills/explainer/SOURCE.md) | The `explainer` skill: Markdown with data blocks to an interactive HTML page |
+| [.claude/skills/anatomy/](.claude/skills/anatomy/SOURCE.md) | The `anatomy` skill: draws an idea as an isometric SVG figure. A pinned copy |
 | [.claude/skills/knowledge/](.claude/skills/knowledge/SOURCE.md) | The `knowledge` skill: designs a knowledge base and leaves it a skill of its own |
 
 ### Example skills I wrote
@@ -327,6 +331,16 @@ limen runs on macOS and Linux. My notes read the commit `01fc400`: [Lecture 4: 0
 | [Grok Bot](https://docs.grok.com/grok-bot/routine-triggers) | Routines woken by triggers, the example for the Subscriptions primitive | [07](Week3_Lecture_1_Product_Engineering/07_Grokbot_Subscriptions_Primitive.md) |
 | [Agent Ready](https://www.agentready.org/) | Named for looking at what existing systems can offer agents | Not yet covered |
 
+### Tools and skills the lecture names (S03E03)
+
+| Name | What it does | Notes |
+|---|---|---|
+| [create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md), [maintain-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/maintain-verification-skill/SKILL.md) | Generate a skill that drives my app, and keep its feature map honest | [W3 L3 04](Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) |
+| CodeRabbit, Bugbot, Devin | AI reviewers that find different things | [W3 L3 03](Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md) |
+| [Claude Code cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web), [Codex cloud](https://learn.chatgpt.com/docs/cloud) | Cloud agents for work beyond one machine | [W3 L3 09](Week3_Lecture_3_AI_Native_Product_development/09_Cloud_Agents.md) |
+| [security-audit skill](https://github.com/cloudflare/security-audit-skill), [Sentry](https://sentry.io/) | Scheduled security checks, errors reported to agents | [W3 L3 10](Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md) |
+| The speaker's `ship` package | Walks the steps to merge and deploy | Not read |
+
 ## Repository rules
 
 The rules for working in this repo are in [AGENTS.md](AGENTS.md). [CLAUDE.md](CLAUDE.md) only imports it. The main ones:
@@ -334,7 +348,7 @@ The rules for working in this repo are in [AGENTS.md](AGENTS.md). [CLAUDE.md](CL
 - Check what already exists before writing. Extend or link, do not duplicate.
 - Fact-check the lecturer. Fix outdated facts in the body and everywhere they repeat.
 - Diagrams are Mermaid only.
-- **Content scope:** the notes hold how I think, analyze and struggle. They never hold Aras business secrets, customer data, PII, credentials or other Restricted Data. Examples are abstracted. Internal tools go through the [AI Solutions Catalog](http://aitools.aras.com/).
+- **Content scope:** the notes hold how I think, analyze and struggle. They never hold Aras business secrets, customer data, PII, credentials or other Restricted Data. Examples are abstracted.
 - Never read or print `.env`, `github.pat` or `configuration.txt`.
 - Do not commit unless asked. One branch per lecture.
 - These notes are drafted with AI assistance (Claude Code). When you share one outside this repository, add: "Prepared with AI assistance; reviewed and validated by [Name]."

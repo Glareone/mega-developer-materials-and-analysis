@@ -2,7 +2,7 @@
 
 > When I run out of machine, I do not buy hardware first. Step one is two tasks in parallel in git worktrees on my machine. Step two is delegating execution to a cloud agent. Each step takes my attention away from the work, so the task I hand over must already name the gaps and design flaws.
 
-Related: [08 Product engineer position](08_Product_Engineer_Position_Within_Organization.md) · [06 Background agents and the plan](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [Lecture 4: 11 Cloud coding agents](../Lecture_4_Harness/11_Cloud_Coding_Agents.md) · [Lecture 5: 09 Local fleet lab, sandboxes and worktrees](../Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md) · [Lecture 5: 06 Remote seat](../Lecture_5_Workflows_not_tool_sets/06_Run_The_Fleet_On_A_Remote_Seat.md)
+Related: [08 Product engineer position](08_Product_Engineer_Position_Within_Organization.md) · [06 Background agents and the plan](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [Lecture 4: 11 Cloud coding agents](../Lecture_4_Harness/11_Cloud_Coding_Agents.md) · [Lecture 5: 09 Local fleet lab, sandboxes and worktrees](../Lecture_5_Workflows_not_tool_sets/09_Local_Fleet_Lab_Sandboxes_And_Worktrees.md) · [Lecture 5: 06 Remote seat](../Lecture_5_Workflows_not_tool_sets/06_Run_The_Fleet_On_A_Remote_Seat.md) · [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md)
 
 Source: S03E03 lesson, the passage on resource limits and schedules (one sentence names cloud agents). The Claude Code cloud facts come from its documentation page, read 2026-12-19. I ran nothing.
 

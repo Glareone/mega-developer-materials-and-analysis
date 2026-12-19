@@ -1,8 +1,8 @@
 # 06. Background agents find the edge cases, and I keep the plan under control with evidence, a round cap and my own decisions
 
-> In the lecture's crossfade example three background agents explore, research and draw a dependency graph while the main thread stays short, and the plan grows from three steps to three steps plus edge cases. Edge cases come from four sources with four kinds of evidence. A plan stays safe when each case has a source and a check, rounds are capped, and numbers stay my decision.
+> In the lecture's crossfade example three background agents explore, research and draw a dependency graph while the main thread stays short, and the plan grows from three steps (v1) to three steps plus three edge cases (v2) to a plan with a gapless exemption and a fade-length setting (v3). Edge cases come from four sources with four kinds of evidence. A plan stays safe when each case has a source and a check, rounds are capped, and numbers stay my decision.
 
-Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [05 Evidence](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [W3L2 19 Chain, tree and graph of thoughts](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) · [W3L2 20 Arena, swarm, ToT, GoT](../Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md) · [W2 L4 10 Parallel recovery needs independence](../Week2_Lecture_4_A2A_Multi+Agent+Collaboration/10_Parallel_Recovery_Needs_Independence_And_Selection.md) · [feature map](../docs/feature-map/README.md) · [07 Research: go as far as I can verify](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [08 Product engineer position within the organization](08_Product_Engineer_Position_Within_Organization.md)
+Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [05 Evidence](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [W3L2 19 Chain, tree and graph of thoughts](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) · [W3L2 20 Arena, swarm, ToT, GoT](../Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md) · [W2 L4 10 Parallel recovery needs independence](../Week2_Lecture_4_A2A_Multi+Agent+Collaboration/10_Parallel_Recovery_Needs_Independence_And_Selection.md) · [feature map](../docs/feature-map/README.md) · [07 Research: go as far as I can verify](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [08 Product engineer position within the organization](08_Product_Engineer_Position_Within_Organization.md) · [09 Cloud agents](09_Cloud_Agents.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md)
 
 Source: the lecture figure, the Claude Code sub-agents page, and my notes linked above, read 2026-12-19. I ran nothing.
 
@@ -22,7 +22,7 @@ I ask for crossfade and say the plan must handle edge cases. A plan found by age
 
 ## 2. What the figure shows
 
-![Main thread, three background agents with shared notes, and a plan that grows from v1 to v3](img/feature_map_cross_fade_example.png)
+![Main thread, three background agents with shared notes, and a plan that grows from v1 to v3](img/feature-map-cross-fade-example.png)
 
 ```mermaid
 sequenceDiagram
@@ -56,7 +56,7 @@ I read the story this way: the main thread stays short because results return as
 
 | Case | Signal | How I read it | What I check |
 |---|---|---|---|
-| A case from the code that the map lacks | Explore finds "no preload", the map has no such link | The map drifted | Add the link with its source (feature-map, Record mode) |
+| A case from the code that the map lacks | Explore finds "no preload", the map has no such link | The map drifted | Add the link with its source (feature-map, record what a fix taught) |
 | A number from research | "0 to 12 s in other players" | A range, not a requirement. External text can be wrong or old | Source and date. Claude Code scans each subagent's final report for text imitating its own output, but I still read it |
 | Two agents disagree or repeat | Same case twice, or opposite advice | The paths were not independent | Merge step flags conflicts, as in [W3L2 19](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) |
 | The plan grows every round | 3 steps, then plus 3 cases, then plus 2 | Scope creep | Cap the rounds, for example 3 as in `review-loop`, and park cases that have no evidence |
@@ -111,7 +111,7 @@ The table is my mapping of the lecturer's idea. The vendor docs agree with its c
 | [review-loop](../.claude/skills/review-loop/README.md) | The round cap and the independent reviewer | Is a cap of three rounds enough? |
 | [write-adr](../.claude/skills/write-adr/SKILL.md) | Record a decision the plan surfaces | Is the Confirmation section a real check? |
 
-None of the first three has been run. The map of these notes is in [docs/feature-map](../docs/feature-map/README.md).
+The map of these notes is in [docs/feature-map](../docs/feature-map/README.md).
 
 ## Cautions
 
@@ -135,8 +135,8 @@ Background agents let the main thread stay short while the plan collects edge ca
 | 1 | The figure shows three background agents, shared notes and a plan that grows to v3 | **Agrees** with the figure | lecture figure | 2026-12-19 |
 | 2 | A subagent runs in its own context, tool calls stay out of the main context and a summary returns | **Agrees** | [Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents) | 2026-12-19 |
 | 3 | Claude Code scans each subagent's final report and escapes text that imitates its own output | **Agrees** | same page, "Subagent output scanning" | 2026-12-19 |
-| 4 | At least 20 subagents run at once by default, and nesting is allowed up to three layers | **Agrees**, may change | same page | 2026-12-19 |
-| 5 | Multi-agent use is near 15 times the tokens of a chat | **Agrees** with Anthropic as cited in note 19 | [W3L2 19](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) | 2026-12-13 |
+| 4 | At least 20 subagents run at once by default (v2.1.217 or later), and nesting is allowed up to three layers | **Agrees**, may change | same page | 2026-12-19 |
+| 5 | Multi-agent use is near 15 times the tokens of a chat | **Agrees** (read on the primary page: about 15 times the tokens of a chat) | [W3L2 19](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) | 2026-12-13 |
 | 6 | The loop improves plans | **Lecture-specific (opinion).** No measurement found. Verify before presenting | none | 2026-12-19 |
 | 7 | The plan states what and how it is proven, stays short, and loops stay short until unsupervised runs are trusted | **Lecture-specific.** Agrees with the vendor advice to give the agent a check that returns pass or fail | [Claude Code best practices](https://code.claude.com/docs/en/best-practices), the lecturer | 2026-12-19 |
 | 8 | Claude Code has plan, acceptEdits, auto and bypassPermissions modes | **Agrees** | [CLI reference](https://code.claude.com/docs/en/cli-reference) | 2026-12-19 |

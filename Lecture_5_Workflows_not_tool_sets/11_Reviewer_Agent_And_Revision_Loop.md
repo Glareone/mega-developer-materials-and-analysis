@@ -2,7 +2,7 @@
 
 > The procedure is a skill and the limits are an agent file: the reviewer gets the diff and the intent, returns findings with evidence, and the loop stops after three rounds.
 
-Related: [02 Before the merge](02_Merge_Review_Second_Pair_Of_Eyes.md) · [12 The way back](12_The_Way_Back_After_The_Merge.md) · [01 Skill or agent for exploring](01_Skill_Or_Agent_For_Explore_Loops.md) · [13 Sol-loop history](13_How_The_Sol_Loop_Got_Here.md)
+Related: [02 Before the merge](02_Merge_Review_Second_Pair_Of_Eyes.md) · [12 The way back](12_The_Way_Back_After_The_Merge.md) · [01 Skill or agent for exploring](01_Skill_Or_Agent_For_Explore_Loops.md) · [13 Sol-loop history](13_How_The_Sol_Loop_Got_Here.md) · [W3L3 04 Verification skills](../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 01 PR review deterministic skills](../Week3_Lecture_3_AI_Native_Product_development/01_PR_Review_Deterministic_Skills.md)
 
 Source: S01E05 transcript (the sol-loop), and the pages in Sources. Checked 2026-11-09.
 

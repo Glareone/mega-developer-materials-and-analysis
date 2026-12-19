@@ -27,3 +27,4 @@ What an MCP server shares with the harness: tools, resources, skills, instructio
 ## How to verify
 
 - Each claim in the note's fact-check table has a source and a date. Recheck the date before presenting.
+- Run the repo link check over the notes in the Links section. Expected: no broken links.

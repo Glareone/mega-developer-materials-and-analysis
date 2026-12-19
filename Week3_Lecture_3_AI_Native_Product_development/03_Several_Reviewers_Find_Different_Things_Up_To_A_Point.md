@@ -24,7 +24,7 @@ The speaker runs three AI reviewers and sees that each catches something differe
 
 ## 2. What the speaker says
 
-He uses Cursor Bugbot, CodeRabbit and Devin, all free for him to try, and has not tuned any. Devin is "particularly really good at finding security problems"; if he had to keep one it would be Bugbot, which finds what he looks for more often. He adds that a fourth reviewer would probably find more, that the reviewer must not be the implementer, and that deterministic checks matter because AI reviewers cost money. Grok is not mentioned in the transcript.
+He uses Cursor Bugbot, CodeRabbit and Devin, all free for him to try, and has not tuned any. Devin is "particularly really good at finding security problems"; if he had to keep one it would be Bugbot, which finds what he looks for more often. He adds that a fourth reviewer would probably find more, that the reviewer must not be the implementer, and that deterministic checks matter because AI reviewers cost money.
 
 ```mermaid
 flowchart TD
@@ -72,12 +72,12 @@ Patterns across them: every PR is reviewed; specialists plus a coordinator; find
 | One security reviewer | Vulnerabilities, with a CWE |
 | A reviewer that is not the implementer | Fresh context, ideally another model or prompt perspective |
 
-My proposal: start with deterministic checks and one AI reviewer, add a second only after I see what the first misses, and add a third only if I can measure what it adds. This repo has one AI reviewer, CodeRabbit. Its PR 24 findings were mostly consistency and rule violations in notes, not security, which fits a general reviewer.
+My proposal: start with deterministic checks and one AI reviewer, add a second only after I see what the first misses, and add a third only if I can measure what it adds. This repo has one AI reviewer, CodeRabbit. Its PR 24 findings were mostly consistency and rule violations (see the CHANGELOG entry on the CodeRabbit review of PR 24) in notes, not security, which fits a general reviewer.
 
 ## Cautions
 
 - Vendor numbers are their own. Cursor reports that over 79% of Bugbot's findings are resolved at merge, judged by its own method.
-- The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. Secondary sources show Devin and Bugbot ahead on precision and CodeRabbit ahead on recall. I use no figure.
+- The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. I use no figure.
 - The third-reviewer result is one study on planted errors in documents and code, not on real PRs.
 - Union recall always rises with a second imperfect reviewer. I count false positives too.
 
@@ -101,9 +101,8 @@ Different reviewers find partly different things, a static analyzer and an AI re
 | 4 | Bugbot finds the most of what he looks for | **Lecture-specific (opinion)**. Cursor reports its own resolution rate | [Cursor changelog](https://cursor.com/changelog/05-11-26) | 2026-12-14 |
 | 5 | The reviewer must differ from the implementer | **Agrees** in practice. The cross-model study did not show a significant gain from a different model | [arXiv 2610.01471](https://arxiv.org/abs/2610.01471) | 2026-12-14 |
 | 6 | Deterministic checks matter because AI review costs money | **Agrees**. The static analyzer and AI cover different vulnerabilities | [arXiv 2610.38617](https://arxiv.org/abs/2610.38617) | 2026-12-14 |
-| 7 | Cursor with Grok finds general mistakes | **Differs**. Cursor says Composer 2.5 powers Bugbot. Cursor co-trained Grok 4.5 with SpaceXAI in July 2026 as a general model, and the site now reads "Cursor is now Grok Build". I found no source that says Grok runs Bugbot | [Bugbot changelog](https://cursor.com/changelog/bugbot-updates-june-2026), [Grok 4.5](https://cursor.com/blog/grok-4-5) | 2026-12-14 |
-| 8 | Mature teams run specialist reviewers, verify findings and tier depth | **Agrees** for Anthropic, OpenAI and Cloudflare, from their own posts | the pages in section 4 | 2026-12-14 |
-| 9 | Microsoft's AI reviewer covers over 90% of PRs | **Agrees**, by Microsoft's own report | [Microsoft](https://devblogs.microsoft.com/engineering-at-microsoft/enhancing-code-quality-at-scale-with-ai-powered-code-reviews/) | 2026-12-14 |
+| 7 | Mature teams run specialist reviewers, verify findings and tier depth | **Agrees** for Anthropic, OpenAI and Cloudflare, from their own posts | the pages in section 4 | 2026-12-14 |
+| 8 | Microsoft's AI reviewer covers over 90% of PRs | **Agrees**, by Microsoft's own report | [Microsoft](https://devblogs.microsoft.com/engineering-at-microsoft/enhancing-code-quality-at-scale-with-ai-powered-code-reviews/) | 2026-12-14 |
 
 ## Sources
 

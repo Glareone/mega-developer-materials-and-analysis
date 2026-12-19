@@ -2,7 +2,7 @@
 
 > The author's guide says when to use the two skills and what a failed proof means. Public issues on the plugin repo show real failures: false "ready", journeys that stay green with the feature broken, and a browser-only map. Research shows green checks can lie. I found no study that measures the skills themselves.
 
-Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [W3L2 04 Done is a claim until the agent shows evidence](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3L2 21 Agent verifies](../Week3_Lecture_2_SDLC_Development_Environment/21_Agent_Verifies_Browserbase_AgentComputer.md) · [W2 L5 01 G-Eval, code checks come first](../Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md)
+Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [W3L2 04 Done is a claim until the agent shows evidence](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3L2 21 Agent verifies](../Week3_Lecture_2_SDLC_Development_Environment/21_Agent_Verifies_Browserbase_AgentComputer.md) · [W2 L5 01 G-Eval, code checks come first](../Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [W3L3 07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md)
 
 Source: the pstack guide chapters 6 and 10, the skill files, public issues and pull requests of `cursor/plugins`, and arXiv abstracts, read 2026-12-19. I did not read Lauren Tan's posts on X. I ran nothing.
 
@@ -73,7 +73,7 @@ The counts in 1271, 457 and 334 are the reporters' own. I did not reproduce them
 
 These are my proposals, not tested.
 
-- After generation, break one driven feature on purpose and require its journey to fail, as the 1271 reporter suggests. The sibling formal-verification skill already requires a failing variant.
+- After generation, break one driven feature on purpose and require its journey to fail, as the 1271 reporter suggests.
 - Ask the generator to list what existing tests assert and reuse them, as 1245 suggests.
 - Keep proof artifacts where the agent cannot edit them, and have a second reader judge them.
 - Time the setup and compare it with a Playwright spec I write by hand.

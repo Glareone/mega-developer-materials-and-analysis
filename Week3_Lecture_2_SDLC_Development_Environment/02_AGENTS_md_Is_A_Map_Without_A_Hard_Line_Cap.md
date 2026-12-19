@@ -2,7 +2,7 @@
 
 > The lecturer's idea is right: a short entry file with one hop to the page the task needs. His 20-line CI cap is his own rule. Vendors give a soft target and a byte limit, and the research says to cut what the agent can find itself. I keep the map and set no line cap.
 
-Related: [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [03 Primitive pages or an AI Work Guide](03_Primitive_Pages_Or_An_AI_Work_Guide.md) · [Week 2, L1: 06 Context window and compaction](../Week2_Lecture_1_Agent_Primitives/06_Context_Window_And_Compaction.md) · [Lecture 2: Insight 1, AGENTS.md](../Lecture_2_Context_Agents_md_Skills_Tools/Insight_1_Context_Agents.md) · [Lecture 3: 01 Simplify first](../Lecture_3_Simplify_Codebase_&_Knowledge_Base/01_Simplify_First_Knowledge_Guardrails.md) · [my docs/AGENTS.md](../docs/AGENTS.md)
+Related: [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [03 Primitive pages or an AI Work Guide](03_Primitive_Pages_Or_An_AI_Work_Guide.md) · [Week 2, L1: 06 Context window and compaction](../Week2_Lecture_1_Agent_Primitives/06_Context_Window_And_Compaction.md) · [Lecture 2: Insight 1, AGENTS.md](../Lecture_2_Context_Agents_md_Skills_Tools/Insight_1_Context_Agents.md) · [Lecture 3: 01 Simplify first](../Lecture_3_Simplify_Codebase_&_Knowledge_Base/01_Simplify_First_Knowledge_Guardrails.md) · [my docs/AGENTS.md](../docs/AGENTS.md) · [W3L3 08 Product engineer position within the organization](../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md)
 
 Source: the lecturer's slide "A small map. The rest is one hop away." (5/12, his repo `kentcdodds/kody`), the Claude Code memory docs, the Codex and agents.md pages, and the ETH Zurich paper. Checked 2026-12-13.
 

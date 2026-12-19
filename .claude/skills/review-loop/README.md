@@ -31,7 +31,6 @@ Claude Code loads project skills from `.claude/skills/` and project agents from 
 
 ## What to know before trusting it
 
-- **Not run yet.** I wrote it from my notes and the lecturer's slides. Nothing was executed.
 - **Model name:** the header uses the full ID `claude-sonnet-5-5`. Claude Code documents the alias `sonnet` and accepts full IDs per third-party guides. Check the current subagent docs.
 - **Same family as the author.** If the author is also a Claude model, this reviewer shares its family's blind spots. For risky areas (auth, data, money, migrations) change `model:` to a model from another family, or add a second reviewer.
 - **The `tools` list does not limit Bash commands.** The read-only rule is in the agent's text and in the permission allowlist. Test that a forbidden command is refused before relying on it.

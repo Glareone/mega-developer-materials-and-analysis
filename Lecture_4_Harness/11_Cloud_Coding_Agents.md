@@ -2,7 +2,7 @@
 
 > "Cloud agent" names two different things. **Cloud coding agents** (Cursor Cloud Agents, Claude Code in the cloud) are ready-made developer agents that run in a remote VM and return a branch or PR. **Agent hosting platforms** (Bedrock AgentCore, Azure AI Foundry) host an agent I build myself. The lecture means the first one.
 
-Related: [01 Harness lock-in](01_Harness_Lock-in_Keep_Doors_Open.md) · [06 Self-management](06_Self_Management_Pi_Herdr.md) · [07 Multi-agent coordination](07_Multi_Agent_Coordination.md) · [10 Automation](10_Automation_Repository_Agents.md) · [02 Agent runner portability](02_Agent_Runner_Portability.md) · [04 COMPUTERS.md](04_Computers_md_Fleet_Infrastructure.md) · [Lecture 2: 12 Subagents vs workers](../Lecture_2_Context_Agents_md_Skills_Tools/12_subagents_vs_workers.md)
+Related: [01 Harness lock-in](01_Harness_Lock-in_Keep_Doors_Open.md) · [06 Self-management](06_Self_Management_Pi_Herdr.md) · [07 Multi-agent coordination](07_Multi_Agent_Coordination.md) · [10 Automation](10_Automation_Repository_Agents.md) · [02 Agent runner portability](02_Agent_Runner_Portability.md) · [04 COMPUTERS.md](04_Computers_md_Fleet_Infrastructure.md) · [Lecture 2: 12 Subagents vs workers](../Lecture_2_Context_Agents_md_Skills_Tools/12_subagents_vs_workers.md) · [W3L3 09 Cloud agents](../Week3_Lecture_3_AI_Native_Product_development/09_Cloud_Agents.md)
 
 Source: S01E04 transcript ("Critical Features": self-management and cloud agents), then my own web search on 2026-11-08. Vendor facts come from search results that summarize vendor docs; I did not open each doc page in full. See [Fact-check](#fact-check).
 

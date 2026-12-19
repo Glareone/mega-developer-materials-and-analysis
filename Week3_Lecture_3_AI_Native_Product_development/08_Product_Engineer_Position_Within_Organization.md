@@ -1,10 +1,10 @@
 # 08. Product engineer position within the organization: I organize the system and keep it healthy, and agents rely on it to know what to do and to be able to do it
 
-> The lecture's organization figure moves the engineer from answering every agent question to building what agents rely on: intent, principles, decision records, agreed scope and proof, skills, schemas, test environments and deterministic checks. Evidence and new skills flow back, so hours of work can run between agents without me.
+> The lecture's organization figure moves the engineer from answering every agent question to building what agents rely on: intent, principles, decision records, agreed scope and proof, skills, schemas, test environments and deterministic checks. Evidence and new skills flow back, so the goal is that hours of work can run between agents without me.
 
-Related: [07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [01 Deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L1 01 Coder, engineer, product engineer](../Week3_Lecture_1_Product_Engineering/01_Coder_Engineer_Product_Engineer.md) · [W3L2 01 ADRs](../Week3_Lecture_2_SDLC_Development_Environment/01_ADRs_Keep_The_Why_In_The_Repo.md) · [W3L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [W3L2 09 Principles and structure](../Week3_Lecture_2_SDLC_Development_Environment/09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [W2 L4 06 Leader, coordinator, worker](../Week2_Lecture_4_A2A_Multi+Agent+Collaboration/06_Leader_Coordinator_Worker.md)
+Related: [07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [01 Deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L1 01 Coder, engineer, product engineer](../Week3_Lecture_1_Product_Engineering/01_Coder_Engineer_Product_Engineer.md) · [W3L2 01 ADRs](../Week3_Lecture_2_SDLC_Development_Environment/01_ADRs_Keep_The_Why_In_The_Repo.md) · [W3L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [W3L2 09 Principles and structure](../Week3_Lecture_2_SDLC_Development_Environment/09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [W2 L4 06 Leader, coordinator, worker](../Week2_Lecture_4_A2A_Multi+Agent+Collaboration/06_Leader_Coordinator_Worker.md) · [09 Cloud agents](09_Cloud_Agents.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [Research 02: four proposals](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md)
 
-Source: the lecture figure, OpenAI's "Harness engineering" post, LangChain's state of agent engineering page, Datadog's harness-first post, and my notes linked above, read 2026-12-19. I ran nothing.
+Source: the lecture figure, Anthropic's skill-formation study, OpenAI's "Harness engineering" post, LangChain's state of agent engineering page, Datadog's harness-first post, and my notes linked above, read 2026-12-19. I ran nothing.
 
 ## Glossary
 
@@ -56,6 +56,8 @@ flowchart TD
 | Deterministic checks | Code that decides, not prose | [01](01_PR_Review_Deterministic_Skills.md) |
 | Less friction | Nothing blocks the work or its proof | see section 6 |
 
+**Not important in the figure:** the exact list of artifacts and the box layout. What counts is the direction: from answering questions to building what agents rely on.
+
 ## 4. Where engineering sits now
 
 | Before | Now |
@@ -85,8 +87,8 @@ My involvement still depends on the feature and on my trust in the system ([06](
 |---|---|---|
 | Intent and decisions | ADRs and the AI working guide in docs | None noted |
 | Principles | AGENTS.md rules | Few written as checkable invariants |
-| Skills and tools | Skills in .claude/skills | The three new ones have not been run |
-| Deterministic checks | I run a link check, a line count and a privacy grep by hand | No script is stored in the repo |
+| Skills and tools | Skills in .claude/skills | Created for this repo |
+| Deterministic checks | I run a link check, a line count and a privacy grep by hand | No script of mine for these notes is stored in the repo. The `knowledge` skill ships one check for its own base |
 | Observability | CHANGELOG records what changed | No log of agent runs or their evidence |
 | Friction | Permission prompts and asking for a yes before each run | Costs time, protects the repo |
 
@@ -96,7 +98,7 @@ These rows are my reading. A stored check script is a proposal.
 
 - The figure is the lecture's illustration. OpenAI's result is one team's, with its own tooling.
 - Organizing without understanding is the trap the Anthropic trial points to.
-- "Hours without us" is a goal. It needs verified checks first.
+- Hours without me is a goal. It needs verified checks first.
 
 ## Open questions
 
@@ -118,7 +120,8 @@ My place is the system the agents rely on: what they know, what they can do, and
 | 5 | The bottleneck is trusting written code | **Agrees**, vendor view | [Datadog](https://www.datadoghq.com/blog/ai/harness-first-agents/) | 2026-12-19 |
 | 6 | Prompt instructions alone are insufficient controls | **Agrees** | [LangChain](https://www.langchain.com/state-of-agent-engineering) | 2026-12-19 |
 | 7 | Hours of work between agents without me is achievable | **Lecture-specific.** No measurement found. Verify before presenting | none | 2026-12-19 |
-| 8 | Sections 4 and 6 | **My own reasoning** | none | 2026-12-19 |
+| 8 | A weekly cleanup of 20% of the time, done by hand, did not scale | **Agrees**, as OpenAI reports it | same post as rows 2 and 3 | 2026-12-19 |
+| 9 | Sections 4 and 6 | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
 

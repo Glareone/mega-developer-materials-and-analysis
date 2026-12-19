@@ -1,10 +1,10 @@
 # 02. Four proposals to make the agent worth paying for: sell governed tools to any harness, own outcomes, live inside the client's product, and turn each client's failures into checks
 
-> Each proposal answers a client objection with something a free connector or a general harness does not give: governance, proof of results, a place in the client's own product, and checks that grow from the client's own failures. They fit the stack I have: AG-UI in front, one agent, A2A specialists, MCP tools.
+> Each proposal answers a client objection with something a free connector or a general harness does not give: governance, proof of results, a place in the client's own product, and checks that grow from the client's own failures. They fit the stack I have: AG-UI in front, one agent, A2A specialists, MCP tools. D is not sold alone: it supports B.
 
-Related: [Summary](README.md) · [01 Market evidence](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md) · [W3L3 04 Verification skills](../../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 08 Product engineer position](../../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W2 L3 16 Human confirmation](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/16_Human_Confirmation_Across_AG-UI_A2A_And_MCP_Channels.md) · [W2 L5 17 What an eval is](../../Week2_Lecture_5_Agent_Reliability/17_An_Eval_Is_Target_Dataset_Cases_Scorer_And_Result_And_A_Good_One_Measures_A_Whole_Category_So_A_Score_Predicts_Cases_I_Have_Not_Written.md)
+Related: [Summary](README.md) · [01 Market evidence](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md) · [W3L3 04 Verification skills](../../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 08 Product engineer position](../../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W2 L3 16 Human confirmation](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/16_Human_Confirmation_Across_AG-UI_A2A_And_MCP_Channels.md) · [W2 L5 17 What an eval is](../../Week2_Lecture_5_Agent_Reliability/17_An_Eval_Is_Target_Dataset_Cases_Scorer_And_Result_And_A_Good_One_Measures_A_Whole_Category_So_A_Score_Predicts_Cases_I_Have_Not_Written.md) · [W3L3 10 Feedback structures](../../Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md)
 
-Source: the evidence in [note 01](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md), the AG-UI README, and my notes linked above, read 2026-12-19. The proposals are my design. I built and ran nothing.
+Source: the evidence in [note 01](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md), the AG-UI README, the S03E03 lesson (feedback section and its figure), and my notes linked above, read 2026-12-19. The proposals are my design. I built and ran nothing.
 
 ## Glossary
 
@@ -18,7 +18,7 @@ Source: the evidence in [note 01](01_Market_Evidence_Build_Or_Buy_And_General_Ha
 
 ![Four proposals mapped onto my stack](img/02-improved-position.svg)
 
-How I confirm them:
+**Important:** each proposal answers one objection. **Not important:** the box layout. How I confirm them:
 
 ![One measured comparison on three workflows, with a decision rule](img/03-how-to-confirm.svg)
 
@@ -46,7 +46,7 @@ flowchart LR
 
 - **What is sold:** tools named for business actions, not API routes, with results that guide the next call ([W2 L3 05](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/05_HATEOAS_In_MCP_Tool_Results_Spotify_Example.md)), code checks at the boundary ([W2 L5 10](../../Week2_Lecture_5_Agent_Reliability/10_Every_Tool_Call_Passes_Four_Code_Checks_Shape_Value_State_And_Approval_Because_A_Model_Schema_Does_Not_Enforce_Ranges.md)), and a test suite that runs when an API changes.
 - **Test:** the same client workflow through a raw API connector and through my layer. Count wrong calls, blocked unsafe calls and cost per solved task ([Lecture 4: 17](../../Lecture_4_Harness/17_Cost_Per_Task.md)).
-- **Risk:** I give the tool layer to a free harness. Skills and knowledge stay inside my agent because I expose tools only, which is also the line that keeps proposal D valuable.
+- **Risk:** I give the tool layer to a free harness. Skills and knowledge stay inside my agent because I expose tools only. Knowledge is not what I sell, see D.
 
 ## 3. B. Own an outcome, with proof
 
@@ -73,8 +73,8 @@ sequenceDiagram
 
 ![My agent receives read-only signals from the client's application and acts through governed calls](img/04-product-events-and-signals.svg)
 
-- **What is sold:** an agent that works in the client's own UI for the client's users, with approval cards and role-aware actions. AG-UI streams typed events and lets a run pause for a human, and the same agent can serve a web, mobile or terminal client (README of the protocol). A general harness cannot appear inside someone else's application.
-- **Deeper integration:** the lecture's figure on signals ([W3L3 images](../../Week3_Lecture_3_AI_Native_Product_development/img/signals_and_events.png)) shows an agent that drives the app in a sandbox and reads production signals read-only: logs and errors, session replays, user feedback. I can offer the same inside the client's product: hooks on its events (errors, feedback, domain events such as a limit reached), so the agent starts from a real signal and not from a user typing. Signals stay read-only. Writes go through the governed tools of A, with approval.
+- **What is sold:** an agent that works in the client's own UI for the client's users, with approval cards and role-aware actions. AG-UI streams typed events and lets a run pause for a human, and the same agent can serve a web, mobile or terminal client (README of the protocol). I found no general harness that appears inside someone else's application. Verify before presenting.
+- **Deeper integration:** the lecture's figure on signals ([W3L3 images](../../Week3_Lecture_3_AI_Native_Product_development/img/signals-and-events.png)) shows an agent that drives the app in a sandbox and reads production signals read-only: logs and errors, session replays, user feedback. I can offer the same inside the client's product: hooks on its events (errors, feedback, domain events such as a limit reached), so the agent starts from a real signal and not from a user typing. Signals stay read-only. Writes go through the governed tools of A, with approval.
 - **Test:** one approval flow in a demo app, measured by time to approve and by errors caught, and one event (an error spike) that starts a run on its own.
 - **Risk:** the client may build the frontend on the same protocol and keep my agent out. The lesson also suggests wiring an error tracker straight to agents, so a client can feed signals to a general harness too. My edge is only events specific to their product and per-user authorization. The agent and the governance must carry the value.
 

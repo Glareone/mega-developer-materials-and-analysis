@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Create a verification skill
 
-Write `.claude/skills/verify-<app>/SKILL.md` for the repo in front of you. The next agent reads it cold, mid-task, having never seen the app. Ask the user before installing anything or starting the app for the first time.
+Write `.claude/skills/verify-<app>/SKILL.md` for the repo in front of you. The next agent reads it cold, mid-task, having never seen the app. Ask the user before installing anything and before every launch of the app.
 
 ## 1. Interview the repo, not the user
 
@@ -48,4 +48,4 @@ A skill never run is a draft. A skill never seen failing is not proven.
 
 Say what was driven, what the evidence is and where, which break was caught, what was not covered, and point to `maintain-verification-skill`.
 
-Adapted from `create-verification-skill` in the pstack plugin by Lauren Tan, https://github.com/cursor/plugins (MIT, Copyright (c) 2026 Lauren Tan). Added here: the break check, reuse of existing tests, all clients as surfaces, a fixed evidence folder, and the user's yes before first launch.
+Adapted from `create-verification-skill` in the pstack plugin by Lauren Tan, https://github.com/cursor/plugins (MIT, Copyright (c) 2026 Lauren Tan). Added here: the break check, reuse of existing tests, all clients as surfaces, a named run folder, and the user's yes before first launch.

@@ -2,7 +2,7 @@
 
 > A deterministic skill is a short `SKILL.md` that calls a script. The script walks fixed stages like a state machine, checks the real state, and prints only the instruction for the current stage. The code guarantees order and checks, and the model keeps only the judgment between stages.
 
-Related: [W3L2 05 Enforcement has levels](../Week3_Lecture_2_SDLC_Development_Environment/05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [W3L2 04 Done is a claim](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [Lecture 5, 11 Reviewer agent and revision loop](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) · [review-loop skill](../.claude/skills/review-loop/README.md) · [03 Several reviewers](03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md)
+Related: [W3L2 05 Enforcement has levels](../Week3_Lecture_2_SDLC_Development_Environment/05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [W3L2 04 Done is a claim](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [Lecture 5, 11 Reviewer agent and revision loop](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) · [review-loop skill](../.claude/skills/review-loop/README.md) · [03 Several reviewers](03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [W3L3 08 Product engineer position within the organization](08_Product_Engineer_Position_Within_Organization.md) · [W3L3 04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md)
 
 Source: the S03E03 transcript, the part on step two (the pull request flow). Anthropic's skills post and docs, the Claude Code skills and hooks guides, LangChain's workflow guide, Stripe's Minions post, GitHub's Agentic Workflows docs, Vercel's skills eval and three arXiv abstracts, all read 2026-12-14. I ran nothing.
 
@@ -62,10 +62,12 @@ Anthropic gives two reasons for scripts: sorting by generating tokens costs far 
 
 Each run prints only the current stage, so the model never reads the plan for a merge it will not reach. The speaker's example is a PR that ends up closed: the merge instructions never enter the context.
 
-```text
-Bad:  SKILL.md lists 12 steps. The model holds all 12 and may skip one.
-Good: SKILL.md says "run the ship command". The command prints stage 3 of 7,
-      what was checked, and the one thing to do next.
+```mermaid
+flowchart LR
+    B["Bad: SKILL.md lists 12 steps.<br/>The model holds all 12 and may skip one"]
+    G["Good: SKILL.md says run the ship command.<br/>It prints stage 3 of 7, what was checked<br/>and the one thing to do next"]
+    style B fill:#d44,stroke:#d44,color:#fff
+    style G fill:#2a7,stroke:#2a7,color:#fff
 ```
 
 ## 5. What the industry says and does
@@ -110,7 +112,7 @@ Deterministic means the order and the checks live in code, and the model is call
 | 2 | Code is deterministic, so the workflow is consistent and repeatable | **Agrees** | [Anthropic engineering post](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) | 2026-12-14 |
 | 3 | A hook makes certain actions always happen, not by the model's choice | **Agrees** | [Hooks guide](https://code.claude.com/docs/en/hooks-guide) | 2026-12-14 |
 | 4 | Workflows have predetermined code paths and agents choose their own | **Agrees** | [LangGraph guide](https://docs.langchain.com/oss/python/langgraph/workflows-agents.md) | 2026-12-14 |
-| 5 | Turning skills into deterministic code saves tokens and is more reliable | **Agrees** in principle. The speaker gives no measurement | the transcript | 2026-12-14 |
+| 5 | Turning skills into deterministic code saves tokens and is more reliable | **Lecture-specific (opinion)**. The speaker gives no measurement | the transcript | 2026-12-14 |
 | 6 | The speaker's `ship` package does what he describes | **Unverified**. I did not read the package. Verify before presenting | the transcript | 2026-12-14 |
 | 7 | Stripe mixes deterministic nodes and agent nodes in code, and caps CI at one or two rounds | **Agrees** | [Stripe](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2) | 2026-12-14 |
 | 8 | A skill the model may skip is a risk | **Agrees**. 56% never invoked in one vendor eval | [Vercel](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) | 2026-12-14 |

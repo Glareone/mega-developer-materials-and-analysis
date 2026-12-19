@@ -19,7 +19,7 @@ Source: the pages linked in the fact-check, read 2026-12-19. Gartner's page and 
 
 My agent stack is a frontend over AG-UI, one agent, MCP tools and A2A specialists. A client asks why not a free connector plus a general harness. I need evidence for where that argument holds and where it breaks.
 
-Where I stand today, as the client sees it:
+Where I stand today, as the client sees it. **Important:** the red paths reach the same systems for less. **Not important:** the exact boxes of my stack.
 
 ![Today the client reaches the same systems through a free connector or a general harness, and my stack looks like a detour](img/01-current-situation.svg)
 
@@ -27,7 +27,7 @@ Where I stand today, as the client sees it:
 
 | Evidence | What it says |
 |---|---|
-| [Menlo Ventures 2025](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/) | 76% of AI use cases are purchased, up from 53% in 2024. Ready-made solutions reach production faster. AI deals convert at 47% against 25% for traditional software |
+| [Menlo Ventures 2025](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/) | 76% of AI use cases are purchased, up from 53% in 2024. Ready-made solutions reach production faster. AI deals reach production at 47% against 25% for traditional software |
 | Gartner, June 2025 | Over 40% of agentic AI projects will be canceled by the end of 2027, for cost, unclear value or inadequate risk controls. Only about 130 vendors are real, the rest are "agent washing" (page not read, from search results) |
 
 Menlo is a venture firm surveying about 500 US decision makers, and it sells nothing here, but it is not neutral. Reading for me: buyers pay for speed to production and for risk controls, and they distrust thin products.
@@ -69,7 +69,7 @@ Only the Intercom price is verified.
 
 ## Cautions
 
-- Menlo's survey is US enterprises. The two market sources are early-stage and from firms with a stake in AI.
+- Menlo's survey is US enterprises. The two market sources (Menlo, Gartner) are early-stage and from firms with a stake in AI.
 - I found no study that compares custom MCP servers with a governed layer in cost or incidents.
 - Vendor blogs on gateways sell gateways.
 
@@ -87,15 +87,16 @@ Buyers buy, a thin connector is not worth money, and general harnesses are both 
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
 | 1 | 76% of AI use cases are purchased, 47% of AI deals reach production against 25% for SaaS | **Agrees** (survey of about 500 US decision makers) | [Menlo](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/) | 2026-12-19 |
-| 2 | Over 40% of agentic projects are canceled by end of 2027 | **Agrees** with the release as seen in search results. Page not read | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) | 2026-12-19 |
+| 2 | Over 40% of agentic projects are canceled by end of 2027, and only about 130 vendors are real | **Unverified.** Search results only, the page is behind a bot check. Verify before presenting | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) | 2026-12-19 |
 | 3 | Vendor-bought AI succeeds about 67% against 33% for internal builds | **Unverified.** Not found in any source I could read. Do not use | MIT NANDA report, not read | 2026-12-19 |
 | 4 | MCP servers must handle confused deputy, token passthrough, SSRF and session hijacking | **Agrees** | MCP security best practices | 2026-12-19 |
 | 5 | Good tools need selection, namespacing, meaningful context, token efficiency and evaluation | **Agrees** | Anthropic | 2026-12-19 |
 | 6 | Cowork plugins bundle skills, tools and sub-agents | **Agrees** | Claude Cowork page | 2026-12-19 |
 | 7 | Fin costs 0.99 dollars per outcome | **Agrees** | Intercom pricing | 2026-12-19 |
 | 8 | Salesforce 2 dollars per resolution, and outcome pricing is a minority | **Unverified.** Trade press. Verify before presenting | Futurum, TechTarget | 2026-12-19 |
-| 9 | Claude Code or Codex beat a custom agent on cost or productivity | **Unverified.** My experiment, not a source | none | 2026-12-19 |
-| 10 | Section 6 | **My own reasoning** | none | 2026-12-19 |
+| 9 | Claude Code or Codex beat a custom agent on cost or productivity | **Unverified.** A test I would run, not a source | none | 2026-12-19 |
+| 10 | An enabled-only tool list stops scaling at around 30 to 50 tools | **Lecture-specific (opinion)**, as recorded in my note | [W2 L3 09](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/09_MCP_Tools_Loading_And_Code_Mode_With_Many_Servers.md) | 2026-12-19 |
+| 11 | Section 6 | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
 

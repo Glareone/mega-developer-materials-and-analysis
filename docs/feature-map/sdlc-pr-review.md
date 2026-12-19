@@ -23,7 +23,6 @@ The path from ticket to merge: quality before the pull request, evidence, review
 
 - Reviewers overlap. A third model added about 1.3 points in one study ([W3L3 03](../../Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md)).
 - An AI reviewer does not replace a human on a one-way door ([W3L2 07](../../Week3_Lecture_2_SDLC_Development_Environment/07_CodeRabbit_Checks_The_Description_And_Rates_The_Risk.md)).
-
 - A plan found by background agents needs a source and a check for every edge case, and the numbers stay my decision ([W3L3 06](../../Week3_Lecture_3_AI_Native_Product_development/06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md)).
 
 ## How to verify

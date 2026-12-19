@@ -22,7 +22,7 @@ An agent that can only read code cannot tell whether the app works. The lesson s
 
 ## 2. The model
 
-![The agent drives and observes the app in a sandbox, attaches proof, and reads production signals read-only](img/signals_and_events.png)
+![The agent drives and observes the app in a sandbox, attaches proof, and reads production signals read-only](img/signals-and-events.png)
 
 ```mermaid
 flowchart LR
@@ -34,6 +34,8 @@ flowchart LR
     style P fill:#2a7,stroke:#2a7,color:#fff
     style L fill:#d44,stroke:#d44,color:#fff
 ```
+
+**Important:** the split between acting in the sandbox and only reading in production, and proof attached to the change. **Not important:** the exact tool for each box, which depends on my stack.
 
 | Place | The agent may | It sees |
 |---|---|---|
@@ -52,6 +54,7 @@ The lesson links these structures to trust: they let agents verify their own wor
 | Give it a way to drive that feature and capture a screenshot and logs | The sandbox half |
 | Connect one production signal read-only, such as errors | The signal half |
 | Set a schedule that lets the agent review logs and improve the tools | The lesson: start small, then schedules |
+| Add scheduled security and anomaly checks: the lesson names the security-audit skill and an error tracker such as Sentry that reports issues to agents | Named by the lecture. I did not read the skill |
 
 ## 5. Link to my research
 
@@ -75,7 +78,7 @@ I build feedback for the agent as a product feature: drive and observe in the sa
 
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
-| 1 | Agents need real-time data and the system must be extended to deliver it | **Lecture-specific (opinion)**, consistent with Anthropic's advice to give the agent a check it can run | [Claude Code best practices](https://code.claude.com/docs/en/best-practices) | 2026-12-19 |
+| 1 | Agents need real-time data and the system must be extended to deliver it | **Lecture-specific (opinion)**. Anthropic's best practices make a related point (give the agent a check to run), not the same claim | [Claude Code best practices](https://code.claude.com/docs/en/best-practices) | 2026-12-19 |
 | 2 | Tools exist to give agents error data and recorded test runs | **Agrees**: Sentry offers an MCP server for searching errors and triaging issues, and Playwright records traces of each action | [Sentry MCP](https://docs.sentry.io/product/sentry-mcp/), [Playwright traces](https://playwright.dev/docs/trace-viewer-intro) | 2026-12-19 |
 | 3 | Production access for the agent should be read-only | **Lecture-specific (opinion)**, a least-privilege practice I would apply | none | 2026-12-19 |
 | 4 | Session replay tools can be read by an agent | **Unverified.** Verify before presenting | none | 2026-12-19 |
