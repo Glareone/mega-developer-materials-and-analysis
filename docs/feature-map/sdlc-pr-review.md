@@ -27,4 +27,5 @@ The path from ticket to merge: quality before the pull request, evidence, review
 
 ## How to verify
 
-- After changing a linked note, open it and confirm the Keep in mind sentences above still match its text. Expected: they match. Then run the repo link check. Expected: no broken links.
+- After changing a note linked above, open each linked note and confirm the claim above still matches its meaning (the wording may differ). Expected: every claim is supported by the note.
+- Then run the link check described in the [README](README.md#how-to-run-the-link-check). Expected: `broken 0`.

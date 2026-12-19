@@ -23,3 +23,23 @@ A feature here is a topic area of my notes. Each file says what the area covers,
 | [sdlc-pr-review](sdlc-pr-review.md) | The path from ticket to merge, with evidence and review | SDLC and pull request review |
 | [performance](performance.md) | Context, cache, model choice and cost | Performance |
 | [mcp](mcp.md) | What an MCP server shares with the harness | MCP |
+
+## How to run the link check
+
+Run from the repository root. It prints each relative link that points to a missing file and ends with the count. Expected last line: `broken 0`.
+
+```bash
+python3 -I - <<'PY'
+import re,os,glob
+bad=0
+fence='`'*3
+for f in glob.glob('**/*.md',recursive=True):
+    d=os.path.dirname(f) or '.'
+    txt=re.sub(fence+'.*?'+fence,'',open(f,encoding='utf-8',errors='ignore').read(),flags=re.S)
+    for m in re.finditer(r'\]\(([^)#\s][^)#]*)',txt):
+        t=m.group(1)
+        if not t.startswith(('http','mailto')) and not os.path.exists(os.path.normpath(os.path.join(d,t))):
+            print('BROKEN',f,t); bad+=1
+print('broken',bad)
+PY
+```

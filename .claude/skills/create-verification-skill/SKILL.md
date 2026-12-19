@@ -38,8 +38,8 @@ Follow the `feature-map` skill. Create `features/` inside the verification skill
 
 ## 4. Prove it, and prove it can fail
 
-1. Run the skill once: launch, doctor, drive one mapped feature, capture evidence, clean up, and confirm the evidence is still there.
-2. Break that feature on purpose in a scratch copy or revert it afterwards. Run the journey. It must fail at the check that names that behaviour. If it passes, tighten the check and repeat. Record the break and the failing check in the feature file.
+1. Run the skill once: launch, doctor, drive one mapped feature, capture evidence, clean up, and confirm the evidence is still there. Each launch and each live drive needs the user's yes, and the request states the command, what it changes, how to undo it and the risk. Read-only checks (reading files, grep) need none.
+2. Break that feature on purpose in a scratch copy or revert it afterwards. Run the journey, with the user's yes for that run and the same four points stated. It must fail at the check that names that behaviour. If it passes, tighten the check and repeat. Record the break and the failing check in the feature file.
 3. If you proved it in a stand-in (a container for a VM), list the setup steps the stand-in did that the target will not. Those stay unverified.
 
 A skill never run is a draft. A skill never seen failing is not proven.

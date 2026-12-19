@@ -27,5 +27,5 @@ What an MCP server shares with the harness: tools, resources, skills, instructio
 
 ## How to verify
 
-- After changing a linked note, open it and confirm that the resources, sampling and skills statements above still match its text. Expected: they match.
-- Run the repo link check over the notes in the Links section. Expected: no broken links.
+- After changing a note linked above, open each linked note and confirm the claim above still matches its meaning (the wording may differ). Expected: every claim is supported by the note.
+- Then run the link check described in the [README](README.md#how-to-run-the-link-check). Expected: `broken 0`.

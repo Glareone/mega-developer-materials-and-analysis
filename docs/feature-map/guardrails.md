@@ -26,4 +26,5 @@ Code that keeps the agent inside limits, and evidence that the limits held: vali
 
 ## How to verify
 
-- After changing a note linked above, open it and confirm each sentence quoted under Keep in mind still appears in it. Expected: every quoted claim is found. Then run the repo link check. Expected: no broken links.
+- After changing a note linked above, open each linked note and confirm the claim above still matches its meaning (the wording may differ). Expected: every claim is supported by the note.
+- Then run the link check described in the [README](README.md#how-to-run-the-link-check). Expected: `broken 0`.

@@ -121,6 +121,7 @@ My place is the system the agents rely on: what they know, what they can do, and
 | 6 | Prompt instructions alone are insufficient controls | **Agrees** | [LangChain](https://www.langchain.com/state-of-agent-engineering) | 2026-12-19 |
 | 7 | Hours of work between agents without me is achievable | **Lecture-specific.** No measurement found. Verify before presenting | none | 2026-12-19 |
 | 8 | A weekly cleanup of 20% of the time, done by hand, did not scale | **Agrees**, as OpenAI reports it | same post as rows 2 and 3 | 2026-12-19 |
+| 9 | Delegating understanding to the agent lowers learning | **Differs** from how the lecture figure is used: in Anthropic's trial the AI-assisted group scored 50% on the quiz against 67% for hand coders, and Anthropic says its qualitative analysis cannot establish a causal link between interaction patterns and learning outcomes | [Anthropic](https://www.anthropic.com/research/AI-assistance-coding-skills) | 2026-12-19 |
 
 ## Sources
 

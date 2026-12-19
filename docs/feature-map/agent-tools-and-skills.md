@@ -28,4 +28,6 @@ What the agent can call (tools, MCP tools, code mode) and which written procedur
 
 ## How to verify
 
-- Run `grep -H '^name:' .claude/skills/*/SKILL.md` and compare each name with its folder. Expected: they match. Then run the repo link check. Expected: no broken links.
+- Run `grep -H '^name:' .claude/skills/*/SKILL.md` and compare each name with its folder. Expected: they match.
+- After changing a note linked above, open each linked note and confirm the claim above still matches its meaning (the wording may differ). Expected: every claim is supported by the note.
+- Then run the link check described in the [README](README.md#how-to-run-the-link-check). Expected: `broken 0`.
