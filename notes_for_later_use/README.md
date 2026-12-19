@@ -15,6 +15,7 @@ flowchart LR
     E5["S02E05 reminders (5)"] --> L5["Week 2, Lecture 5: Agent reliability"]
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
     E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
+    E8["S03E03 reminders (1)"] --> L8["Week 3, Lecture 3: AI-native product development"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -150,3 +151,11 @@ Lecture README: [Week 3, Lecture 2](../Week3_Lecture_2_SDLC_Development_Environm
 | [2026-12-13-prototype-a-tree-controller-in-langgraph-s03e02-note-20.md](2026-12-13-prototype-a-tree-controller-in-langgraph-s03e02-note-20.md) | Prototype a tree controller in LangGraph, and test arena and swarm | Compare one attempt, arena, swarm partition, swarm race and my controller on one design choice and one coverage question | LangGraph, tree of thoughts, controller | 20 |
 | [2026-12-13-trial-cloud-browser-and-cloud-computer-against-playwright-s03e02-note-21.md](2026-12-13-trial-cloud-browser-and-cloud-computer-against-playwright-s03e02-note-21.md) | Trial a cloud browser and a cloud computer against Playwright | Run one trusted spec locally, on Browserbase and on Agent Computer, and compare | Playwright, Browserbase, Agent Computer | 21 |
 | [2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md](2026-12-13-shared-method-for-experiments-on-notes-19-21-s03e02.md) | Shared method for experiments on reasoning patterns and verification | The method the three experiments share: scoring, cost, controls and a stop rule | experiments, tree of thoughts, verification | 19, 20, 21 |
+
+## S03E03: AI-native product development
+
+Lecture README: [Week 3, Lecture 3](../Week3_Lecture_3_AI_Native_Product_development/README.md)
+
+| File | Name | What to review | Keywords | Note |
+|---|---|---|---|---|
+| [2026-12-19-try-the-verification-skills-on-a-real-app-s03e03-note-04.md](2026-12-19-try-the-verification-skills-on-a-real-app-s03e03-note-04.md) | Try the verification skills on a real app, with a deliberate-break check | Re-check issues 1271 and 1245, run create-verification-skill on one app with a deliberate-break check, compare with a hand-written Playwright spec | verification skill, feature map, doctor, Playwright | 04 |

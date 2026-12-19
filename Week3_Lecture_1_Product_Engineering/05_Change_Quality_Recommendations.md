@@ -2,7 +2,7 @@
 
 > Across the sources I read, the recurring advice is to keep changes small, fix quality while the code is written, make review comments short and actionable, and not to count agent review as human oversight.
 
-Related: [04 PR quality starts in the ticket](04_PR_Quality_Starts_In_The_Ticket.md) · [03 Risks of delegating](03_Risks_Of_Delegating_Work_to_Agent.md) · [Lecture 5: 02 Before the merge](../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md) · [06 A ticket is done when the user can do it](06_Done_Means_The_User_Can.md) · [Reminder: get back to this](../notes_for_later_use/2026-12-09-put-the-user-can-question-on-every-ticket-s03e01-note-06.md)
+Related: [04 PR quality starts in the ticket](04_PR_Quality_Starts_In_The_Ticket.md) · [03 Risks of delegating](03_Risks_Of_Delegating_Work_to_Agent.md) · [Lecture 5: 02 Before the merge](../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md) · [06 A ticket is done when the user can do it](06_Done_Means_The_User_Can.md) · [Reminder: get back to this](../notes_for_later_use/2026-12-09-put-the-user-can-question-on-every-ticket-s03e01-note-06.md) · ["Done" is a claim until the agent shows evidence a gate](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md)
 
 Source: the pages in Sources, read through a fetch agent. Checked 2026-12-09.
 

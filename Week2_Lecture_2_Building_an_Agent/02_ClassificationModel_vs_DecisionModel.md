@@ -2,7 +2,7 @@
 
 > Both turn text into a category, but a classification model learns its labels in training while a decision model receives questions with their options at call time and answers in a typed shape without generating text; TypedBench shows the interface is built on an encoder (Laya), on decoders (Kev, Decision-1) and by a hosted model (Jev) whose mechanism is not published.
 
-Related: [01 LLM vs classification](01_LLM_vs_Classification.md) · [03 Classification options](03_Classification_Options_Market.md) · [04 Jev and Microsoft Decision-1](04_Jev_And_Microsoft_Decision_1.md) · [05 Support chat in production](05_Support_Chat_In_Production.md)
+Related: [01 LLM vs classification](01_LLM_vs_Classification.md) · [03 Classification options](03_Classification_Options_Market.md) · [04 Jev and Microsoft Decision-1](04_Jev_And_Microsoft_Decision_1.md) · [05 Support chat in production](05_Support_Chat_In_Production.md) · [LangGraph chooses a model per call without changing the](11_Model_Routing_In_LangGraph.md)
 
 Source: vendor docs, library docs and one preprint, read on 2026-11-18, listed in [Sources](#sources). The TypedBench HTML text has typos, so quotes are checked against the abstract. The timeline and the comparison rows are my own reasoning where marked.
 

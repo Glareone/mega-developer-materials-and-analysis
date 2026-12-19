@@ -8,6 +8,7 @@ Not a codebase. Output is Markdown (+ diagrams) that I re-read and present.
 - `Lecture_N_<Topic>/` = one course day: lecture material + challenge + my experiments.
 - Each file inside = one topic, holding the refined ideas and diagrams we built together.
 - Images live in `<lecture>/img/` (kebab-case names), linked relatively.
+- `real_researchers/` = short research on real product questions outside the lectures (market, pricing, proposals), one folder per research with a README, an evidence note and a proposals note.
 - Root: course setup (`how-to-start-mega-dev-challenge.md`), known issues (`mega-mcp-auth-issues.md`).
 - New file: next number, **same numbering style already used in that folder** (`01_` vs `1_`).
 - **Navigation has three levels:** root `README.md` (how the repo is organized and a grid of lectures: what was discussed, keywords, link to the folder README) → `<lecture>/README.md` (a diagram of what the lecture covered, a grid of its notes with file, name, short description and keywords, and a grid of the related review reminders) → the note. `notes_for_later_use/README.md` indexes the review reminders by episode.

@@ -2,7 +2,7 @@
 
 > Two course demonstrations of the same problem: an agent answers from what it reaches, and misses the rest. Demo A fixes it with a **map** (for a wiki). Demo B fixes it with a **picker**, a small fast model (for a codebase). Both look complete when they fail.
 
-Related: [8 Decision models](08_Decision_Models_Search_And_Memory.md) · [9 Jevgrep](09_Jevgrep.md) · [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [Lecture 2: 4 Context window](../Lecture_2_Context_Agents_md_Skills_Tools/4_context_window.md)
+Related: [8 Decision models](08_Decision_Models_Search_And_Memory.md) · [9 Jevgrep](09_Jevgrep.md) · [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [Lecture 2: 4 Context window](../Lecture_2_Context_Agents_md_Skills_Tools/4_context_window.md) · [Knowledge base problems and known techniques](11_Knowledge_Base_Problems_And_Known_Techniques.md) · [Knowledge base update triggers](12_Knowledge_Event_&_Triggers.md) · [Broader context](14_Broader_Context_Task_Board.md)
 
 Source: two course examples, [unreached-notes](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/unreached-notes) and [file-picker](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/file-picker) (READMEs read, code not read), and my own runs from my fork [Glareone/mega-dev-examples](https://github.com/Glareone/mega-dev-examples) (the file lists match upstream). Checked on 2026-11-08, see [Fact-check](#fact-check).
 

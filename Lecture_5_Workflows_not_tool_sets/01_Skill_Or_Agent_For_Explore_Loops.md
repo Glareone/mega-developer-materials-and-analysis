@@ -2,7 +2,7 @@
 
 > The industry does not choose skill over agent. It splits the job: the procedure (the loop, the stop rule, the shape of the answer) goes in a skill, and the agent file keeps what a skill cannot enforce (separate context, tool limits, model). My explore agents stay, and the sol-loop idea makes them better.
 
-Related: [08 Skills as building blocks](08_Skills_As_Building_Blocks.md) · [Lecture 2: 12 Subagents vs workers](../Lecture_2_Context_Agents_md_Skills_Tools/12_subagents_vs_workers.md) · [Lecture 2: 5 Skills](../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md) · [Lecture 4: 08 Model routing and cost](../Lecture_4_Harness/08_Settings_Model_Routing_Cost.md) · [Lecture 4: 05 Don't overspecify](../Lecture_4_Harness/05_Dont_Overspecify_Work_At_Assistants_Level.md) · [02 Before the merge: a second pair of eyes](02_Merge_Review_Second_Pair_Of_Eyes.md) · [11 Reviewer agent and revision loop](11_Reviewer_Agent_And_Revision_Loop.md)
+Related: [08 Skills as building blocks](08_Skills_As_Building_Blocks.md) · [Lecture 2: 12 Subagents vs workers](../Lecture_2_Context_Agents_md_Skills_Tools/12_subagents_vs_workers.md) · [Lecture 2: 5 Skills](../Lecture_2_Context_Agents_md_Skills_Tools/5_skills.md) · [Lecture 4: 08 Model routing and cost](../Lecture_4_Harness/08_Settings_Model_Routing_Cost.md) · [Lecture 4: 05 Don't overspecify](../Lecture_4_Harness/05_Dont_Overspecify_Work_At_Assistants_Level.md) · [02 Before the merge: a second pair of eyes](02_Merge_Review_Second_Pair_Of_Eyes.md) · [11 Reviewer agent and revision loop](11_Reviewer_Agent_And_Revision_Loop.md) · [02 PR review skill blueprint](../Week3_Lecture_3_AI_Native_Product_development/02_PR_Review_Skill_Blueprint.md) · [The gap](03_The_Gap_Build_Speed_Vs_Keeping_Up.md) · [Executable Markdown](04_Executable_Markdown_Skills_As_Programs.md)
 
 Source: S01E05 transcript (the sol-loop skill and the subagent bloat it hit), my existing note [Lecture 2: 12](../Lecture_2_Context_Agents_md_Skills_Tools/12_subagents_vs_workers.md), Claude Code subagent and skill docs and Anthropic engineering posts, all read as search summaries on 2026-11-09. See [Fact-check](#fact-check).
 
@@ -59,7 +59,7 @@ flowchart TD
 | Anthropic, [Equipping agents with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) | Skills are folders of instructions loaded on demand (progressive disclosure) | Skills carry knowledge and procedure |
 | Anthropic talk, "Don't Build Agents, Build Skills Instead" (Barry Zhang, Mahesh Murag) | Put expertise in skills rather than in more agents. Multiple agents are reasoned about separately: parallel work, separation of concerns, protecting the main context | The trend is "agent plus skills", not "skills instead of agents" |
 | Claude Code docs, [subagents](https://code.claude.com/docs/en/subagents) | Subagents have own context, tools, model. Built-in Explore is read-only. From v2.1.198 it inherits the main model instead of always using Haiku | Isolation and read-only settings are still the point of Explore |
-| Claude Code, skills with `context: fork` | A skill can run as an isolated subagent and return a summary. Sources say it is for when isolation is the point, and that the forked skill cannot spawn further forks | The two formats converge. A skill can borrow an agent's isolation |
+| Claude Code, skills with `context: fork` | A skill can run as an isolated subagent and return a summary. Sources say it is for when isolation is the point, and that nesting is limited (not verified for forked skills, verify before presenting) | The two formats converge. A skill can borrow an agent's isolation |
 | Anthropic, [Building effective agents](https://www.anthropic.com/research/building-effective-agents) | Patterns: evaluator-optimizer (a loop with clear criteria), orchestrator-workers, parallelization. Start with the simplest that works | A loop needs a clear criterion. Add agents only when they help |
 
 **Where I land on the question:** I found no source that says "prefer a skill over an agent". I found a consistent direction: **knowledge and procedure in skills (portable, cheap to change, reused by many agents), isolation and limits in agent files (or forked skills)**. This matches [08](08_Skills_As_Building_Blocks.md) and the four-layer stack in [Lecture 4: 05](../Lecture_4_Harness/05_Dont_Overspecify_Work_At_Assistants_Level.md): the durable text goes up, the thin harness-specific settings stay below.
@@ -89,7 +89,7 @@ flowchart LR
 | **Its own thread**, so only the findings return | A skill's text and everything it reads land in my thread |
 | **Context it fetches itself** (git history, the PR and its comments) and a fixed output shape | These travel with the reviewer, so every caller gets the same behavior |
 
-**Where the loop stays:** in the parent. The loop must edit code, and the reviewer is read-only. A subagent also cannot start another subagent (search summary, verify). So the agent is the reviewer, and whatever drives the rounds (a skill, or a rule in `AGENTS.md`) sits in the author's thread. My `review-loop` example follows this split: [`.claude/skills/review-loop/`](../.claude/skills/review-loop/README.md).
+**Where the loop stays:** in the parent. The loop must edit code, and the reviewer is read-only. Subagents can start subagents by default, up to three layers below the main conversation ([Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents)), so this split is a choice made for the write access, not a limit. The agent is the reviewer, and whatever drives the rounds (a skill, or a rule in `AGENTS.md`) sits in the author's thread. My `review-loop` example follows this split: [`.claude/skills/review-loop/`](../.claude/skills/review-loop/README.md).
 
 ## 5. Would a loop improve exploring?
 
@@ -114,7 +114,7 @@ flowchart TD
 | The subagent read the whole history and bloated context | Return a compressed answer. List files read, not their content |
 | Different model families catch different things | Optional: a second explorer on another model checks only the gaps |
 
-**Where the loop lives:** inside the explorer's own thread. A subagent in Claude Code cannot start another subagent (search summary, verify), so the loop is rounds of search and read inside one explorer. The sol-loop is different: its loop runs in the parent, which calls the reviewer each round.
+**Where the loop lives:** inside the explorer's own thread. A subagent in Claude Code can start subagents by default, up to three layers below the main conversation ([Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents)). I keep the loop as rounds of search and read inside one explorer, without nesting. The sol-loop is different: its loop runs in the parent, which calls the reviewer each round.
 
 ## 6. Three ways to build it
 
@@ -188,7 +188,7 @@ Keep the explore agents for isolation, read-only tools and a cheaper model. Move
 |---|---|---|---|---|
 | 1 | The industry prefers a skill over a separate agent | **Differs** | No source says this. Anthropic material pairs skills with agents: [Agent Skills post](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) and the "Don't Build Agents, Build Skills Instead" talk (via a [summary](https://videohighlight.com/v/CEvIs9y1uog), not watched) | 2026-11-09 |
 | 2 | A skill can run in an isolated subagent | **Agrees (secondary sources)** | `context: fork` described in third-party guides such as [crystl.dev](https://crystl.dev/blog/skills-vs-subagents-claude-code/). Official page not read. Verify before presenting | 2026-11-09 |
-| 3 | A forked skill cannot spawn further subagents | **Unverified** | One third-party source only. Verify before presenting | 2026-11-09 |
+| 3 | A skill that runs as a subagent (`context: fork`) can start subagents like other subagents | **Unverified** | The sub-agents page covers subagents. The skill case was not read. Verify before presenting | 2026-12-19 |
 | 4 | Built-in Explore is read-only, and inherits the main model from v2.1.198 | **Agrees (search summary of official docs)** | [Claude Code subagents](https://code.claude.com/docs/en/subagents). Older pages say Haiku. Check the version | 2026-11-09 |
 | 5 | Agent files can preload skills with a `skills:` field | **Agrees (secondary sources)** | Third-party descriptions, for example [zenn.dev](https://zenn.dev/trust_delta/articles/claude-code-skills-subagents-approaches?locale=en). Official page not read. Verify before presenting | 2026-11-09 |
 | 6 | Evaluator-optimizer loops need clear success criteria | **Agrees (secondary sources)** | Summaries of [Building effective agents](https://www.anthropic.com/research/building-effective-agents). The original post was not retrieved | 2026-11-09 |
@@ -196,7 +196,7 @@ Keep the explore agents for isolation, read-only tools and a cheaper model. Move
 | 8 | Skill and agent files differ in thread and settings, not format | **Agrees** | My own note [Lecture 2: 12](../Lecture_2_Context_Agents_md_Skills_Tools/12_subagents_vs_workers.md), built from the lecture | 2026-11-09 |
 | 9 | A cross-model reviewer finds more | **Lecture-specific** | The lecturer's observation, see [13](13_How_The_Sol_Loop_Got_Here.md#2-how-the-sol-loop-got-here-seven-edits) | 2026-11-09 |
 | 10 | The lecturer built a custom subagent so Claude could call Sol, and the skill then called it | **Lecture-specific** | S01E05 transcript, the part after the subagent bloat story. Not checked against Claude Code docs beyond the `model` field in [subagents](https://code.claude.com/docs/en/subagents) | 2026-11-09 |
-| 11 | A subagent cannot start another subagent | **Unverified** | Third-party sources only. Verify before presenting | 2026-11-09 |
+| 11 | A subagent can start subagents by default, up to three layers below the main conversation | **Agrees** | [Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents), section "Let subagents spawn their own subagents" | 2026-12-19 |
 
 ## Sources
 

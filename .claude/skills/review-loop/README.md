@@ -11,7 +11,7 @@ An example skill and agent for an independent review before and after a pull req
 
 The lecturer calls his version the "sol agent" and keeps it as an agent, and I agree: the reviewer is agent-level work. The agent file carries the model, the read-only limits, the way to get its own context (git history, the PR and its comments through `gh`) and the output shape. It runs in its own thread and returns findings only.
 
-The loop is not inside the agent: fixing needs write access and the reviewer is read-only, and a subagent cannot start another subagent. So the skill stays as a thin driver in the author's thread. It counts rounds (`MAX = 3`), triages and fixes. The agent can be used on its own too: ask for an independent review of a branch or a PR without the skill.
+The loop is not inside the agent: fixing needs write access and the reviewer is read-only, and the edits happen in the author's thread. Subagents can start subagents by default, up to three layers below the main conversation ([Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents)), so this is a choice, not a limit. The skill stays a thin driver in the author's thread. It counts rounds (`MAX = 3`), triages and fixes. The agent can be used on its own too: ask for an independent review of a branch or a PR without the skill.
 
 ## Split of work
 
@@ -31,7 +31,6 @@ Claude Code loads project skills from `.claude/skills/` and project agents from 
 
 ## What to know before trusting it
 
-- **Not run yet.** I wrote it from my notes and the lecturer's slides. Nothing was executed.
 - **Model name:** the header uses the full ID `claude-sonnet-5-5`. Claude Code documents the alias `sonnet` and accepts full IDs per third-party guides. Check the current subagent docs.
 - **Same family as the author.** If the author is also a Claude model, this reviewer shares its family's blind spots. For risky areas (auth, data, money, migrations) change `model:` to a model from another family, or add a second reviewer.
 - **The `tools` list does not limit Bash commands.** The read-only rule is in the agent's text and in the permission allowlist. Test that a forbidden command is refused before relying on it.

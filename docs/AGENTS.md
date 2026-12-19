@@ -10,6 +10,8 @@ Rules for reading and writing the documentation in this folder.
 
 - **What the agent may do, and who is responsible:** `ai_working_guide/`. Read the guide for the scope before acting. A task takes the highest risk level that applies (R1 to R4). At R4 (AUTH, authorization or PROD) the agent only advises.
 
+- **What a change touches and how to check it:** `feature-map/`. Read `feature-map/README.md`, match the request to features, follow the links. Use the `feature-map` skill to build, read or update it.
+
 ## Writing an ADR
 
 - Use the `write-adr` skill. The template is `decisions/template.md`.

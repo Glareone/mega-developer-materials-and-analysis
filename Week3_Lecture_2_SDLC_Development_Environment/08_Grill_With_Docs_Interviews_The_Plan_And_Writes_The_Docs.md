@@ -2,7 +2,7 @@
 
 > Matt Pocock's skill runs a round-based interview about a plan and writes agreed terms into `GLOSSARY.md` and the few hard decisions into `docs/adr/`. Its three-gate ADR rule is close to my one-way door. Its ADR format is far smaller than mine, and it deletes superseded ADRs, which differs from Fowler and Azure.
 
-Related: [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [06 PR template and doors](06_PR_Template_Door_Decides_What_The_PR_Must_Show.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [Week 3, L1: 10 Map the topic, explain it back](../Week3_Lecture_1_Product_Engineering/10_Mind_Map_And_Explain_It_Back.md)
+Related: [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [06 PR template and doors](06_PR_Template_Door_Decides_What_The_PR_Must_Show.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [Week 3, L1: 10 Map the topic, explain it back](../Week3_Lecture_1_Product_Engineering/10_Mind_Map_And_Explain_It_Back.md) · [Principles and structure keep agents on course, and ADR](09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [DDD over ADRs works when the domain is complex and the ](10_DDD_Over_ADRs_Works_When_The_Domain_Is_Complex_And_Code_Can_Carry_The_Model.md) · [Try grill-with-docs on a real plan](../notes_for_later_use/2026-12-13-try-grill-with-docs-on-a-real-plan-s03e02-note-08.md)
 
 Source: the skill files and docs in `mattpocock/skills` (main at `7dd7987c`, MIT licence, read 2026-12-13). The tweet that pointed me to it could not be read, so I do not know what it says. I read the skill as `grill-with-docs`. I did not install or run it. Checked 2026-12-13.
 

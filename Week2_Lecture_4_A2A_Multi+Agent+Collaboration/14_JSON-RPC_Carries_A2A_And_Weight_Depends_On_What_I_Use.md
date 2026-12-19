@@ -2,7 +2,7 @@
 
 > A2A is defined as a data model and a set of operations. JSON-RPC, gRPC and HTTP+JSON are bindings that carry them. The full surface is large: 11 operations, eight task states, streaming, push, signed cards. A small agent needs far less, because it may answer with a plain message and switch streaming, push and the extended card off.
 
-Related: [04 JSON-RPC envelope vs A2A contract](04_JSON-RPC_Envelope_Vs_A2A_Contract.md) · [13 Agent Card is what I publish](13_Agent_Card_Is_What_I_Publish.md) · [05 Agent Card](05_Agent_Card.md) · [12 Client and server are roles](12_A2A_Client_And_Server_Are_Roles_Per_Task.md) · [15 A2A behind Front Door](15_A2A_Behind_Front_Door_Long_Work_Must_Survive_A_Closed_Channel.md)
+Related: [04 JSON-RPC envelope vs A2A contract](04_JSON-RPC_Envelope_Vs_A2A_Contract.md) · [13 Agent Card is what I publish](13_Agent_Card_Is_What_I_Publish.md) · [05 Agent Card](05_Agent_Card.md) · [12 Client and server are roles](12_A2A_Client_And_Server_Are_Roles_Per_Task.md) · [15 A2A behind Front Door](15_A2A_Behind_Front_Door_Long_Work_Must_Survive_A_Closed_Channel.md) · [Come back to the lecture record and decide how my agent](../notes_for_later_use/2026-12-03-expose-my-a2a-agent-behind-front-door-s02e04-note-15.md)
 
 Source: S02E04 lesson, "Agent2Agent" with figure 12, the A2A proto file and spec (main branch, release 1.0.0), two measurement preprints and one opinion post, checked on 2026-12-03. [04](04_JSON-RPC_Envelope_Vs_A2A_Contract.md) covers the contract against a plain call. This note covers one request and the weight of the protocol.
 

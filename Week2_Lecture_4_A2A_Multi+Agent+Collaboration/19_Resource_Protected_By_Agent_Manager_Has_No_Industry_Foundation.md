@@ -2,7 +2,7 @@
 
 > I found insufficient industry confirmation for protecting resources with a manager agent, so I have no foundation to consider it: access, queue and limits stay in code, and the separate idea of an agent that ranks competing requests rests on thin, early evidence.
 
-Related: [18 Code owns the only way in](18_Resource_Is_Protected_Only_Where_Code_Owns_The_Only_Way_In.md) · [06 Leader, coordinator, worker](06_Leader_Coordinator_Worker.md) · [07 Team of agents](07_Team_Of_Agents.md) · [11 Caller gets only its own tools](11_Caller_Gets_Only_Its_Own_Tools.md)
+Related: [18 Code owns the only way in](18_Resource_Is_Protected_Only_Where_Code_Owns_The_Only_Way_In.md) · [06 Leader, coordinator, worker](06_Leader_Coordinator_Worker.md) · [07 Team of agents](07_Team_Of_Agents.md) · [11 Caller gets only its own tools](11_Caller_Gets_Only_Its_Own_Tools.md) · [Recheck the evidence for an agent manager](../notes_for_later_use/2026-12-04-recheck-evidence-for-an-agent-manager-s02e04-note-19.md)
 
 Source: S02E04 figure "Managers", checked against papers and vendor posts on 2026-12-04.
 

@@ -2,7 +2,7 @@
 
 > I lay out an agent's prompt as tagged chapters in a fixed order, so a problem has one location. Anthropic recommends XML tags, OpenAI uses Markdown for sections and XML for reference content, and no study shows tags beat Markdown for every model, so I test the format on my own golden set.
 
-Related: [05 Instructions: five parts and what code must enforce](05_Instructions_Five_Parts_And_Enforcement.md) · [06 Context window and compaction](06_Context_Window_And_Compaction.md) · [16 Evals for agent changes](16_Evals_For_Agent_Changes.md) · [24 KV cache and prompt caching](24_KV_Cache_And_Prompt_Caching.md) · [W2L2 10 Cache and context window](../Week2_Lecture_2_Building_an_Agent/10_Cache_And_Context_Window.md) · [W2L3 11 How to adjust the system prompt](../Week2_Lecture_3_MCP_MCP+Resources_Skills/11_How_To_Adjust_System_Prompt_And_Make_It_Flexible.md)
+Related: [05 Instructions: five parts and what code must enforce](05_Instructions_Five_Parts_And_Enforcement.md) · [06 Context window and compaction](06_Context_Window_And_Compaction.md) · [16 Evals for agent changes](16_Evals_For_Agent_Changes.md) · [24 KV cache and prompt caching](24_KV_Cache_And_Prompt_Caching.md) · [W2L2 10 Cache and context window](../Week2_Lecture_2_Building_an_Agent/10_Cache_And_Context_Window.md) · [W2L3 11 How to adjust the system prompt](../Week2_Lecture_3_MCP_MCP+Resources_Skills/11_How_To_Adjust_System_Prompt_And_Make_It_Flexible.md) · [Review my prompts and skills after the move to gpt-6-lu](../notes_for_later_use/2026-11-25-review-prompts-and-skills-after-gpt-6-luna-s02e03-note-11.md)
 
 Source: my own platform layout from note 05, split out of it. Vendor docs and one arXiv preprint read on 2026-11-15. See [Fact-check](#fact-check).
 

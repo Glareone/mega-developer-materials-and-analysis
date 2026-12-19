@@ -2,7 +2,7 @@
 
 > I keep one graph of items and links, look at it through a few lenses, zoom through three levels, and check that counts add up. Research on code graphs for agents supports the lens (a task-sized region), and warns that a view can be stale or wrong.
 
-Related: [15 One map with zoom levels](15_One_Map_With_Zoom_Levels_Counts_And_A_Lens_Lets_Me_Move_Between_Levels.md) · [14 Five tools compared](14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [10 DDD over ADRs](10_DDD_Over_ADRs_Works_When_The_Domain_Is_Complex_And_Code_Can_Carry_The_Model.md) · [W3 L1 01 Coder, engineer, product engineer](../Week3_Lecture_1_Product_Engineering/01_Coder_Engineer_Product_Engineer.md)
+Related: [15 One map with zoom levels](15_One_Map_With_Zoom_Levels_Counts_And_A_Lens_Lets_Me_Move_Between_Levels.md) · [14 Five tools compared](14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [10 DDD over ADRs](10_DDD_Over_ADRs_Works_When_The_Domain_Is_Complex_And_Code_Can_Carry_The_Model.md) · [W3 L1 01 Coder, engineer, product engineer](../Week3_Lecture_1_Product_Engineering/01_Coder_Engineer_Product_Engineer.md) · [Choose my lenses and read the code-graph tools](../notes_for_later_use/2026-12-13-choose-my-lenses-and-read-code-graph-tools-s03e02-note-17.md)
 
 Source: the zoom-level figure in note 15, the C4 model, and the abstracts of three 2026 arXiv papers on code graphs for agents. Checked 2026-12-13. I installed and ran no tool.
 
