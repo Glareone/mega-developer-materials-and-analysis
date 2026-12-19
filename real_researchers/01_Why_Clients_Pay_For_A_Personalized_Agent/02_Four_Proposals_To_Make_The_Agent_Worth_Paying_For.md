@@ -69,19 +69,14 @@ sequenceDiagram
 - **Test:** 20 real cases, my agent against a general harness, scored by code checks first.
 - **Risk:** the client and I may disagree on what counts as an outcome, or on the baseline. I write the definition into the contract and the check.
 
-## 4. C. Live inside the client's product
+## 4. C. Live inside the client's product, and react to its events
 
-```mermaid
-flowchart LR
-    A["Agent"] -->|"AG-UI events"| UI["Client's app: chat, cards, forms"]
-    UI -->|"approve, edit, reject"| A
-    A --> L["Audit trail per user and tenant"]
-    style UI fill:#2a7,stroke:#2a7,color:#fff
-```
+![My agent receives read-only signals from the client's application and acts through governed calls](img/04-product-events-and-signals.svg)
 
 - **What is sold:** an agent that works in the client's own UI for the client's users, with approval cards and role-aware actions. AG-UI streams typed events and lets a run pause for a human, and the same agent can serve a web, mobile or terminal client (README of the protocol). A general harness cannot appear inside someone else's application.
-- **Test:** one approval flow in a demo app, measured by time to approve and by errors caught.
-- **Risk:** the client may build the frontend on the same protocol and keep my agent out. The agent and the governance must carry the value.
+- **Deeper integration:** the lecture's figure on signals ([W3L3 images](../../Week3_Lecture_3_AI_Native_Product_development/img/signals_and_events.png)) shows an agent that drives the app in a sandbox and reads production signals read-only: logs and errors, session replays, user feedback. I can offer the same inside the client's product: hooks on its events (errors, feedback, domain events such as a limit reached), so the agent starts from a real signal and not from a user typing. Signals stay read-only. Writes go through the governed tools of A, with approval.
+- **Test:** one approval flow in a demo app, measured by time to approve and by errors caught, and one event (an error spike) that starts a run on its own.
+- **Risk:** the client may build the frontend on the same protocol and keep my agent out. The lesson also suggests wiring an error tracker straight to agents, so a client can feed signals to a general harness too. My edge is only events specific to their product and per-user authorization. The agent and the governance must carry the value.
 
 ## 5. D. Turn each client's failures into checks
 
@@ -133,7 +128,7 @@ I do not sell a connector or a harness. I sell governed tools that work inside a
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
 | 1 | AG-UI is an open, event-based protocol that connects agents to user-facing apps, supports pausing for a human, and sits with MCP and A2A | **Agrees** | [AG-UI README](https://github.com/ag-ui-protocol/ag-ui) | 2026-12-19 |
-| 2 | A general harness cannot appear inside someone else's application | **Unverified.** My inference from the product pages. Verify before presenting | none | 2026-12-19 |
+| 2 | A general harness cannot appear inside someone else's application, or receive its events | **Unverified.** My inference from the product pages, and the lesson shows error trackers feeding agents. Verify before presenting | none | 2026-12-19 |
 | 3 | Clients pay for governed tools, outcomes, embedded agents or failure-driven checks | **Unverified.** Proposals to test | none | 2026-12-19 |
 | 4 | A general harness can load the client's terms and decisions through plugins that bundle knowledge | **Agrees** for plugins. Whether it matches my agent in quality is untested | [Claude Cowork](https://claude.com/product/cowork) | 2026-12-19 |
 | 5 | Proposals A to D, the test plans and section 7 | **My own design** | none | 2026-12-19 |

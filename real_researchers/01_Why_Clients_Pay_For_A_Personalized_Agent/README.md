@@ -23,6 +23,8 @@ flowchart LR
 
 ![Four proposals mapped onto my stack: governed tools, outcome with proof, embedded in the product, failures turned into checks](img/02-improved-position.svg)
 
+![My agent receives read-only signals from the client's application and acts through governed calls](img/04-product-events-and-signals.svg)
+
 ![One measured comparison on three workflows, with a decision rule](img/03-how-to-confirm.svg)
 
 ## The two questions
