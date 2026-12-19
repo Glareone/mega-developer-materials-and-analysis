@@ -1,4 +1,4 @@
-# 08. Where engineering sits now: I organize the system and keep it healthy, and agents rely on it to know what to do and to be able to do it
+# 08. Product engineer position within the organization: I organize the system and keep it healthy, and agents rely on it to know what to do and to be able to do it
 
 > The lecture's organization figure moves the engineer from answering every agent question to building what agents rely on: intent, principles, decision records, agreed scope and proof, skills, schemas, test environments and deterministic checks. Evidence and new skills flow back, so hours of work can run between agents without me.
 
