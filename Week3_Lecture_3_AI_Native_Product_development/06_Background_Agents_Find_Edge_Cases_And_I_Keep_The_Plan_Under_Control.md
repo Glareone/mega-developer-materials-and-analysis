@@ -82,6 +82,37 @@ I read the story this way: the main thread stays short because results return as
 | Short summaries in the main thread, detail in the notes | A full context |
 | Record what each fix taught in the map | The same miss next time |
 
+## 6. What the plan holds, and how involved I stay
+
+The lecturer adds three rules. The plan says what must be done and how the result will be proven, not how to do it. It stays short and links to external files for detail. And the feedback loop stays as short as possible until the system can run long tasks without supervision. How much I take part then depends on the feature and on how far I trust the system.
+
+| The plan holds | The plan leaves out |
+|---|---|
+| The outcome in the user's words | The steps and the code structure |
+| The proof: a command, a screenshot, a stored value | How to implement it |
+| Edge cases, each with a source and a check | The research itself, which sits in the shared notes |
+| Open decisions for me | Numbers the agents chose |
+
+| My trust in the system for this feature | Where I stay involved | Loop |
+|---|---|---|
+| Low: a new area, a one-way door, no check yet | I approve the plan and read each step | One step |
+| Medium: a known area with a working check | I approve the plan and the final proof | One feature |
+| High: a verified check and a gate outside the agent | I approve the plan, the gate decides the rest | A long task |
+
+The table is my mapping of the lecturer's idea. The vendor docs agree with its core: Claude "stops when the work looks done", so without a check that returns pass or fail that "makes you the test suite", and with one it "can keep going on its own". Claude Code also offers modes that move the approval point: plan, acceptEdits, auto and bypassPermissions.
+
+## 7. My skills to review and use on real products
+
+| Skill | Role in this loop | What I review before using it |
+|---|---|---|
+| [feature-map](../.claude/skills/feature-map/SKILL.md) | Build the map, list what a change touches, record what a fix taught | Does the impact list match a real change? Are links sourced? |
+| [create-verification-skill](../.claude/skills/create-verification-skill/SKILL.md) | Generate the driver and its proof recipes | The deliberate-break step, reuse of tests, the evidence folder |
+| [maintain-verification-skill](../.claude/skills/maintain-verification-skill/SKILL.md) | Keep the map and driver true | The per-feature table and the replay of recorded breaks |
+| [review-loop](../.claude/skills/review-loop/README.md) | The round cap and the independent reviewer | Is a cap of three rounds enough? |
+| [write-adr](../.claude/skills/write-adr/SKILL.md) | Record a decision the plan surfaces | Is the Confirmation section a real check? |
+
+None of the first three has been run. The map of these notes is in [docs/feature-map](../docs/feature-map/README.md).
+
 ## Cautions
 
 - The figure is the lecture's illustration. I found no study that measures this loop.
@@ -95,7 +126,7 @@ I read the story this way: the main thread stays short because results return as
 
 ## Summary
 
-Background agents let the main thread stay short while the plan collects edge cases. Edge cases come from code, outside sources, my questions and the agents' imagination, and only the first three carry evidence by default. I keep control with evidence per case, a verify recipe, a round cap, one writer per file and my own decisions.
+Background agents let the main thread stay short while the plan collects edge cases. Edge cases come from code, outside sources, my questions and the agents' imagination, and only the first three carry evidence by default. I keep control with evidence per case, a verify recipe, a round cap, one writer per file and my own decisions. The plan states what and how it is proven, stays short, and my involvement follows my trust in the check.
 
 ## Fact-check
 
@@ -107,8 +138,10 @@ Background agents let the main thread stay short while the plan collects edge ca
 | 4 | At least 20 subagents run at once by default, and nesting is allowed up to three layers | **Agrees**, may change | same page | 2026-12-19 |
 | 5 | Multi-agent use is near 15 times the tokens of a chat | **Agrees** with Anthropic as cited in note 19 | [W3L2 19](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) | 2026-12-13 |
 | 6 | The loop improves plans | **Lecture-specific (opinion).** No measurement found. Verify before presenting | none | 2026-12-19 |
-| 7 | Sections 3 to 5 | **My own reasoning** | none | 2026-12-19 |
+| 7 | The plan states what and how it is proven, stays short, and loops stay short until unsupervised runs are trusted | **Lecture-specific.** Agrees with the vendor advice to give the agent a check that returns pass or fail | [Claude Code best practices](https://code.claude.com/docs/en/best-practices), the lecturer | 2026-12-19 |
+| 8 | Claude Code has plan, acceptEdits, auto and bypassPermissions modes | **Agrees** | [CLI reference](https://code.claude.com/docs/en/cli-reference) | 2026-12-19 |
+| 9 | Sections 3 to 7 tables | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
 
-- [Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents), the lecture figure, and the notes in the Related line.
+- [Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents), [best practices](https://code.claude.com/docs/en/best-practices), the lecture figure, and the notes in the Related line.
