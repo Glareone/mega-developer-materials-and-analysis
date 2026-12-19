@@ -2,7 +2,7 @@
 
 > A live mind map shows me the branches I did not know to ask about. Explaining a branch in plain words, so that my granny would follow, shows whether I understand it.
 
-Related: [01 Coder to product engineer](01_Coder_Engineer_Product_Engineer.md) · [02 Connecting the agent to data](02_Connecting_Agent_To_The_Data.md) · [09 Product engineer vs product manager](09_Product_Engineer_vs_Product_Manager.md) · [11 Books](11_Books_For_Product_Engineers.md) · [W3L3 07 Research: go as far as I can verify](../Week3_Lecture_3_AI_Native_Product_development/07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md)
+Related: [01 Coder to product engineer](01_Coder_Engineer_Product_Engineer.md) · [02 Connecting the agent to data](02_Connecting_Agent_To_The_Data.md) · [09 Product engineer vs product manager](09_Product_Engineer_vs_Product_Manager.md) · [11 Books](11_Books_For_Product_Engineers.md) · [W3L3 07 Research: go as far as I can verify](../Week3_Lecture_3_AI_Native_Product_development/07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [grill-with-docs interviews the plan and writes the glos](../Week3_Lecture_2_SDLC_Development_Environment/08_Grill_With_Docs_Interviews_The_Plan_And_Writes_The_Docs.md)
 
 Source: the S03E01 written lesson and its figure, my own learning habit, and the pages in Sources. Checked 2026-12-09.
 

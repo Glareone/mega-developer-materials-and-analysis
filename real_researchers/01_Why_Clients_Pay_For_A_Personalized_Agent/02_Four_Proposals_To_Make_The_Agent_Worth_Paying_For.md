@@ -2,7 +2,7 @@
 
 > Each proposal answers a client objection with something a free connector or a general harness does not give: governance, proof of results, a place in the client's own product, and checks that grow from the client's own failures. They fit the stack I have: AG-UI in front, one agent, A2A specialists, MCP tools. D is not sold alone: it supports B.
 
-Related: [Summary](README.md) · [01 Market evidence](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md) · [W3L3 04 Verification skills](../../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 08 Product engineer position](../../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W2 L3 16 Human confirmation](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/16_Human_Confirmation_Across_AG-UI_A2A_And_MCP_Channels.md) · [W2 L5 17 What an eval is](../../Week2_Lecture_5_Agent_Reliability/17_An_Eval_Is_Target_Dataset_Cases_Scorer_And_Result_And_A_Good_One_Measures_A_Whole_Category_So_A_Score_Predicts_Cases_I_Have_Not_Written.md) · [W3L3 10 Feedback structures](../../Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md)
+Related: [Summary](README.md) · [01 Market evidence](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md) · [W3L3 04 Verification skills](../../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 08 Product engineer position](../../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W2 L3 16 Human confirmation](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/16_Human_Confirmation_Across_AG-UI_A2A_And_MCP_Channels.md) · [W2 L5 17 What an eval is](../../Week2_Lecture_5_Agent_Reliability/17_An_Eval_Is_Target_Dataset_Cases_Scorer_And_Result_And_A_Good_One_Measures_A_Whole_Category_So_A_Score_Predicts_Cases_I_Have_Not_Written.md) · [W3L3 10 Feedback structures](../../Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md) · [Cost per task — price per token is the wrong number](../../Lecture_4_Harness/17_Cost_Per_Task.md)
 
 Source: the evidence in [note 01](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md), the AG-UI README, the S03E03 lesson (feedback section and its figure), and my notes linked above, read 2026-12-19. The proposals are my design. I built and ran nothing.
 
@@ -114,14 +114,14 @@ I keep the agent general in the interface and specific in depth. It triages, pla
 - Running comparisons against other products needs my yes and uses accounts I am allowed to use. I use no unapproved provider.
 - Outcome prices and the Menlo figures are not a forecast for my market.
 
+## Summary
+
+I do not sell a connector or a harness. I sell governed tools that work inside any harness, results I can prove, an agent inside the client's product, and a regression suite from each client's own failures. Knowledge of the client's business is not a reason to pay, because a general harness can load it too. The first step is a measured comparison on three real workflows.
+
 ## Open questions
 
 - Which of the four does the first real client value most?
 - Should some tools be exposed free as marketing, and the governed layer paid?
-
-## Summary
-
-I do not sell a connector or a harness. I sell governed tools that work inside any harness, results I can prove, an agent inside the client's product, and a regression suite from each client's own failures. Knowledge of the client's business is not a reason to pay, because a general harness can load it too. The first step is a measured comparison on three real workflows.
 
 ## Fact-check
 
@@ -131,8 +131,9 @@ I do not sell a connector or a harness. I sell governed tools that work inside a
 | 2 | A general harness cannot appear inside someone else's application, or receive its events | **Unverified.** My inference from the product pages, and the lesson shows error trackers feeding agents. Verify before presenting | none | 2026-12-19 |
 | 3 | Clients pay for governed tools, outcomes, embedded agents or failure-driven checks | **Unverified.** Proposals to test | none | 2026-12-19 |
 | 4 | A general harness can load the client's terms and decisions through plugins that bundle knowledge | **Agrees** for plugins. Whether it matches my agent in quality is untested | [Claude Cowork](https://claude.com/product/cowork) | 2026-12-19 |
-| 5 | Proposals A to D, the test plans and section 7 | **My own design** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Proposals A to D, the test plans and section 7.
 
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui), [note 01](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md), and the notes in the Related line.

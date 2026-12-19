@@ -79,17 +79,17 @@ My proposal: start with deterministic checks and one AI reviewer, add a second o
 - Vendor numbers are their own. Cursor reports that over 79% of Bugbot's findings are resolved at merge, judged by its own method.
 - The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. I use no figure.
 - The third-reviewer result is one study on planted errors in documents and code, not on real PRs.
-- Union recall always rises with a second imperfect reviewer. I count false positives too.
+- Union recall never falls when I add a second reviewer, and it rises only if that reviewer finds at least one real bug the first missed. I count false positives too.
+
+## Summary
+
+Different reviewers find partly different things, a static analyzer and an AI reviewer more so, and a rerun of one reviewer also differs. A third reviewer added little in the one study. Mature teams use specialists under a coordinator, verify findings, scale depth by risk, and keep humans as approvers. I start with deterministic checks and one AI reviewer.
 
 ## Open questions
 
 - What would a second reviewer have found on my last five PRs that CodeRabbit missed?
 - Is a security reviewer worth it on a repo with no code?
 - Is a different prompt perspective enough, instead of another tool?
-
-## Summary
-
-Different reviewers find partly different things, a static analyzer and an AI reviewer more so, and a rerun of one reviewer also differs. A third reviewer added little in the one study. Mature teams use specialists under a coordinator, verify findings, scale depth by risk, and keep humans as approvers. I start with deterministic checks and one AI reviewer.
 
 ## Fact-check
 

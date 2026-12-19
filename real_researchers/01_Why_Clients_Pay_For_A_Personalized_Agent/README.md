@@ -1,6 +1,6 @@
 # 01. Why would a client pay for my agent, and how do I make it worth paying for?
 
-> A client will not pay for a connector or a harness, because both are cheap or free. A client pays for governed tools, proof of results, a place inside their own product, and checks that grow from their own failures. The general agent stays general in its interface and specific in what it can prove.
+> A client is unlikely to pay for a connector or a harness alone, because both are cheap or free. Four offers to test: governed tools, proof of results, a place inside their own product, and checks that grow from their own failures. The general agent stays general in its interface and specific in what it can prove.
 
 Related: [Real researchers](../README.md) · [W3L3 08 Product engineer position within the organization](../../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W2 L3 16 Human confirmation across AG-UI, A2A and MCP](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/16_Human_Confirmation_Across_AG-UI_A2A_And_MCP_Channels.md) · [Research 01 Market evidence](01_Market_Evidence_Build_Or_Buy_And_General_Harnesses.md) · [Research 02 Four proposals to make the agent worth paying for](02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md)
 
@@ -32,7 +32,7 @@ flowchart LR
 | Question | Short answer |
 |---|---|
 | Why pay when they can build their own MCP for simple cases? | They will not, and for a thin API wrapper they should not. The value is in what a wrapper lacks: tool design, per-user authorization, audit, evaluation and upkeep |
-| Why pay when Claude Code, Codex and Cowork are better and cheaper harnesses? | Not for the harness. They are also a distribution channel: my exposed MCP can plug into them. The agent earns money where a harness has no accountability: results, the client's own product, and checks that grow from the client's own failures |
+| Why pay when Claude Code, Codex and Cowork are possibly better and cheaper harnesses? | Not for the harness. They are also a distribution channel: my exposed MCP can plug into them. The agent earns money where a harness has no accountability: results, the client's own product, and checks that grow from the client's own failures |
 
 ## Files
 

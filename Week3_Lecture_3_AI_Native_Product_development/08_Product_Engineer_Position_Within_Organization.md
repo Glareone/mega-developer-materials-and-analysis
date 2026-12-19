@@ -2,7 +2,7 @@
 
 > The lecture's organization figure moves the engineer from answering every agent question to building what agents rely on: intent, principles, decision records, agreed scope and proof, skills, schemas, test environments and deterministic checks. Evidence and new skills flow back, so the goal is that hours of work can run between agents without me.
 
-Related: [07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [01 Deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L1 01 Coder, engineer, product engineer](../Week3_Lecture_1_Product_Engineering/01_Coder_Engineer_Product_Engineer.md) · [W3L2 01 ADRs](../Week3_Lecture_2_SDLC_Development_Environment/01_ADRs_Keep_The_Why_In_The_Repo.md) · [W3L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [W3L2 09 Principles and structure](../Week3_Lecture_2_SDLC_Development_Environment/09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [W2 L4 06 Leader, coordinator, worker](../Week2_Lecture_4_A2A_Multi+Agent+Collaboration/06_Leader_Coordinator_Worker.md) · [09 Cloud agents](09_Cloud_Agents.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [Research 02: four proposals](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md)
+Related: [07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [01 Deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L1 01 Coder, engineer, product engineer](../Week3_Lecture_1_Product_Engineering/01_Coder_Engineer_Product_Engineer.md) · [W3L2 01 ADRs](../Week3_Lecture_2_SDLC_Development_Environment/01_ADRs_Keep_The_Why_In_The_Repo.md) · [W3L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [W3L2 09 Principles and structure](../Week3_Lecture_2_SDLC_Development_Environment/09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [W2 L4 06 Leader, coordinator, worker](../Week2_Lecture_4_A2A_Multi+Agent+Collaboration/06_Leader_Coordinator_Worker.md) · [09 Cloud agents](09_Cloud_Agents.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [Research 02: four proposals](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md) · [Research  Why would a client pay for my agent, and how do I make ](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/README.md) · [Research  Real researchers](../real_researchers/README.md)
 
 Source: the lecture figure, Anthropic's skill-formation study, OpenAI's "Harness engineering" post, LangChain's state of agent engineering page, Datadog's harness-first post, and my notes linked above, read 2026-12-19. I ran nothing.
 
@@ -79,7 +79,7 @@ My involvement still depends on the feature and on my trust in the system ([06](
 | Same post | The end-to-end feature run "depends heavily on the specific structure and tooling of this repository and should not be assumed to generalize". What is still unknown includes how architecture evolves over years | A vendor result from one team |
 | [Datadog](https://www.datadoghq.com/blog/ai/harness-first-agents/) | The bottleneck moved from writing code to trusting what was written | Why evidence loops back |
 | [LangChain survey](https://www.langchain.com/state-of-agent-engineering) | Single-layer controls such as prompt instructions are insufficient to prevent unwanted agent action | Principles need checks beside them |
-| [Anthropic, 2026](https://www.anthropic.com/research/AI-assistance-coding-skills) | Delegating the understanding lowered quiz scores 50% against 67% | If I only organize, I must still understand ([07](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md)) |
+| [Anthropic, 2026](https://www.anthropic.com/research/AI-assistance-coding-skills) | The AI-assisted group scored 50% on the quiz against 67% for the hand-coding group. Anthropic says its qualitative analysis cannot establish a causal link between interaction patterns and learning outcomes | If I only organize, I must still understand ([07](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md)) |
 
 ## 6. This repo against the figure
 
@@ -87,12 +87,12 @@ My involvement still depends on the feature and on my trust in the system ([06](
 |---|---|---|
 | Intent and decisions | ADRs and the AI working guide in docs | None noted |
 | Principles | AGENTS.md rules | Few written as checkable invariants |
-| Skills and tools | Skills in .claude/skills | Created for this repo |
-| Deterministic checks | I run a link check, a line count and a privacy grep by hand | No script of mine for these notes is stored in the repo. The `knowledge` skill ships one check for its own base |
+| Skills and tools | Skills in .claude/skills | Written for this repo |
+| Deterministic checks | I run a link check, a line count and a privacy grep by hand | The checks for these notes are manual. The `knowledge` skill has a check for its own base |
 | Observability | CHANGELOG records what changed | No log of agent runs or their evidence |
 | Friction | Permission prompts and asking for a yes before each run | Costs time, protects the repo |
 
-These rows are my reading. A stored check script is a proposal.
+These rows are my reading.
 
 ## Cautions
 
@@ -100,14 +100,14 @@ These rows are my reading. A stored check script is a proposal.
 - Organizing without understanding is the trap the Anthropic trial points to.
 - Hours without me is a goal. It needs verified checks first.
 
+## Summary
+
+My place is the system the agents rely on: what they know, what they can do, and how the work is proven. I organize it and keep it healthy with evidence and new skills looping back. Past my trust I stay in the loop.
+
 ## Open questions
 
 - Which friction in my setup costs most, and which protects me?
 - What is the smallest evidence log that would make agent runs observable here?
-
-## Summary
-
-My place is the system the agents rely on: what they know, what they can do, and how the work is proven. I organize it and keep it healthy with evidence and new skills looping back. Past my trust I stay in the loop.
 
 ## Fact-check
 
@@ -121,8 +121,9 @@ My place is the system the agents rely on: what they know, what they can do, and
 | 6 | Prompt instructions alone are insufficient controls | **Agrees** | [LangChain](https://www.langchain.com/state-of-agent-engineering) | 2026-12-19 |
 | 7 | Hours of work between agents without me is achievable | **Lecture-specific.** No measurement found. Verify before presenting | none | 2026-12-19 |
 | 8 | A weekly cleanup of 20% of the time, done by hand, did not scale | **Agrees**, as OpenAI reports it | same post as rows 2 and 3 | 2026-12-19 |
-| 9 | Sections 4 and 6 | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Sections 4 and 6.
 
 - The lecture figure, [OpenAI](https://openai.com/index/harness-engineering/), [Datadog](https://www.datadoghq.com/blog/ai/harness-first-agents/), [LangChain](https://www.langchain.com/state-of-agent-engineering), [Anthropic](https://www.anthropic.com/research/AI-assistance-coding-skills).

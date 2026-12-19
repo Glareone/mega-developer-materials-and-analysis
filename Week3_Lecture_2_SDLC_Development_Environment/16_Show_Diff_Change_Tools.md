@@ -2,7 +2,7 @@
 
 > For each way of showing a change (diff, image, state grid, screenshot, call tree) I compare the tool, what it proves, and how old it is. I adopt the proven ones now, pilot one fresh one, and review the rest on a date.
 
-Related: [14 Five tools compared](14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md) · [12 show-me](12_Show_Me_Skill_Replaces_Prose_With_The_Smallest_Visual.md) · [11 anatomy](11_Anatomy_Skill_Draws_An_Idea_As_A_Working_Machine_At_A_High_Cost.md) · [04 Done is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md)
+Related: [14 Five tools compared](14_CodeRabbitExplain_vs_GithubImage_vs_PlaywrightToHaveScreenshot_vs_MermaidDiff_vs_ShowMeSkill.md) · [12 show-me](12_Show_Me_Skill_Replaces_Prose_With_The_Smallest_Visual.md) · [11 anatomy](11_Anatomy_Skill_Draws_An_Idea_As_A_Working_Machine_At_A_High_Cost.md) · [04 Done is a claim](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [Review the change-visualization tools on 2027-01-13](../notes_for_later_use/2026-12-13-review-visualization-tools-on-2027-01-13-s03e02-note-16.md)
 
 Source: GitHub repository data read on 2026-12-13 (creation date, last push, stars, licence), the tool pages and docs read in notes 11, 12 and 14, a 2011 GitHub blog result. Age is my measure of maturity. It is not a quality score.
 

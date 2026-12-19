@@ -41,9 +41,9 @@ flowchart LR
     I["Implement task<br/>agent node"] --> L["Run linters<br/>code node"]
     L --> P["Push changes<br/>code node"]
     P --> C{"CI green?"}
-    C -->|"no, first or second time"| F["Fix CI failures<br/>agent node"]
+    C -->|"no, first failure"| F["Fix CI failures<br/>agent node"]
     F --> L
-    C -->|"no, after two rounds"| H["Back to a human"]
+    C -->|"no, second failure"| H["Back to a human"]
     C -->|"yes"| D["Done"]
     style L fill:#2a7,stroke:#2a7,color:#fff
     style P fill:#2a7,stroke:#2a7,color:#fff
@@ -70,15 +70,15 @@ These rows are my proposal. I did not build any of them.
 - A script is code to read before I run it, and this repo asks for my yes first.
 - Compiling a skill removes the model's room to improve on it. That is the point for compliance steps and a cost for exploratory ones.
 
+## Summary
+
+I improve a skill by narrowing it, moving fixed steps into code, making sure it runs, and measuring with and without it. A blueprint interleaves code nodes and agent nodes, and recent papers compile whole skills into harnesses. The evidence is early, so I test on my own skills first.
+
 ## Open questions
 
 - Which of my skills have a step that must always happen?
 - Does a paired run on `review-loop` show any gain from the skill?
 - Where is the line between a skill that should stay prose and one that should become a blueprint?
-
-## Summary
-
-I improve a skill by narrowing it, moving fixed steps into code, making sure it runs, and measuring with and without it. A blueprint interleaves code nodes and agent nodes, and recent papers compile whole skills into harnesses. The evidence is early, so I test on my own skills first.
 
 ## Fact-check
 
@@ -89,9 +89,10 @@ I improve a skill by narrowing it, moving fixed steps into code, making sure it 
 | 3 | Compiling skills raises pass rate and adherence | **Agrees** with the abstracts. Authors' results | [AIP](https://arxiv.org/abs/2606.04781), [SIGIL](https://arxiv.org/abs/2607.27309) | 2026-12-14 |
 | 4 | The skill was never invoked in 56% of cases, and an explicit instruction raised the pass rate to 79% | **Agrees**. Vendor eval, one task family | [Vercel](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) | 2026-12-14 |
 | 5 | A command in a skill runs before the model reads it | **Agrees** | [Claude Code skills](https://code.claude.com/docs/en/skills) | 2026-12-14 |
-| 6 | The worked example for my skills | **My own design** | none | 2026-12-14 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: The worked example for my skills.
 
 - [Stripe Minions, part 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2), [Vercel](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals), [Claude Code skills](https://code.claude.com/docs/en/skills), [SkillsBench](https://arxiv.org/abs/2602.12670), [AIP](https://arxiv.org/abs/2606.04781), [SIGIL](https://arxiv.org/abs/2607.27309)
 - Sections 2 (the grouping) and 4 are my own reasoning.

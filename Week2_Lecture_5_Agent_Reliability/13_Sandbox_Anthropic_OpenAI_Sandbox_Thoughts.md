@@ -2,7 +2,7 @@
 
 > I take Anthropic's hardened-container recipe and Codex's sandbox modes with approvals as my reference for Box 2 of note 12. Neither vendor calls its sandbox a complete boundary, and the docs I read disagree with each other in places.
 
-Related: [12 Three nested isolations for agent code](12_Sandbox_Code_Mode.md) · [W2L3 20 Sandbox per tenant](../Week2_Lecture_3_MCP_MCP+Resources_Skills/20_Sandbox_Against_Jailbreak_And_Prompt_Injection_Per_Tenant.md) · [W2L2 12 Sandbox for agent code](../Week2_Lecture_2_Building_an_Agent/12_Sandbox_For_Agent_Code_Pi_And_Search_Execute.md) · [05 Guardrails by intervention point](05_Guardrails_Sit_At_Intervention_Points_Tool_Arguments_And_Egress_Matter_More_Than_Scanning_Output.md)
+Related: [12 Three nested isolations for agent code](12_Sandbox_Code_Mode.md) · [W2L3 20 Sandbox per tenant](../Week2_Lecture_3_MCP_MCP+Resources_Skills/20_Sandbox_Against_Jailbreak_And_Prompt_Injection_Per_Tenant.md) · [W2L2 12 Sandbox for agent code](../Week2_Lecture_2_Building_an_Agent/12_Sandbox_For_Agent_Code_Pi_And_Search_Execute.md) · [05 Guardrails by intervention point](05_Guardrails_Sit_At_Intervention_Points_Tool_Arguments_And_Egress_Matter_More_Than_Scanning_Output.md) · [Get back to the Code Mode sandbox](../notes_for_later_use/2026-12-07-get-back-to-the-code-mode-sandbox-s02e05-note-12-13.md)
 
 Source: Anthropic's Agent SDK secure-deployment guide, Claude Code sandboxing and security pages, the code execution tool page, OpenAI's Codex approvals and sandboxing pages, the Codex cloud pages and the code interpreter guide. Read 2026-12-07. See [Fact-check](#fact-check).
 

@@ -2,7 +2,7 @@
 
 > Prompt injection, cost abuse and most of secret exposure close with mechanisms. Code and text leaving for a model provider does not, so the lab takes public repos only.
 
-Related: [10 Threat model](10_Fleet_Lab_Threat_Model.md) · [15 Run gate](15_Run_Gate_And_Remaining_Fleet_Risks.md) · [Lecture 2: 9 Tools and prompt injection](../Lecture_2_Context_Agents_md_Skills_Tools/9_tools_prompt_injection.md)
+Related: [10 Threat model](10_Fleet_Lab_Threat_Model.md) · [15 Run gate](15_Run_Gate_And_Remaining_Fleet_Risks.md) · [Lecture 2: 9 Tools and prompt injection](../Lecture_2_Context_Agents_md_Skills_Tools/9_tools_prompt_injection.md) · [Primitive pages hold one rule each, the AI Work Guide h](../Week3_Lecture_2_SDLC_Development_Environment/03_Primitive_Pages_Or_An_AI_Work_Guide.md)
 
 Source: Docker Sandboxes docs, OpenRouter docs, DeepSeek's privacy policy and search summaries, all checked on 2026-11-11. See [Fact-check](#fact-check).
 

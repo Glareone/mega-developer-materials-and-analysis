@@ -26,4 +26,4 @@ Code that keeps the agent inside limits, and evidence that the limits held: vali
 
 ## How to verify
 
-- Break the guarded behaviour on purpose and confirm the check fails at the claim that names it ([W3L3 05](../../Week3_Lecture_3_AI_Native_Product_development/05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) section 6).
+- After changing a note linked above, open it and confirm each sentence quoted under Keep in mind still appears in it. Expected: every quoted claim is found. Then run the repo link check. Expected: no broken links.

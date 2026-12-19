@@ -65,14 +65,14 @@ The same structure is something I can offer a client: hooks on the events of the
 - Production signals hold user data. Replays and feedback need masking and access rules before an agent reads them.
 - "Read-only" has to be enforced by credentials, not by the prompt.
 
+## Summary
+
+I build feedback for the agent as a product feature: drive and observe in the sandbox, read signals in production, attach proof. Start small and add schedules.
+
 ## Open questions
 
 - Which single signal gives the most value first for my own projects?
 - How much of a session replay may an agent read?
-
-## Summary
-
-I build feedback for the agent as a product feature: drive and observe in the sandbox, read signals in production, attach proof. Start small and add schedules.
 
 ## Fact-check
 
@@ -82,8 +82,9 @@ I build feedback for the agent as a product feature: drive and observe in the sa
 | 2 | Tools exist to give agents error data and recorded test runs | **Agrees**: Sentry offers an MCP server for searching errors and triaging issues, and Playwright records traces of each action | [Sentry MCP](https://docs.sentry.io/product/sentry-mcp/), [Playwright traces](https://playwright.dev/docs/trace-viewer-intro) | 2026-12-19 |
 | 3 | Production access for the agent should be read-only | **Lecture-specific (opinion)**, a least-privilege practice I would apply | none | 2026-12-19 |
 | 4 | Session replay tools can be read by an agent | **Unverified.** Verify before presenting | none | 2026-12-19 |
-| 5 | Sections 4 and 5 | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Sections 4 and 5.
 
 - S03E03 lesson, [Sentry MCP](https://docs.sentry.io/product/sentry-mcp/), [Playwright trace viewer](https://playwright.dev/docs/trace-viewer-intro), [Claude Code best practices](https://code.claude.com/docs/en/best-practices)

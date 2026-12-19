@@ -4,7 +4,8 @@ What an MCP server shares with the harness: tools, resources, skills, instructio
 
 ## Sub-features
 
-- `resources`: static context and sampling.
+- `resources`: data a host reads by URI.
+- `sampling`: the server asks the client to run a model call. The linked note marks it deprecated.
 - `server-skills`: skills served next to tools.
 - `server-instructions`: text the server asks the harness to show the model.
 - `events`: a server lists event types and a client subscribes.
@@ -26,5 +27,5 @@ What an MCP server shares with the harness: tools, resources, skills, instructio
 
 ## How to verify
 
-- Each claim in the note's fact-check table has a source and a date. Recheck the date before presenting.
+- After changing a linked note, open it and confirm that the resources, sampling and skills statements above still match its text. Expected: they match.
 - Run the repo link check over the notes in the Links section. Expected: no broken links.

@@ -2,7 +2,7 @@
 
 > The author's guide says when to use the two skills and what a failed proof means. Public issues on the plugin repo show real failures: false "ready", journeys that stay green with the feature broken, and a browser-only map. Research shows green checks can lie. I found no study that measures the skills themselves.
 
-Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [W3L2 04 Done is a claim until the agent shows evidence](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3L2 21 Agent verifies](../Week3_Lecture_2_SDLC_Development_Environment/21_Agent_Verifies_Browserbase_AgentComputer.md) · [W2 L5 01 G-Eval, code checks come first](../Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [W3L3 07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md)
+Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [W3L2 04 Done is a claim until the agent shows evidence](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3L2 21 Agent verifies](../Week3_Lecture_2_SDLC_Development_Environment/21_Agent_Verifies_Browserbase_AgentComputer.md) · [W2 L5 01 G-Eval, code checks come first](../Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [W3L3 07 Research with AI](07_Research_Phase_Go_As_Far_As_I_Can_Verify_Not_As_Far_As_The_Agent_Reaches.md) · [Try the verification skills on a real app, with a delib](../notes_for_later_use/2026-12-19-try-the-verification-skills-on-a-real-app-s03e03-note-04.md)
 
 Source: the pstack guide chapters 6 and 10, the skill files, public issues and pull requests of `cursor/plugins`, and arXiv abstracts, read 2026-12-19. I did not read Lauren Tan's posts on X. I ran nothing.
 
@@ -78,15 +78,15 @@ These are my proposals, not tested.
 - Keep proof artifacts where the agent cannot edit them, and have a second reader judge them.
 - Time the setup and compare it with a Playwright spec I write by hand.
 
+## Summary
+
+The author's guidance is to use the skills when no scripted driver exists, to commit them, and to run maintain daily. Public reports show the gaps: false ready, journeys that pass with the feature broken, a browser-first map and cost. Research says green checks and self-reports can lie. I use them with a deliberate-break check and evidence the agent cannot edit.
+
 ## Open questions
 
 - Does the break-check step ever get merged into the skill?
 - Does a generated map beat a hand-written one for finding side effects, such as playlist edits that rebuild a queue?
 - What do the author's own posts say about failures? I have not read them.
-
-## Summary
-
-The author's guidance is to use the skills when no scripted driver exists, to commit them, and to run maintain daily. Public reports show the gaps: false ready, journeys that pass with the feature broken, a browser-first map and cost. Research says green checks and self-reports can lie. I use them with a deliberate-break check and evidence the agent cannot edit.
 
 ## Fact-check
 
@@ -101,9 +101,10 @@ The author's guidance is to use the skills when no scripted driver exists, to co
 | 7 | Context files do not generally raise success and cost over 20% more | **Agrees** with the abstract | [arXiv 2602.11988](https://arxiv.org/abs/2602.11988) | 2026-12-19 |
 | 8 | The skills improve outcomes | **Unverified.** No measurement found | none | 2026-12-19 |
 | 9 | 9,000 runs in one week at launch | **Unverified.** Secondary article | [flaviocopes.com](https://flaviocopes.com/pstack.md) | 2026-12-19 |
-| 10 | Section 6 | **My own design** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Section 6.
 
 - [pstack guide ch. 6](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md), [ch. 10](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/10-recipes-and-pitfalls.md), [pstack README](https://github.com/cursor/plugins/blob/main/pstack/README.md), [issues and pull requests](https://github.com/cursor/plugins/issues)
 - arXiv abstracts: [2605.21384](https://arxiv.org/abs/2605.21384), [2511.21654](https://arxiv.org/abs/2511.21654), [2611.23335](https://arxiv.org/abs/2611.23335), [2602.11988](https://arxiv.org/abs/2602.11988), [2602.11724](https://arxiv.org/abs/2602.11724), [2605.29532](https://arxiv.org/abs/2605.29532), [2512.22322](https://arxiv.org/abs/2512.22322)

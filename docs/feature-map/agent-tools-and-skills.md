@@ -29,4 +29,3 @@ What the agent can call (tools, MCP tools, code mode) and which written procedur
 ## How to verify
 
 - Run `grep -H '^name:' .claude/skills/*/SKILL.md` and compare each name with its folder. Expected: they match. Then run the repo link check. Expected: no broken links.
-- Run a few cases with and without the skill and compare, as in [W3L3 02](../../Week3_Lecture_3_AI_Native_Product_development/02_PR_Review_Skill_Blueprint.md) lever 6.

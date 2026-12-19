@@ -30,8 +30,8 @@ stateDiagram-v2
     [*] --> Draft
     Draft --> Reviewing: mark ready, AI reviewers start
     Reviewing --> Reviewing: fix comments, CI reruns
-    Reviewing --> Merge: CI green and reviewers green
-    Merge --> Deploy: low or medium risk, or human says yes
+    Reviewing --> Merge: CI and reviewers green, and low or medium risk or human says yes
+    Merge --> Deploy: merged
     Deploy --> Verify: watch the workflow
     Verify --> Report: health endpoint is up
     Report --> [*]: refile friction, post to chat
@@ -84,7 +84,7 @@ The speaker stops at "a script prints the next step". Stripe and the compilers g
 
 ## 6. How I would use it
 
-My proposal for the `review-loop` skill, which today holds its steps in prose: a small script that reads `gh` state, prints the current stage and the next instruction, and returns a non-zero exit code when a check fails. The hard rules live in the script: the round cap and no merge. The model keeps what needs judgment: reading the reviewer's findings and deciding what is a real problem. A hook or an explicit `/ship` command with model invocation disabled makes sure it runs. `review-loop` allows three rounds per loop, while Stripe stops after one or two, so I compare the two on my own PRs.
+My proposal for the `review-loop` skill, which today holds its steps in prose: a small script that reads `gh` state, prints the current stage and the next instruction, and returns a non-zero exit code when a check fails. The hard rules live in the script: the round cap and no merge. The model keeps what needs judgment: reading the reviewer's findings and deciding what is a real problem. A hook makes sure it runs. A `/ship` command with model invocation disabled only controls who starts the skill: the model still has to call the script. A line in the skill that starts with `!` runs the command before the model sees the skill, so that is the call that does not depend on the model. `review-loop` allows three rounds per loop, while Stripe stops after one or two, so I compare the two on my own PRs.
 
 ## Cautions
 
@@ -94,15 +94,15 @@ My proposal for the `review-loop` skill, which today holds its steps in prose: a
 - The AIP and SIGIL gains come from the papers' authors, not from replications.
 - The speaker's package is his own. I did not read its code, so I do not know what it does beyond his description.
 
+## Summary
+
+Deterministic means the order and the checks live in code, and the model is called for judgment. One short skill calls a script, and the script prints the next stage. A hook, or a `!` command line that runs before the model sees the skill, is what guarantees the script is called. Stripe and recent papers go further and make the whole procedure code.
+
 ## Open questions
 
 - Which of my skills have steps that must happen in order every time?
 - Do I want the script to call `gh` directly, or a thin wrapper I can test?
 - Which stage needs a hook so it cannot be skipped?
-
-## Summary
-
-Deterministic means the order and the checks live in code, and the model is called for judgment. One short skill calls a script, and the script prints the next stage. A hook or an explicit command is what guarantees the script is called. Stripe and recent papers go further and make the whole procedure code.
 
 ## Fact-check
 
@@ -117,9 +117,10 @@ Deterministic means the order and the checks live in code, and the model is call
 | 7 | Stripe mixes deterministic nodes and agent nodes in code, and caps CI at one or two rounds | **Agrees** | [Stripe](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2) | 2026-12-14 |
 | 8 | A skill the model may skip is a risk | **Agrees**. 56% never invoked in one vendor eval | [Vercel](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) | 2026-12-14 |
 | 9 | Compiling skills into scripts or harnesses improves adherence | **Agrees** with the abstracts. Authors' own results, no replication | [AIP](https://arxiv.org/abs/2606.04781), [SIGIL](https://arxiv.org/abs/2607.27309) | 2026-12-14 |
-| 10 | The proposed script and hook for `review-loop` | **My own design** | none | 2026-12-14 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: The proposed script and hook for `review-loop`.
 
 - [Anthropic engineering post on Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills), [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.md), [Claude Code hooks guide](https://code.claude.com/docs/en/hooks-guide), [LangGraph workflows and agents](https://docs.langchain.com/oss/python/langgraph/workflows-agents.md), [Stripe Minions](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2), [GitHub Agentic Workflows](https://github.github.com/gh-aw/introduction/overview/), [Claude Code skills](https://code.claude.com/docs/en/skills), [Vercel](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals), [SkillsBench](https://arxiv.org/abs/2602.12670), the S03E03 transcript
 - Section 6 is my own reasoning.

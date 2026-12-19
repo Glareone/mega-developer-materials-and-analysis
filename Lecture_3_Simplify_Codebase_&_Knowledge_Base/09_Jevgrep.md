@@ -2,7 +2,7 @@
 
 > A command line tool that lets a small model judge which parts of a repository matter, so a coding agent starts in the right place. Intriguing, and worth testing later. The headline saving (about 30%) shrinks a lot once you count what the small model costs.
 
-Related: [8 Decision models](08_Decision_Models_Search_And_Memory.md) · [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [4 Ask why](04_Ask_Why.md) · [Lecture 2: 7 Skill shaper](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md) · [9 Prompt injection](../Lecture_2_Context_Agents_md_Skills_Tools/9_tools_prompt_injection.md)
+Related: [8 Decision models](08_Decision_Models_Search_And_Memory.md) · [5 Knowledge as files for agents](05_Knowledge_As_Files_For_Agents.md) · [4 Ask why](04_Ask_Why.md) · [Lecture 2: 7 Skill shaper](../Lecture_2_Context_Agents_md_Skills_Tools/7_skill_shaper_how_to_improve_skills.md) · [9 Prompt injection](../Lecture_2_Context_Agents_md_Skills_Tools/9_tools_prompt_injection.md) · [Demos](10_Demos_Reaching_The_Right_Files.md)
 
 Source: the [jevgrep repository](https://github.com/dzhng/jevgrep) (`dzhng/jevgrep`, MIT). I read the README, `docs/architecture.md`, `skills/jevgrep/SKILL.md`, `apps/cli/README.md` and four evaluation reports. I did **not** install or run it. Checked on 2026-11-08, see [Fact-check](#fact-check).
 

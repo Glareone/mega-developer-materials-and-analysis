@@ -27,4 +27,4 @@ The path from ticket to merge: quality before the pull request, evidence, review
 
 ## How to verify
 
-- The PR shows a command and its output or a screenshot, and the gate outside the agent decides the merge ([W3L2 04](../../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md)).
+- After changing a linked note, open it and confirm the Keep in mind sentences above still match its text. Expected: they match. Then run the repo link check. Expected: no broken links.

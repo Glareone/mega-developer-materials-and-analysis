@@ -57,7 +57,7 @@ Reading: a client can assemble a specialist inside a general harness from plugin
 | Evidence | What it says |
 |---|---|
 | [Intercom pricing](https://www.intercom.com/pricing) | Its AI agent costs 0.99 dollars per outcome, next to per-seat helpdesk prices |
-| Trade press (Futurum, TechTarget) | Salesforce prices a help agent at 2 dollars per resolution. Outcome pricing is a minority and counting outcomes is disputed |
+| Trade press (Futurum, TechTarget) | Salesforce prices a help agent at 2 dollars per resolution. Outcome pricing is a minority and counting outcomes is disputed. Verify before presenting |
 
 Only the Intercom price is verified.
 
@@ -73,14 +73,14 @@ Only the Intercom price is verified.
 - I found no study that compares custom MCP servers with a governed layer in cost or incidents.
 - Vendor blogs on gateways sell gateways.
 
+## Summary
+
+Buyers buy, a thin connector is not worth money, and general harnesses are both a rival for the agent and a channel for my tools. I should sell what a wrapper and a harness lack, and measure it.
+
 ## Open questions
 
 - What is my cost per solved task against Claude Code on the same client workflow?
 - Which governance feature do clients ask for first?
-
-## Summary
-
-Buyers buy, a thin connector is not worth money, and general harnesses are both a rival for the agent and a channel for my tools. I should sell what a wrapper and a harness lack, and measure it.
 
 ## Fact-check
 
@@ -96,8 +96,9 @@ Buyers buy, a thin connector is not worth money, and general harnesses are both 
 | 8 | Salesforce 2 dollars per resolution, and outcome pricing is a minority | **Unverified.** Trade press. Verify before presenting | Futurum, TechTarget | 2026-12-19 |
 | 9 | Claude Code or Codex beat a custom agent on cost or productivity | **Unverified.** A test I would run, not a source | none | 2026-12-19 |
 | 10 | An enabled-only tool list stops scaling at around 30 to 50 tools | **Lecture-specific (opinion)**, as recorded in my note | [W2 L3 09](../../Week2_Lecture_3_MCP_MCP+Resources_Skills/09_MCP_Tools_Loading_And_Code_Mode_With_Many_Servers.md) | 2026-12-19 |
-| 11 | Section 6 | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Section 6.
 
 - [Menlo](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/), [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027), [MCP security](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices), [MCP authorization](https://modelcontextprotocol.io/specification/draft/basic/authorization), [Anthropic tools](https://www.anthropic.com/engineering/writing-tools-for-agents), [Cowork](https://claude.com/product/cowork), [Intercom](https://www.intercom.com/pricing)

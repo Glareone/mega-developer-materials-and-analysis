@@ -39,7 +39,7 @@ Six inputs sit around me: conventions, prior decisions, product docs, the codeba
 
 | Check before I accept a result | Passes when | Related |
 |---|---|---|
-| Can I explain it in my own words? | The agent's rephrasing matches what I mean | [W3L1 10](../Week3_Lecture_1_Product_Engineering/10_Mind_Map_And_Explain_It_Back.md) |
+| Can I explain it in my own words? | I can explain the result in my own words. The agent's rephrasing matching my intent is not enough | [W3L1 10](../Week3_Lecture_1_Product_Engineering/10_Mind_Map_And_Explain_It_Back.md) |
 | Can I name how to check it? | A test, a source or evidence I can open | [05](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) |
 | Do separate explorations agree? | Split, merge and repeat give the same answer | [W3L2 19](../Week3_Lecture_2_SDLC_Development_Environment/19_Chain_Tree_Graph_Of_Thoughts_Self_Reflection_And_Self_Querying.md) |
 | Would I sign off on it? | Responsibility stays with me | [W3L1 03](../Week3_Lecture_1_Product_Engineering/03_Risks_Of_Delegating_Work_to_Agent.md) |
@@ -99,14 +99,14 @@ A claim I cannot check goes into the plan as an open question. This is the rule 
 - Separate explorations that read the same wrong source agree.
 - The trial measures learning a library, not research quality.
 
+## Summary
+
+I let the agent explore as far as I can explain, check and sign for the result. I ask it to restate, teach and recall so my model stays mine. I prove a plan with prototypes and checks, not with long prose. Past my edge, a claim stays a question.
+
 ## Open questions
 
 - How do I notice the edge moving inward before a bad decision shows it?
 - Which of the six inputs do I verify least?
-
-## Summary
-
-I let the agent explore as far as I can explain, check and sign for the result. I ask it to restate, teach and recall so my model stays mine. I prove a plan with prototypes and checks, not with long prose. Past my edge, a claim stays a question.
 
 ## Fact-check
 
@@ -122,8 +122,9 @@ I let the agent explore as far as I can explain, check and sign for the result. 
 | 8 | Diátaxis has four modes: tutorial, how-to, reference, explanation | **Agrees** | [diataxis.fr](https://diataxis.fr/) | 2026-12-19 |
 | 9 | 2,000 PRs a month, 2,462 in August | **Unverified.** Author's claim | pasted article | 2026-12-19 |
 | 10 | Prototyping beats abstract plans | **Lecture-specific and the author's opinion.** Essays agree and disagree. No controlled study found | section 5 | 2026-12-19 |
-| 11 | Section 6 | **My own design** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Section 6.
 
 - Lauren Tan, "The Complete Guide to pstack Pt. 2" (pasted), the [pstack repo](https://github.com/cursor/plugins/tree/main/pstack), [Diátaxis](https://diataxis.fr/), the essays and studies linked in section 5, the lecture figure and text.

@@ -119,14 +119,14 @@ The map of these notes is in [docs/feature-map](../docs/feature-map/README.md).
 - Nested subagents are allowed by default up to three layers below the main conversation. That multiplies the cost, so I keep one layer unless a task needs more.
 - Claude Code limits and defaults change. The 20-subagent default needs v2.1.217 or later.
 
+## Summary
+
+Background agents let the main thread stay short while the plan collects edge cases. Edge cases come from code, outside sources, my questions and the agents' imagination, and only the first three carry evidence by default. I keep control with evidence per case, a verify recipe, a round cap, one writer per file and my own decisions. The plan states what and how it is proven, stays short, and my involvement follows my trust in the check.
+
 ## Open questions
 
 - How many rounds does a real change need before the plan stops moving?
 - Should the decision list live in the plan or in the feature map?
-
-## Summary
-
-Background agents let the main thread stay short while the plan collects edge cases. Edge cases come from code, outside sources, my questions and the agents' imagination, and only the first three carry evidence by default. I keep control with evidence per case, a verify recipe, a round cap, one writer per file and my own decisions. The plan states what and how it is proven, stays short, and my involvement follows my trust in the check.
 
 ## Fact-check
 
@@ -140,8 +140,9 @@ Background agents let the main thread stay short while the plan collects edge ca
 | 6 | The loop improves plans | **Lecture-specific (opinion).** No measurement found. Verify before presenting | none | 2026-12-19 |
 | 7 | The plan states what and how it is proven, stays short, and loops stay short until unsupervised runs are trusted | **Lecture-specific.** Agrees with the vendor advice to give the agent a check that returns pass or fail | [Claude Code best practices](https://code.claude.com/docs/en/best-practices), the lecturer | 2026-12-19 |
 | 8 | Claude Code has plan, acceptEdits, auto and bypassPermissions modes | **Agrees** | [CLI reference](https://code.claude.com/docs/en/cli-reference) | 2026-12-19 |
-| 9 | Sections 3 to 7 tables | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Sections 3 to 7 tables.
 
 - [Claude Code sub-agents](https://code.claude.com/docs/en/sub-agents), [best practices](https://code.claude.com/docs/en/best-practices), the lecture figure, and the notes in the Related line.

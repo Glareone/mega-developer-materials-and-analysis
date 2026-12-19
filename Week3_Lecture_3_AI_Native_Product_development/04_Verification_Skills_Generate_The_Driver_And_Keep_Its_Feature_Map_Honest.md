@@ -2,7 +2,7 @@
 
 > Cursor's pstack has two skills for proving behaviour. `create-verification-skill` writes a project-local skill that launches an app, drives it like a user and captures evidence. `maintain-verification-skill` re-checks that skill against the source and the live app. They fit apps, not this Markdown repo, but their shape is a good template.
 
-Related: [05 Evidence: when they help and where they fail](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [01 PR review deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L2 04 Done is a claim until the agent shows evidence](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3L2 21 Agent verifies: Browserbase and Agent Computer](../Week3_Lecture_2_SDLC_Development_Environment/21_Agent_Verifies_Browserbase_AgentComputer.md) · [W3L2 20 Arena, swarm, ToT, GoT](../Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md) · [Lecture 5: 11 Reviewer agent and revision loop](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [W3L3 09 Cloud agents](09_Cloud_Agents.md) · [Research 02 Four proposals to make the agent worth paying for](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md)
+Related: [05 Evidence: when they help and where they fail](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [02 PR review skill blueprint](02_PR_Review_Skill_Blueprint.md) · [01 PR review deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L2 04 Done is a claim until the agent shows evidence](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3L2 21 Agent verifies: Browserbase and Agent Computer](../Week3_Lecture_2_SDLC_Development_Environment/21_Agent_Verifies_Browserbase_AgentComputer.md) · [W3L2 20 Arena, swarm, ToT, GoT](../Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md) · [Lecture 5: 11 Reviewer agent and revision loop](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) · [06 Background agents and edge cases](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [10 Feedback structures](10_Feedback_Structures_For_Agents.md) · [W3L3 09 Cloud agents](09_Cloud_Agents.md) · [Research 02 Four proposals to make the agent worth paying for](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md) · [Try the verification skills on a real app, with a delib](../notes_for_later_use/2026-12-19-try-the-verification-skills-on-a-real-app-s03e03-note-04.md)
 
 My skills: [feature-map](../.claude/skills/feature-map/SKILL.md), [create-verification-skill](../.claude/skills/create-verification-skill/SKILL.md), [maintain-verification-skill](../.claude/skills/maintain-verification-skill/SKILL.md). Evidence on when the skills help and where they failed is in [note 05](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md). Source: the two `SKILL.md` files, the feature-map example, the pstack README and its Claude Code mirror (MIT), read 2026-12-19. The lecture names the two skills. I ran nothing.
 
@@ -114,16 +114,16 @@ The better place is my own projects with a real app, and `review-loop` could cal
 - The skills tell an agent to run app commands. Any generated `verify-<app>` is code I read before the first run.
 - The mirror differs from the source by an adapter line, so I read the mirror I install.
 
+## Summary
+
+Verification skills turn "prove it works" into a launch, a doctor, a drive and surviving evidence, and the maintain loop stops the map from rotting. A map that links features and records what each fix taught also guards against breaking what worked, which is the lecture's extension. The pattern fits apps. For this Markdown repo only the index hygiene and the evidence rule carry over.
+
 ## Open questions
 
 - Which of my projects has an app with a surface a driver can reach?
 - Does the generated skill beat a Playwright spec I write by hand, measured by setup time and proof quality?
 - Where would a "Keep in mind" line about a feature dependency live in a real app, in the feature file or in a separate dependency list?
 - Do I want a `verify-notes` skill, or are my existing checks enough?
-
-## Summary
-
-Verification skills turn "prove it works" into a launch, a doctor, a drive and surviving evidence, and the maintain loop stops the map from rotting. A map that links features and records what each fix taught also guards against breaking what worked, which is the lecture's extension. The pattern fits apps. For this Markdown repo only the index hygiene and the evidence rule carry over.
 
 ## Fact-check
 
@@ -136,8 +136,9 @@ Verification skills turn "prove it works" into a launch, a doctor, a drive and s
 | 5 | The skills improve proof quality or save time | **Unverified.** Verify before presenting | none found | 2026-12-19 |
 | 6 | A feature map helps exploration and implementation, and the agent should write what it learns back into it | **Lecture-specific (opinion).** The skills call the map "the repo's maintained verification source" and fix drift in a periodic pass. They do not describe a write-back during a bug fix, and I found no measurement | the two skill files, lecture figure | 2026-12-19 |
 | 7 | A map with labelled links lets the agent list the features a change touches from a few words | **Lecture-specific (opinion).** Plausible from the figure. I found no measurement. Verify before presenting | lecture figure | 2026-12-19 |
-| 8 | My `verify-notes` idea and the fit table | **My own design** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: My `verify-notes` idea and the fit table.
 
 - [create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md), [maintain-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/maintain-verification-skill/SKILL.md), [feature-map example](https://github.com/cursor/plugins/tree/main/pstack/skills/create-verification-skill/references/feature-map-example), [pstack README](https://github.com/cursor/plugins/blob/main/pstack/README.md)

@@ -31,6 +31,6 @@ Edit only the verification skill's own folder (`SKILL.md`, `features/`, its scri
 6. **Replay the breaks.** For each journey you changed, replay the recorded deliberate break and confirm the journey still fails at the named check.
 7. **Report.** A table with one row per feature: feature, source read, live driven, evidence path, disposition (verified, drift fixed, harness gap fixed, product gap, verified-unreachable). Derive clean, changed or blocked from the table. For changed, re-read every changed file and open one PR. For clean or blocked, open none.
 
-Keep short run notes in a scratch folder and do not commit them. Starting the app or opening a PR needs the user's yes.
+Keep short run notes in a scratch folder and do not commit them. Every start of the app, every live drive or replay, and opening a PR each need the user's yes. State the command, what it changes, how to undo it and the risk first.
 
 Adapted from `maintain-verification-skill` in the pstack plugin by Lauren Tan, https://github.com/cursor/plugins (MIT, Copyright (c) 2026 Lauren Tan). Added here: the per-feature table, replaying recorded breaks, and the user's yes before subagents, launches and PRs.

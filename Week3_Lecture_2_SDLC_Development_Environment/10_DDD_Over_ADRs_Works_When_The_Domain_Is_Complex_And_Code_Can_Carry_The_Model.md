@@ -2,7 +2,7 @@
 
 > The lecture's second example says Effect Schemas and heavy DDD let the codebase describe the product, so agents need fewer decision records. Microsoft and practitioners say DDD pays off only for complex domains, and none gives a numeric threshold.
 
-Related: [09 Principles and structure](09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [05 Enforcement has levels](05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [08 grill-with-docs](08_Grill_With_Docs_Interviews_The_Plan_And_Writes_The_Docs.md)
+Related: [09 Principles and structure](09_Principles_And_Structure_Keep_Agents_On_Course_ADRs_Stay_For_What_Code_Cannot_Hold.md) · [01 ADRs keep the why](01_ADRs_Keep_The_Why_In_The_Repo.md) · [02 AGENTS.md is a map](02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [05 Enforcement has levels](05_Enforcement_Has_Levels_And_Text_Is_The_Weakest.md) · [08 grill-with-docs](08_Grill_With_Docs_Interviews_The_Plan_And_Writes_The_Docs.md) · [One map with zoom levels, counts and a lens lets agent ](15_One_Map_With_Zoom_Levels_Counts_And_A_Lens_Lets_Me_Move_Between_Levels.md) · [AI Factory & Code Lenses](17_AI_Factory_And_Code_Lenses.md)
 
 Source: the lecture's summary of Joel Hooks, Effect and the CAFE reference app, Microsoft's .NET architecture guide, Fowler, two 2026 practitioner articles. Checked 2026-12-13.
 

@@ -5,7 +5,7 @@
 - Once enabled, a skill often **stays in the context** until compaction removes it or you start a new thread.
 - The model can trigger a skill **on its own**, but it chooses **only from the skill's name and description**. All skills can't be injected into the context at once.
 
-Related: skills in the harness list in [05](05_lesson_harnesses_providers_steering.md); skills served over MCP in [12](12_mcp_resources_and_skills.md).
+Related: skills in the harness list in [05](05_lesson_harnesses_providers_steering.md); skills served over MCP in [12](12_mcp_resources_and_skills.md). · [Context window](../Week2_Lecture_1_Agent_Primitives/06_Context_Window_And_Compaction.md) · [Tools](../Week2_Lecture_1_Agent_Primitives/07_Context_Tool_Awareness_Avoids_Compression.md)
 
 ## How a skill reaches the model
 

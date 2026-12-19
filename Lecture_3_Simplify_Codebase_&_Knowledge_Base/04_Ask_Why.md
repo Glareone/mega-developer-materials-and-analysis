@@ -2,7 +2,7 @@
 
 > After a mistake, ask the agent **why**. Its answer shows where it struggled. Treat it as a **hypothesis to verify**, not as proof, and fix the cause at the lowest layer.
 
-Related: [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [2 Dumb questions rule](02_Dumb_Questions_Rule.md) · [3 Agent asks dumb questions](03_Agent_Asks_Dumb_Questions.md)
+Related: [1 Simplify first](01_Simplify_First_Knowledge_Guardrails.md) · [2 Dumb questions rule](02_Dumb_Questions_Rule.md) · [3 Agent asks dumb questions](03_Agent_Asks_Dumb_Questions.md) · [The gap](../Lecture_5_Workflows_not_tool_sets/03_The_Gap_Build_Speed_Vs_Keeping_Up.md) · [Skills as building blocks](../Lecture_5_Workflows_not_tool_sets/08_Skills_As_Building_Blocks.md)
 
 Source: lecture s01e03 transcript. Checked on the web on 2026-11-07, see [Fact-check](#fact-check).
 

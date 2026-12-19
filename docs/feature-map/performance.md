@@ -22,8 +22,8 @@ Keeping runs fast, cheap and able to finish: context, cache, model choice and co
 
 - A cache hit does nothing for reasoning time, decode speed, tool time or the number of steps ([W2L2 09](../../Week2_Lecture_2_Building_an_Agent/09_Cache_Hit_Rate_And_P90_Latency.md)).
 - Token price is not task cost. Models spend different numbers of tokens on the same task ([L4 17](../../Lecture_4_Harness/17_Cost_Per_Task.md)).
-- Anything said only in chat is gone after compaction ([W2L1 06](../../Week2_Lecture_1_Agent_Primitives/06_Context_Window_And_Compaction.md)).
+- Compaction summarizes older messages and can drop details. Keep what matters in durable files ([W2L1 06](../../Week2_Lecture_1_Agent_Primitives/06_Context_Window_And_Compaction.md)).
 
 ## How to verify
 
-- Split each step of a golden-set run into prefill, reasoning, decode and tool time before changing the hit rate ([W2L2 09](../../Week2_Lecture_2_Building_an_Agent/09_Cache_Hit_Rate_And_P90_Latency.md)).
+- After changing a linked note, open it and confirm the Keep in mind sentences above still match its text. Expected: they match. Then run the repo link check. Expected: no broken links.

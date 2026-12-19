@@ -48,7 +48,7 @@ flowchart LR
 | Environment | A saved configuration with network access, environment variables and setup scripts. The default has limited network access |
 | Credentials | In Anthropic-hosted environments, git credentials and signing keys stay outside the sandbox, and a proxy authenticates with scoped credentials |
 
-The documented tip is the lesson's point: the plan must be in the repo before the cloud run starts. Codex cloud is linked by the lecture. Its page showed only navigation when I fetched it, so I did not verify it. The older vendor summary is in [Lecture 4: 11](../Lecture_4_Harness/11_Cloud_Coding_Agents.md).
+The documented tip is the lesson's point for the plan-locally workflow: the plan must be in the repo before that cloud run starts. Codex cloud is linked by the lecture. Its page showed only navigation when I fetched it, so I did not verify it. The older vendor summary is in [Lecture 4: 11](../Lecture_4_Harness/11_Cloud_Coding_Agents.md).
 
 ## 4. The entry decides how far it scales
 
@@ -91,14 +91,14 @@ The two steps are a ladder of trust, the same as the involvement ladder in note 
 - Cloud runs spend money per task. I measure cost per solved task before I scale ([Lecture 4: 17](../Lecture_4_Harness/17_Cost_Per_Task.md)).
 - A cloud environment reaches only what its network rules allow. Secrets and private systems need their own decision.
 
+## Summary
+
+Optimize first, then run two tasks in parallel in worktrees, then delegate execution to cloud agents. Each step needs a better entry: goal, proof, known gaps and constraints.
+
 ## Open questions
 
 - How good does an entry have to be before a cloud run beats a watched local one?
 - Which of my repo tasks are independent enough for three parallel runs?
-
-## Summary
-
-Optimize first, then run two tasks in parallel in worktrees, then delegate execution to cloud agents. Each step needs a better entry: goal, proof, known gaps and constraints.
 
 ## Fact-check
 
@@ -109,8 +109,9 @@ Optimize first, then run two tasks in parallel in worktrees, then delegate execu
 | 3 | Plan locally, push the plan, then run in the cloud | **Agrees** (documented tip) | same | 2026-12-19 |
 | 4 | Git credentials stay outside the sandbox in hosted environments | **Agrees** | same | 2026-12-19 |
 | 5 | Codex cloud works the same way | **Unverified.** Page not readable by my fetch. Verify before presenting | [Codex cloud](https://learn.chatgpt.com/docs/cloud) | 2026-12-19 |
-| 6 | Section 4 and section 5 | **My own reasoning** | none | 2026-12-19 |
 
 ## Sources
+
+- My own reasoning, not a sourced claim: Section 4 and section 5.
 
 - [Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web), [Codex cloud](https://learn.chatgpt.com/docs/cloud)
