@@ -106,7 +106,7 @@ I would run each check on a test PR before enabling it. `auto_approvals.enabled`
 | Part | Holds |
 |---|---|
 | Sections affected | A table: area (lecture folder, root README, reminders, skills, CHANGELOG), file counts, new and renamed files |
-| Material types | Each type added or extended, from the same list as the root README's "Where to find what" (for example Agent risks, guardrails and trust, SDLC and PR review, Harness, loop and hooks, Context, caching and memory) |
+| Material types | Each type added or extended, from the same names as the topic groups of the root README (for example Agent risks, guardrails and trust, SDLC and PR review, Harness, loop and hooks, Context, caching and memory) |
 | Navigation and open items | README rows and Related lines touched, and unverified claims |
 
 ## Cautions

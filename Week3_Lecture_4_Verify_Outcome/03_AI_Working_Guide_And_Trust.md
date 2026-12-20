@@ -86,7 +86,7 @@ R4 evidence is about the advice, not about finished work:
 | One row per level: required evidence, who produces it, who accepts | New table next to the levels |
 | The acceptance table and the "missing tool is not a pass" rule | The R2 and R3 chapters |
 | What R4 advice must contain (section 5) | The R4 chapter |
-| Evidence captured by CI, test files read-only | Guardrails |
+| Evidence captured by CI, existing tests locked for the implementation agent | Guardrails |
 
 ## Cautions
 

@@ -12,7 +12,7 @@ I want to adjust the process in my real project to match the S03E04 notes. Befor
 2. **Give each level an evidence set and a stop rule.** One line per level in the guide: which evidence types are required, who produces them, and who accepts. Say what the agent may accept alone and what a person must read.
 3. **Add the door and the criteria to the Jira ticket.** Add the door type, acceptance criteria written as Given, When, Then scenarios, and a Definition of Done split into what a machine checks and what a person checks. Test it on one real ticket first.
 4. **Add the acceptance table to the PR.** One row per criterion: planned evidence, captured evidence, result. Scope the agent added or dropped during the work is reported in its own rows. A criterion with no tool to capture its evidence is marked as a missing tool, not as passed.
-5. **Keep the agent from forging evidence.** CI produces the evidence from the PR's commit, and the test files are read-only for the agent. Try a deliberate-break check on one R3 change before I rely on it.
+5. **Make forged evidence harder.** CI produces the evidence from the PR's commit, and existing tests are locked for the implementation agent. A new assertion for a criterion is added by a person or a reviewed test-writing step and listed in the PR. This does not stop special-casing of tests that stay unchanged, so I also use a separate reviewer or a mutation check ([note 01](../Week3_Lecture_4_Verify_Outcome/01_PR_Changes_And_R1-R4_Level_Of_Trust.md)). Try a deliberate-break check on one R3 change before I rely on it.
 
 Where the topic already appears:
 

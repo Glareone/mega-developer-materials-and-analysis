@@ -20,8 +20,9 @@ Two additions I would test in my own version, not in the pinned copy: the level 
 ## Small test
 
 1. Pick three PRs of different level, one each at R1, R2 and R3, on the work repository.
-2. For each, decide from the raw diff first and note the time. Then read the page and decide again.
+2. Time the raw-diff decision and the page decision independently: a second reader for the page, or the order swapped on one of the three PRs (page first). I note how well I knew each PR beforehand. Three PRs suggest, they do not prove.
 3. Count what the page missed, what its cold read found unclear, and any claim on the page that the code does not show.
-4. Pass: the decision is the same on all three, the page took less time, and no claim was false. What it missed goes into my own version of the skill.
+4. On this repo, also check that every new note in the range has a row in its folder README. The checker does not look at READMEs.
+5. Pass: the decision is the same on all three, the page took less time, and no claim was false. What it missed goes into my own version of the skill.
 
 Running the skill needs my yes. It runs `git`, `gh` and a headless browser, and it writes the report outside the repository. The first run goes on this repo's lecture branch as a commit range, where nothing is private.

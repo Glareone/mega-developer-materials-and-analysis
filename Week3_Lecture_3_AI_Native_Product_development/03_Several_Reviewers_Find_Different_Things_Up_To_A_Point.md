@@ -85,36 +85,36 @@ Separate agents review, so one agent's change can be overridden by another. The 
 | Security: "input not checked", the author fixes it | Principle: users and data first | A serious finding ranked below style |
 | Code: a rename is left as a note | Source: another agent edits that file | Two agents overwriting each other. The owner decides |
 | Data: "migration is one-way" | Boundary: one-way door | An agent merging what cannot be undone. A person approves |
-| Style: small findings dropped | Boundary: last round | A review that never ends and grows the change |
+| Style: small findings dropped, open defects handed over | Boundary: last round | A review that never ends and grows the change |
 
 When the reviewer and the author disagree, I settle it in this order:
 
 ```mermaid
 flowchart TD
-    F["Reviewer and author disagree"] --> IDoes the finding tie<br/>to the ticket's intent?
-    I -->|no| PB["Push back in one line"]
-    I -->|yes| PDoes a principle rank it high?<br/>users and data first
-    P -->|no| LLast round?
-    L -->|yes| DR["Drop it"]
-    L -->|no| FX["Fix or defer"]
-    P -->|yes| ODoes another agent<br/>own that file?
-    O -->|yes| NT["Leave a note for the owner"]
-    O -->|no| DOne-way door?
+    F["Reviewer and author disagree"] --> D{"One-way door?"}
     D -->|yes| H["A person decides"]
-    D -->|no| FX
+    D -->|no| B{"Confirmed defect<br/>or regression?"}
+    B -->|yes| FX["Fix, or defer with an issue"]
+    B -->|no| I{"Does the finding tie<br/>to the ticket's intent?"}
+    I -->|no| PB["Push back in one line"]
+    I -->|yes| P{"Does a principle rank it high?<br/>users and data first"}
+    P -->|no| L{"Last round?"}
+    L -->|yes| DR["Drop style nits.<br/>Open defects go to a person<br/>or a stronger model"]
+    L -->|no| FX
+    P -->|yes| O{"Does another agent<br/>own that file?"}
+    O -->|yes| NT["Leave a note for the owner"]
+    O -->|no| FX
     style H fill:#d44,stroke:#d44,color:#fff
 ```
 
-- **Important:** the same three kinds of context sit behind every tag, so a reviewer pushes as hard as the principle says and stops where a boundary says.
+- **Important:** a one-way door goes to a person whoever owns the file, and a confirmed defect is never pushed back. The same three kinds of context sit behind every tag, so a reviewer pushes as hard as the principle says and stops where a boundary says.
 - **Not important:** the example findings and the two-round count.
 - **My review-loop skill** has the round cap and the rule to push back on nits. It has no rule for a file another agent edits and none for a one-way door going to a person. Those two are what I would add ([Lecture 5: 11](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md)).
-- The lesson names the feasibility matrix from S03E01 as a source of boundaries. I find no matrix by that name in my S03E01 notes. The closest is the Review and Recommend skill, which lists options with effort and the door. Verify before presenting.
 
 ## Cautions
 
 - Vendor numbers are their own. Cursor reports that over 79% of Bugbot's findings are resolved at merge, judged by its own method.
-- The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. I use no figure.
-- The third-reviewer result is one study on planted errors in documents and code, not on real PRs.
+- The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. I use no figure. The third-reviewer result is one study on planted errors in documents and code, not on real PRs.
 - Union recall never falls when I add a second reviewer, and it rises only if that reviewer finds at least one real bug the first missed. I count false positives too.
 
 ## Summary

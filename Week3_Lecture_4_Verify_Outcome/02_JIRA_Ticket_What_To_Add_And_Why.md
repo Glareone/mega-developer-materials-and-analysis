@@ -53,7 +53,7 @@ Acceptance criteria
 
 Definition of Done
   Machine: CI green on the PR commit · acceptance table has captured
-           evidence for every scenario · no test file edited
+           evidence for every scenario · no existing assertion removed or weakened, test changes listed and approved by a person
   Person:  I confirm the ticket was the right thing · R3 approver, if R3
 
 Out of scope: animated opening, desktop layout

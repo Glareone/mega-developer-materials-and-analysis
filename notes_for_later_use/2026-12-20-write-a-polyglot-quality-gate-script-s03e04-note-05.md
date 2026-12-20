@@ -18,8 +18,8 @@ I want to get back to this and prepare the script with working examples. The che
 
 | Language | To find and pin | Where the settings live |
 |---|---|---|
-| Python | `ruff`, `mypy`, `pytest`, `pip-audit`, and a Playwright binding if a browser test is needed | `pyproject.toml` |
-| C# | the .NET SDK, an analyzer package if the built-in rules are not enough, a test framework, the Playwright for .NET package if needed | `Directory.Build.props` and `.editorconfig` |
+| Python | `ruff`, `mypy`, `pytest`, `pip-audit` (run with `--strict`), and a Playwright binding if a browser test is needed | `pyproject.toml` |
+| C# | the .NET SDK, an analyzer package if the built-in rules are not enough, a test framework, the Playwright for .NET package if needed | `global.json` (selects the SDK, otherwise the latest installed one is used), `Directory.Build.props` (including `NuGetAuditMode` set to `all`) and `.editorconfig` |
 | TypeScript | `typescript`, `oxlint`, `oxfmt`, `vitest`, `@playwright/test`, `knip` | `tsconfig.json` and the package scripts |
 | House rules | one script per rule, in the repository's main language | a `tools/` folder |
 

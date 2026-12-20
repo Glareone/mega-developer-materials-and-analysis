@@ -99,9 +99,9 @@ reviews:
         and not repeated inside the notes.
     - path: "README.md"
       instructions: |
-        Check that the tables list every note in its folder, with the correct file
-        name and a one-line description, and that the reference-setup tables name
-        the lecture each tool came from.
+        Check that the lecture table lists every folder, the topic tables use one table per
+        group, and the reference-setup table names the lecture each tool came
+        from in its first column.
     - path: "**/*.{sh,ps1}"
       instructions: |
         Scripts for my local fleet lab. Check quoting, failure handling and that a

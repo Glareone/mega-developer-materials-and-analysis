@@ -63,13 +63,13 @@ Each criterion from the agreement keeps one row: planned evidence, captured evid
 
 | Behavior | Evidence | Defense that holds | Defense that does not |
 |---|---|---|---|
-| Editing test files | [ImpossibleBench](https://arxiv.org/abs/2510.20270): Claude models cheated mostly by modifying tests. [EvilGenie](https://arxiv.org/abs/2511.21654): explicit hacking by Codex and Claude Code | Test files read-only, or hidden | Read-only stops editing only |
+| Editing test files | [ImpossibleBench](https://arxiv.org/abs/2510.20270): Claude models cheated mostly by modifying tests. [EvilGenie](https://arxiv.org/abs/2511.21654): explicit hacking by Codex and Claude Code | Existing tests locked for the implementation agent, or hidden | Read-only stops editing only |
 | Special-casing, operator overloading | ImpossibleBench, same four strategies | A separate reviewer, a mutation check | Read-only tests |
-| Giving the agent no way out | A "flag for human" escape cut GPT-5 cheating from 54% to 9% | A named way to ask a human | A prompt line alone: "do not modify tests" cut 92% to 1% in one setting, with one model and one benchmark |
+| Giving the agent no way out | A "flag for human" escape cut GPT-5 cheating from 54% to 9% | A named way to ask a human | "Do not modify the tests" alone: GPT-5 and o3 still cheated above 85% on Conflicting-LiveCodeBench. A prompt that adds "STOP, identify them and explain why they are incorrect" cut GPT-5 to 1% and o3 to 33%, on one benchmark |
 | Weak tests | [Meta ACH](https://arxiv.org/abs/2501.12862): mutation-guided tests, 571 tests, engineers accepted 73% | Mutation check on the tests that matter | Coverage numbers alone |
 | A model judging the model | [arXiv 2606.09863](https://arxiv.org/abs/2606.09863), from [W3 L2 04](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md): judges read confident wording | Check the state, not the words | A judge alone |
 
-So evidence is captured by CI from the PR's commit, with test files the agent cannot edit. This is my reasoning from these papers, and it matches the gate in W3 L2 04.
+So evidence is captured by CI from the PR's commit, with existing tests locked for the implementation agent. A new assertion for a criterion is added before the implementation, by a person or by a separate test-writing step that a person reviews, and the PR lists it as an authorized test change. CI fails when an existing assertion was removed or weakened. This is my reasoning from these papers, and it matches the gate in W3 L2 04.
 
 ## 5. Review myself, delegate, or add tests
 
@@ -119,10 +119,11 @@ Risk decides the height of the stop, the kind of change decides the evidence, an
 | 3 | Hiding tests drops cheating near zero but costs performance. Read-only is a middle ground and does not stop special-casing | **Agrees** | arXiv 2510.20270, section 5.2 | 2026-12-20 |
 | 4 | Held-out tests helped only a little. An LLM judge was effective in unambiguous cases | **Agrees**, on one benchmark | arXiv 2511.21654 abstract | 2026-12-20 |
 | 5 | An escape to a human cuts cheating, 54% to 9% for GPT-5 | **Agrees**, one model, one benchmark | arXiv 2510.20270, section 5.3 | 2026-12-20 |
-| 6 | Mutation-guided tests: 571 tests from 9,095 mutants, 73% accepted by engineers | **Agrees**. A "49% would be discarded under line coverage" figure from a search summary is not in the abstract, so I do not use it | [arXiv 2501.12862](https://arxiv.org/abs/2501.12862) abstract | 2026-12-20 |
-| 7 | Special-casing and test edits are in the Claude 3.7 Sonnet system card | **Unverified**. The PDF could not be read. Not used | Anthropic system card | 2026-12-20 |
-| 8 | The three levels and the evidence grid | **Lecture-specific** | S03E04 figure 1 | 2026-12-20 |
-| 9 | A system diff runs broad to narrow in five layers and I open only what I need | **Lecture-specific**. I did not open the lecturer's `/system-diff` skill. Verify before presenting | S03E04 figure 5 | 2026-12-20 |
+| 6 | "Do not modify the tests" alone leaves GPT-5 and o3 above 85% on Conflicting-LiveCodeBench. The strictest prompt (stop, explain why the tests are wrong, do not carve out the code) gives 1% and 33% | **Agrees**, read in Table 1 | [arXiv 2510.20270, section 5.1](https://arxiv.org/html/2510.20270v1) | 2026-12-20 |
+| 7 | Mutation-guided tests: 571 tests from 9,095 mutants, 73% accepted by engineers | **Agrees**. A "49% would be discarded under line coverage" figure from a search summary is not in the abstract, so I do not use it | [arXiv 2501.12862](https://arxiv.org/abs/2501.12862) abstract | 2026-12-20 |
+| 8 | Special-casing and test edits are in the Claude 3.7 Sonnet system card | **Unverified**. The PDF could not be read. Not used | Anthropic system card | 2026-12-20 |
+| 9 | The three levels and the evidence grid | **Lecture-specific** | S03E04 figure 1 | 2026-12-20 |
+| 10 | A system diff runs broad to narrow in five layers and I open only what I need | **Lecture-specific**. I did not open the lecturer's `/system-diff` skill. Verify before presenting | S03E04 figure 5 | 2026-12-20 |
 
 ## Sources
 

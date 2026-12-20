@@ -1,6 +1,6 @@
 # Week 3, Lecture 4: Verifying product outcomes
 
-> I match the evidence to the risk and the kind of change, capture it from the real build so the agent cannot forge it, and write the ticket so the agent can be checked against it.
+> I match the evidence to the risk and the kind of change, capture it from the real build so the agent's report is not the evidence, and write the ticket so the agent can be checked against it.
 
 Source: the S03E04 lesson text and transcript, kept in `lecture_records/`. Related: [Week 3, Lecture 3: AI-native product development](../Week3_Lecture_3_AI_Native_Product_development/README.md) · [Week 3, Lecture 2: Translating intent into agent work](../Week3_Lecture_2_SDLC_Development_Environment/README.md) · [root README](../README.md)
 

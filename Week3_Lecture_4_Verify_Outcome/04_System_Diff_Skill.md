@@ -12,7 +12,7 @@ Source: the S03E04 lesson (figures 5 and 6), `SKILL.md` and `scripts/check.mjs` 
 |---|---|---|---|
 | System diff | One page that shows what a PR changes in the system, from decision to line | PR walkthrough, review page | A raw code diff |
 | Layer | One level of the page: answer, decisions, map, parts, files | Zoom level | A code layer |
-| File layer | The part with `id="files"`: every changed path, counts and hunks | Appendix | The page's first screen |
+| File layer | The part with `id="files"`: every changed path, counts and most hunks | Appendix | The page's first screen |
 | Checker | `check.mjs`: a script that checks the page against the changed file list | Linter | A judge of clarity |
 | Cold read | A fresh sub-agent gets only the page's text and names the words it cannot explain | Naive reader test | The author re-reading |
 | Curse of knowledge | The author cannot see which words are private to the system | Expert blind spot | Laziness |
@@ -41,7 +41,7 @@ flowchart LR
 | Decisions | Numbered, with lettered options and a ★ on the recommended one, so I can reply "2b". Fits the first screen with the answer | Anyone |
 | System map | Changed parts and direct neighbours. Solid for changed code, dashed for changed behavior, faint for context | Anyone |
 | Parts | One section per changed part: what a user notices, then before, after, why and risk | Anyone |
-| Files | Every changed path with counts and hunks, grouped under the same part names | Someone who reads code |
+| Files | Every changed path with counts, and hunks for most files. Lockfiles and generated files are named without hunks, so the layer does not show every changed line | Someone who reads code |
 
 ## 3. Design choices worth keeping
 
@@ -51,7 +51,7 @@ flowchart LR
 | Decisions with ★ and lettered options | Lets me answer in a few characters, as in the lecture's voice-note flow | The decision, not the reading, is my job |
 | One name per part, a gloss at first use | Removes the author's private words | A reader who cannot name a part cannot judge a risk |
 | Gray only, state by fill or dash | Keeps the page calm and checkable | The checker can enforce it |
-| A checker for mechanical holes | Fails on a color with a hue, an outside asset, a changed file the text never names, a path above the file layer | It covers what code can cover. Clarity stays with the cold read |
+| A checker for mechanical holes | Fails on a color with a hue, an outside asset, a changed file whose path the text never contains (a substring match, so `src/a.js.map` also satisfies `src/a.js`), a path above the file layer | It covers what code can cover. Clarity stays with the cold read |
 | One file per PR, overwritten | No drifting copies | One place to look |
 
 This is the same lever as [W3 L3 02](../Week3_Lecture_3_AI_Native_Product_development/02_PR_Review_Skill_Blueprint.md): fixed steps go into code, judgment stays with the model.
@@ -72,7 +72,7 @@ This is the same lever as [W3 L3 02](../Week3_Lecture_3_AI_Native_Product_develo
 
 - The skill is version 0.3.0, with three commits on one day. It moves fast.
 - It has no `disable-model-invocation` line, so a matching request can start it by itself. It writes its report outside the repository, and it runs `git`, `gh` and a headless browser. I run it only with my yes.
-- It targets a reader who decides on the PR and may not read code. For a PR I must review line by line, the file layer is the only layer I need.
+- It targets a reader who decides on the PR and may not read code. For a PR I must review line by line, I use the raw diff, because the file layer leaves out lockfile and generated-file hunks.
 - Whether the page makes my decisions better or faster is untested.
 
 ## Summary
@@ -84,7 +84,7 @@ The skill is a worked example of a page built for a stranger, with a script for 
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
 | 1 | The page has five layers: answer, decisions, map, parts, files | **Agrees** | [`SKILL.md`](https://github.com/overment/skills/blob/8c6ea24/skills/system-diff/SKILL.md), read in full | 2026-12-20 |
-| 2 | The checker fails on hues, outside assets, unnamed changed files, paths above the file layer | **Agrees**, read in code. Not run | [`check.mjs`](https://github.com/overment/skills/blob/8c6ea24/skills/system-diff/scripts/check.mjs) | 2026-12-20 |
+| 2 | The checker fails on hues, outside assets, changed files whose path the text does not contain (a substring match), paths above the file layer | **Agrees**, read in code. Not run | [`check.mjs`](https://github.com/overment/skills/blob/8c6ea24/skills/system-diff/scripts/check.mjs) | 2026-12-20 |
 | 3 | `A...B` diffs from the merge base | **Agrees** | `git diff` manual | 2026-12-20 |
 | 4 | The skill is MIT licensed | **Agrees** | [repository](https://github.com/overment/skills), license file | 2026-12-20 |
 | 5 | The lecturer opens pages in his browser and replies by voice note | **Lecture-specific** | S03E04 figure 6 | 2026-12-20 |

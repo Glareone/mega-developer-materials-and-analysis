@@ -52,7 +52,7 @@ flowchart LR
 | Level | Change | On top of the base gate | Who publishes | Confidence I want |
 |---|---|---|---|---|
 | R1 | Small fix | Before and after | The agent, on green | The gate alone decides |
-| R2 | Large change, one service | Tests for each criterion, test files read-only, a separate reviewer, browser tests for what a user sees | The agent, after I read the acceptance table | The table shows captured evidence for every criterion |
+| R2 | Large change, one service | Tests for each criterion, a separate reviewer, existing tests locked for the implementation agent, browser tests for what a user sees | The agent, after I read the acceptance table | The table shows captured evidence for every criterion |
 | R3 | Several services | Contract checks between services, end-to-end across them, the system diff map | The agent manages it, an engineer confirms | A person confirms, above all a contract change |
 | R4 | One-way: migration, onboarding, offboarding, PROD | The migration checks and a dry run, a rehearsed way back | A person. The agent writes advice and runs nothing | A named approver, with the way back tested |
 
@@ -74,10 +74,10 @@ The checks are the same at R1 and at R4. A small fix is cheap to accept because 
 | Types | `tsc` | `mypy --strict` | The compiler, with `TreatWarningsAsErrors` |
 | Unit tests | Vitest | pytest | `dotnet test` |
 | Browser tests | Playwright | Playwright for Python (verify before presenting) | Playwright for .NET (verify before presenting) |
-| Dependency audit | `npm audit` | `pip-audit` | `dotnet package list --vulnerable` |
+| Dependency audit | `npm audit` | `pip-audit --strict` | NuGet restore audit with `NuGetAuditMode` set to `all` and NU1901 to NU1904 as errors. `dotnet package list --vulnerable --include-transitive` is the report |
 | House rules | `tools/check-*.ts` | scripts in the repository | build targets or analyzers |
 
-Exit codes decide the gate. `ruff check` and `ruff format --check` exit 1 when something is wrong and 2 on a broken setup, and `pip-audit` exits 1 when it finds a vulnerability. `mypy --strict` turns on a set of checks that the docs say can change between versions, so I pin the mypy version.
+Exit codes decide the gate. `ruff check` and `ruff format --check` exit 1 when something is wrong and 2 on a broken setup, and `pip-audit` exits 1 when it finds a vulnerability. With `--strict` a skipped dependency also fails the audit. Microsoft's page for `dotnet package list` names no exit code, so I gate C# on restore auditing: it audits direct packages only below `net10.0` unless `NuGetAuditMode` is `all`, and `WarningsAsErrors` turns the audit warnings into build errors. `mypy --strict` turns on a set of checks that the docs say can change between versions, so I pin the mypy version.
 
 ## 6. My Markdown repository
 
@@ -104,8 +104,9 @@ One gate for every change, one final check that fails when a required job did no
 | 5 | A single aggregate job is the recommended pattern | **Unverified**. GitHub's page has no guidance on it | same | 2026-12-20 |
 | 6 | `ruff check` and `ruff format --check` exit 1 on findings | **Agrees** | [Ruff docs](https://github.com/astral-sh/ruff/tree/main/docs), via Context7 | 2026-12-20 |
 | 7 | `mypy --strict` enables a subset of checks that may change over time | **Agrees** | [mypy docs](https://github.com/python/mypy/tree/master/docs), via Context7 | 2026-12-20 |
-| 8 | `pip-audit` exits 1 on vulnerabilities, and `--strict` makes skipped dependencies fatal | **Agrees** | [pip-audit](https://github.com/pypa/pip-audit), via Context7 | 2026-12-20 |
-| 9 | `dotnet format --verify-no-changes`, `dotnet package list --vulnerable`, and the MSBuild properties named above | **Agrees**, from search summaries of Microsoft Learn. Pages not opened. Verify before presenting | [dotnet format](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-format), [code analysis](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview) | 2026-12-20 |
+| 8 | `pip-audit --strict` exits 1 on vulnerabilities and on skipped dependencies | **Agrees** | [pip-audit](https://github.com/pypa/pip-audit), via Context7 | 2026-12-20 |
+| 9 | `dotnet format --verify-no-changes` and the MSBuild properties named above | **Agrees**, from search summaries of Microsoft Learn. Pages not opened. Verify before presenting | [dotnet format](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-format), [code analysis](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview) | 2026-12-20 |
+| 10 | `dotnet package list --vulnerable --include-transitive` reports, and names no exit code. `NuGetAuditMode` defaults to `direct` below `net10.0`. `WarningsAsErrors` for NU1903 and NU1904 fails the build | **Agrees**, read on the pages | [dotnet package list](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-package-list), [NuGet auditing](https://learn.microsoft.com/en-us/nuget/concepts/auditing-packages) | 2026-12-20 |
 | 10 | pytest, Playwright for Python and .NET | **Unverified**. Names only | none | 2026-12-20 |
 
 ## Sources

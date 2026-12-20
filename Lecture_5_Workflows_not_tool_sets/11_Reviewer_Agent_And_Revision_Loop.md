@@ -80,7 +80,7 @@ flowchart TD
 - **Stop after three rounds.** The lecturer's number, added after loops "way longer than they should" caused scope creep.
 - **The author may push back.** A finding is a claim to check, not an order. Each pushback is one line with a reason.
 - **The loop lives in the parent.** The author agent calls the reviewer each round, as the sol-loop does. Only the reviewer runs isolated.
-- **When the reviewer and the author disagree,** the intent decides first. Then a principle (users and data first), then who owns the file (a file another agent edits gets a note for its owner), then a boundary: a one-way door goes to a person and the last round drops small findings. The flow is in [W3 L3 03 §6](../Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md#6-context-that-keeps-a-reviewer-from-pushing-too-little-or-too-hard).
+- **When the reviewer and the author disagree,** a one-way door goes to a person first, whoever owns the file. A confirmed defect or regression is fixed or deferred, never pushed back. Then the ticket's intent decides, then a principle (users and data first), then the last round, which drops style nits and hands open defects to a person or a stronger model. A file another agent edits gets a note for its owner. The flow is in [W3 L3 03 §6](../Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md#6-context-that-keeps-a-reviewer-from-pushing-too-little-or-too-hard).
 
 ### After the PR: reconciling the reviewer with the bots
 
