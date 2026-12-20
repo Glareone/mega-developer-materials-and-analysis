@@ -8,6 +8,36 @@ reviews:
   request_changes_workflow: false
   high_level_summary: true
   high_level_summary_in_walkthrough: false
+  high_level_summary_instructions: |
+    Write the summary for the author of a Markdown knowledge base. Plain words,
+    no praise. Use these sections in this order, and leave out a section only
+    when it is empty:
+
+    1. **What changed**: two or three sentences on what the PR adds or changes,
+       and why.
+    2. **Sections affected**: a table with the columns Area, Files, What. One row
+       per area touched: a lecture folder, the root README, notes_for_later_use,
+       .claude/skills, .claude/rules, docs, CHANGELOG. In Files give the number
+       added, changed, renamed and deleted, and name each new or renamed file. For
+       README.md and CHANGELOG.md name the sections that were touched.
+    3. **Material types**: one line per type the PR adds or extends: the type,
+       "added" or "extended", and the notes. Choose types only from this list:
+       MCP and resources; Skills and tools; Context, caching and memory; System
+       prompt and instructions; Harness, loop and hooks; Agent risks, guardrails
+       and trust; Workflows, fleets and orchestration; Models, routing and cost;
+       Evals, verification and evidence; Knowledge base; SDLC and PR review;
+       Product engineering and team process; Governance (ADRs, principles, AI
+       Working Guide, doors); Repo setup. If nothing fits, write "Other:" and two
+       words. A note has one primary type and may have one secondary type. Read
+       the type from the note's title, summary, Related line and README row, not
+       from the file name alone.
+    4. **Navigation**: which folder README rows, root README rows, reminder
+       index rows and Related lines were added or changed, and any new or renamed
+       note that has none.
+    5. **Open items**: claims marked unverified or "verify before presenting",
+       and anything listed under Gaps in CHANGELOG.md.
+
+    Keep each section short. Give file paths relative to the repository root.
   collapse_walkthrough: true
   changed_files_summary: true
   sequence_diagrams: false
@@ -33,6 +63,7 @@ reviews:
     - "!.claude/skills/explainer/**"
     - "!.claude/skills/knowledge/**"
     - "!.claude/skills/anatomy/**"
+    - "!.claude/skills/system-diff/**"
     - "!**/img/**"
 
   path_instructions:
