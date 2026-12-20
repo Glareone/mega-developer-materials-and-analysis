@@ -16,6 +16,7 @@ flowchart LR
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
     E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     E8["S03E03 reminders (1)"] --> L8["Week 3, Lecture 3: AI-native product development"]
+    E9["S03E04 reminders (1)"] --> L9["Week 3, Lecture 4: Verify product outcomes"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -159,3 +160,11 @@ Lecture README: [Week 3, Lecture 3](../Week3_Lecture_3_AI_Native_Product_develop
 | File | Name | What to review | Keywords | Note |
 |---|---|---|---|---|
 | [2026-12-19-try-the-verification-skills-on-a-real-app-s03e03-note-04.md](2026-12-19-try-the-verification-skills-on-a-real-app-s03e03-note-04.md) | Try the verification skills on a real app, with a deliberate-break check | Re-check issues 1271 and 1245, run create-verification-skill on one app with a deliberate-break check, compare with a hand-written Playwright spec | verification skill, feature map, doctor, Playwright | 04 |
+
+## S03E04: verify product outcomes
+
+Lecture README: [Week 3, Lecture 4](../Week3_Lecture_4_Verify_Outcome/README.md)
+
+| File | Name | What to review | Keywords | Note |
+|---|---|---|---|---|
+| [2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md](2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md) | Adjust my real project's process to evidence by risk | Map R1 to R4 to the three levels, add evidence per level and the door to the ticket, add the acceptance table to the PR, keep evidence out of the agent's hands, and a small test where an agent drafts the guide's evidence chapter and the change steps from my last PRs | evidence, risk level, door, Gherkin, acceptance table | 01 |

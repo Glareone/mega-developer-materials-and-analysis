@@ -2,6 +2,19 @@
 
 What's done, what's in progress, and what gaps remain. This is the only place that tracks the state of the knowledge base. See [AGENTS.md](AGENTS.md).
 
+## Week 3 Lecture 4 — Verifying product outcomes (in progress)
+
+### Done
+
+- **Notes 01 to 03** (2026-12-20) — 01 evidence by risk and kind of change with both lecture figures (ImpossibleBench, EvilGenie and Meta ACH abstracts read, Bezos 2015 letter via search summary only because its PDF could not be read); 02 a ticket for an agent (Cucumber Gherkin pages and Atlassian's blog read, Atlassian's spec-driven guide page returned only navigation); 03 my R1 to R4 against the confidence curve, higher wins.
+- **Navigation** (2026-12-20) — folder README, root grid row, a "Gating, guardrails, confidence and trust" group in the SDLC section, links in the guardrails, governance and where-to-find tables, the S03E04 reference-setup table, the reminder and its index row, and back-links from W3 L1 03, 04, 06, W3 L2 03 to 06 and W3 L3 05.
+
+### Gaps
+
+- Not yet noted: the agentic lab and its clips (VMPal and alternatives next to my Docker `sbx` and Pi notes, Playwright clips for before and after), system diff, the review flow, quality gates (the Kody validate workflow).
+- Unverified: Amazon 2015 letter wording (PDF unreadable here), Claude 3.7 Sonnet system card special-casing passage, Atlassian spec-driven guide page, VMPal and alternatives (prices and features seen on a fetched page only).
+- The Gherkin and R-level mapping in notes 02 and 03 is my own proposal and is not tested on a real ticket.
+
 ## Week 3 Lecture 3 — AI-native product development (in progress)
 
 ### Done

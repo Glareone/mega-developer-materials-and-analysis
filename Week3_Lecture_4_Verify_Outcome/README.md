@@ -1,0 +1,32 @@
+# Week 3, Lecture 4: Verifying product outcomes
+
+> I match the evidence to the risk and the kind of change, capture it from the real build so the agent cannot forge it, and write the ticket so the agent can be checked against it.
+
+Source: the S03E04 lesson text and transcript, kept in `lecture_records/`. Related: [Week 3, Lecture 3: AI-native product development](../Week3_Lecture_3_AI_Native_Product_development/README.md) · [Week 3, Lecture 2: Translating intent into agent work](../Week3_Lecture_2_SDLC_Development_Environment/README.md) · [root README](../README.md)
+
+## What this lecture covered
+
+```mermaid
+flowchart LR
+    A["Acceptance:<br/>agreement, evidence, done"] --> V["Verification:<br/>an agentic lab,<br/>routines, clips"]
+    V --> D["System diff:<br/>see what changed"]
+    D --> R["Review:<br/>agents, then learnings"]
+    R --> G["Quality gates:<br/>deterministic checks"]
+    G --> H["Human approval<br/>at the one-way door"]
+    style A fill:#d44,stroke:#d44,color:#fff
+    style G fill:#d44,stroke:#d44,color:#fff
+```
+
+## Notes
+
+| File | Name | What it covers | Keywords |
+|---|---|---|---|
+| [01](01_PR_Changes_And_R1-R4_Level_Of_Trust.md) | Evidence matches the risk and the kind of change, and it is captured from the real build | The confidence curve and three levels, the acceptance table, how agents forge proof (ImpossibleBench, EvilGenie, mutation checks), when I review and when I delegate | evidence, one-way door, acceptance table, reward hacking, mutation check, missing tool |
+| [02](02_JIRA_Ticket_What_To_Add_And_Why.md) | A ticket written for an agent holds Gherkin criteria, a split Definition of Done and the door | A Jira ticket template, Cucumber's Gherkin rules, what Atlassian reports, bad and good ticket | ticket, Gherkin, Definition of Done, out of scope, door |
+| [03](03_AI_Working_Guide_And_Trust.md) | The AI Working Guide levels say who acts, the confidence curve says how much proof, and the higher one wins | My R1 to R4 against the curve, where they disagree, evidence for R4 advice, what I add to the guide | AI Working Guide, R1 to R4, authority, door, cost |
+
+## Review reminders
+
+| File | Name | What to review | Keywords | Note |
+|---|---|---|---|---|
+| [2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md](../notes_for_later_use/2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md) | Adjust my real project's process to evidence by risk | Map R1 to R4 to the levels, add evidence per level and the door to the ticket, add the acceptance table to the PR, keep evidence out of the agent's hands, and a small test where an agent drafts the guide's evidence chapter and the change steps from my last PRs | evidence, risk level, door, Gherkin, acceptance table | 01 |
