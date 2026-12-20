@@ -2,6 +2,26 @@
 
 What's done, what's in progress, and what gaps remain. This is the only place that tracks the state of the knowledge base. See [AGENTS.md](AGENTS.md).
 
+## Week 3 Lecture 4 — Verifying product outcomes (in progress)
+
+### Done
+
+- **Notes 01 to 03** (2026-12-20) — 01 evidence by risk and kind of change with both lecture figures (ImpossibleBench, EvilGenie and Meta ACH abstracts read, Bezos 2015 letter via search summary only because its PDF could not be read); 02 a ticket for an agent (Cucumber Gherkin pages and Atlassian's blog read, Atlassian's spec-driven guide page returned only navigation); 03 my R1 to R4 against the confidence curve, higher wins.
+- **04 The system-diff skill** (2026-12-20) — overment's `system-diff` 0.3.0 (commit 8c6ea24) read in full, `check.mjs` read and not run, copied unchanged to `.claude/skills/system-diff/` with `SOURCE.md` and the MIT license; the note maps its five layers and six design choices to earlier notes on showing a change; the reminder (note 04) says how to try it on this repo and on three work PRs. Lecturer's demo page not opened. Section 6 added to note 01 (reading a PR from broad to narrow, system diff figure).
+- **Review flow figure** (2026-12-20) — principles, sources and boundaries added as section 6 of W3 L3 03 (with the tie-break flow for reviewer against author) and as a bullet in Lecture 5: 11; my `review-loop` skill has the round cap and nit pushback but no rule for a file another agent edits or for a one-way door going to a person, left unchanged; the S03E01 feasibility matrix is not in my notes and is marked unverified.
+- **Reminder: adjust my R1 to R4 matrix** (2026-12-20) — R3 for multi-service changes confirmed by an engineer, R4 for one-way changes not covered by a feature flag; five questions to settle; notes 01 and 03 still describe the levels as they are in the project today.
+- **05 Quality gate by R level** (2026-12-20) — Kody's gate read through `gh` (final job with 13 needs, 28 `check-*` scripts, AGENTS.md cap, nightly suite), GitHub's rule that a skipped required check passes, Ruff, mypy and pip-audit docs through Context7, Microsoft Learn through search summaries only; the gate by R level, and the checks mapped to Python, C# and TypeScript. The weak-tests-nightly claim is unverified. Reminder (note 05): a polyglot gate script with examples, to write later.
+- **Root README reorganized** (2026-12-20) — a contents list at the top, and 11 tables instead of 24: the lecture grid (three columns: lecture with its folder README link, a one-line scope, and the note count; the keywords stay in each folder README), one table for each of the seven topic groups, one skills table, one reference-setup table with a lecture column, and the verdict table. The separate "Where to find what" grid is merged into the topic groups (its notes that were missing there were added), and the eight background uses and limen steps from S01E04 sit in a collapsed block under the reference table. Every earlier link is kept. "How a note is built" is left to AGENTS.md. The references section is refreshed from the Sources of all notes and is one table of eight groups; the reference-setup table gained rows for S02E04, S02E05 and S03E02 and note links where notes exist.
+- **CodeRabbit review of PR 27** (2026-12-20) — 15 findings checked against the files and primary sources, all valid, fixed in the notes. The "do not modify the tests" prompt does not alone cut cheating (ImpossibleBench Table 1: above 85% for GPT-5 and o3; the stop-and-explain prompt gives 1% and 33%). The review flow in W3 L3 03 §6 and Lecture 5: 11 puts the one-way door first and hands open defects over at the last round, and its Mermaid nodes render. A rule for authorized test changes replaces "no test file edited". The C# audit gates on NuGet restore auditing, the Python one on `pip-audit --strict`. The system-diff notes state the substring match and the missing hunks. The exit code of `dotnet package list` is not documented.
+- **CodeRabbit summary instructions** (2026-12-20) — `.coderabbit.yaml` now has `high_level_summary_instructions`: what changed, sections affected, material types from the root README's topic names, navigation and open items. Section 6 added to W3 L2 07. Not run on a PR yet: the first PR after this shows whether the summary follows it. The pinned `system-diff` copy is excluded from review with the other vendored skills.
+- **Navigation** (2026-12-20) — folder README, root grid row, a "Gating, guardrails, confidence and trust" group in the SDLC section, links in the guardrails, governance and where-to-find tables, the S03E04 reference-setup table, the reminder and its index row, and back-links from W3 L1 03, 04, 06, W3 L2 03 to 06 and W3 L3 05.
+
+### Gaps
+
+- Not yet noted: the agentic lab and its clips (VMPal and alternatives next to my Docker `sbx` and Pi notes, Playwright clips for before and after).
+- Unverified: Amazon 2015 letter wording (PDF unreadable here), Claude 3.7 Sonnet system card special-casing passage, Atlassian spec-driven guide page, VMPal and alternatives (prices and features seen on a fetched page only).
+- The Gherkin and R-level mapping in notes 02 and 03 is my own proposal and is not tested on a real ticket.
+
 ## Week 3 Lecture 3 — AI-native product development (in progress)
 
 ### Done

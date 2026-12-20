@@ -2,7 +2,7 @@
 
 > Reviewers overlap only partly, so a second one adds coverage, and a security scanner or a deterministic check covers ground a general reviewer misses. A third reviewer added little in the one study that tested it. Mature teams run specialist reviewers under a coordinator that removes duplicates and false positives, tier the depth by risk, and keep a human as the approver.
 
-Related: [01 Deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L2 07 CodeRabbit checks](../Week3_Lecture_2_SDLC_Development_Environment/07_CodeRabbit_Checks_The_Description_And_Rates_The_Risk.md) · [W3L2 20 Arena, swarm and LangGraph](../Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md) · [Lecture 5, 02 Merge review, second pair of eyes](../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md)
+Related: [W3 L4 01 PR changes and R1-R4 level of trust](../Week3_Lecture_4_Verify_Outcome/01_PR_Changes_And_R1-R4_Level_Of_Trust.md) · [Lecture 5: 11 Reviewer agent and revision loop](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md) · [01 Deterministic skills](01_PR_Review_Deterministic_Skills.md) · [W3L2 07 CodeRabbit checks](../Week3_Lecture_2_SDLC_Development_Environment/07_CodeRabbit_Checks_The_Description_And_Rates_The_Risk.md) · [W3L2 20 Arena, swarm and LangGraph](../Week3_Lecture_2_SDLC_Development_Environment/20_Arena_Swarm_ToT_GoT_And_LangGraph.md) · [Lecture 5, 02 Merge review, second pair of eyes](../Lecture_5_Workflows_not_tool_sets/02_Merge_Review_Second_Pair_Of_Eyes.md)
 
 Source: the S03E03 transcript, the part on AI reviewers. Five arXiv papers (the cross-model paper in full text, the rest abstracts), vendor pages from Anthropic, OpenAI, Cloudflare, Microsoft, Cursor and Devin, and the Martian benchmark README, all read 2026-12-14. I ran nothing.
 
@@ -74,16 +74,52 @@ Patterns across them: every PR is reviewed; specialists plus a coordinator; find
 
 My proposal: start with deterministic checks and one AI reviewer, add a second only after I see what the first misses, and add a third only if I can measure what it adds. This repo has one AI reviewer, CodeRabbit. Its PR 24 findings were mostly consistency and rule violations (see the CHANGELOG entry on the CodeRabbit review of PR 24) in notes, not security, which fits a general reviewer.
 
+## 6. Context that keeps a reviewer from pushing too little or too hard
+
+Separate agents review, so one agent's change can be overridden by another. The S03E04 answer is one context for every review step: principles say what matters, sources show who owns what, and boundaries say when to stop.
+
+![A review timeline in two rounds. Four lanes: author agent, reviewers, other agents, person. Each reviewer finding carries a tag: principle, source or boundary](<../Week3_Lecture_4_Verify_Outcome/img/review-flow-principles-sources-boundaries.png>)
+
+| Event in the flow | Context | What it prevents |
+|---|---|---|
+| Security: "input not checked", the author fixes it | Principle: users and data first | A serious finding ranked below style |
+| Code: a rename is left as a note | Source: another agent edits that file | Two agents overwriting each other. The owner decides |
+| Data: "migration is one-way" | Boundary: one-way door | An agent merging what cannot be undone. A person approves |
+| Style: small findings dropped, open defects handed over | Boundary: last round | A review that never ends and grows the change |
+
+When the reviewer and the author disagree, I settle it in this order:
+
+```mermaid
+flowchart TD
+    F["Reviewer and author disagree"] --> D{"One-way door?"}
+    D -->|yes| H["A person decides"]
+    D -->|no| B{"Confirmed defect<br/>or regression?"}
+    B -->|yes| FX["Fix, or defer with an issue"]
+    B -->|no| I{"Does the finding tie<br/>to the ticket's intent?"}
+    I -->|no| PB["Push back in one line"]
+    I -->|yes| P{"Does a principle rank it high?<br/>users and data first"}
+    P -->|no| L{"Last round?"}
+    L -->|yes| DR["Drop style nits.<br/>Open defects go to a person<br/>or a stronger model"]
+    L -->|no| FX
+    P -->|yes| O{"Does another agent<br/>own that file?"}
+    O -->|yes| NT["Leave a note for the owner"]
+    O -->|no| FX
+    style H fill:#d44,stroke:#d44,color:#fff
+```
+
+- **Important:** a one-way door goes to a person whoever owns the file, and a confirmed defect is never pushed back. The same three kinds of context sit behind every tag, so a reviewer pushes as hard as the principle says and stops where a boundary says.
+- **Not important:** the example findings and the two-round count.
+- **My review-loop skill** has the round cap and the rule to push back on nits. It has no rule for a file another agent edits and none for a one-way door going to a person. Those two are what I would add ([Lecture 5: 11](../Lecture_5_Workflows_not_tool_sets/11_Reviewer_Agent_And_Revision_Loop.md)).
+
 ## Cautions
 
 - Vendor numbers are their own. Cursor reports that over 79% of Bugbot's findings are resolved at merge, judged by its own method.
-- The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. I use no figure.
-- The third-reviewer result is one study on planted errors in documents and code, not on real PRs.
+- The Martian benchmark is open and third-party, and it lists Devin, Bugbot and CodeRabbit. Its leaderboard moves daily, and I could not read it. I use no figure. The third-reviewer result is one study on planted errors in documents and code, not on real PRs.
 - Union recall never falls when I add a second reviewer, and it rises only if that reviewer finds at least one real bug the first missed. I count false positives too.
 
 ## Summary
 
-Different reviewers find partly different things, a static analyzer and an AI reviewer more so, and a rerun of one reviewer also differs. A third reviewer added little in the one study. Mature teams use specialists under a coordinator, verify findings, scale depth by risk, and keep humans as approvers. I start with deterministic checks and one AI reviewer.
+Different reviewers find partly different things, a static analyzer and an AI reviewer more so, and a rerun of one reviewer also differs. A third reviewer added little in the one study. Mature teams use specialists under a coordinator, verify findings, scale depth by risk, and keep humans as approvers. I start with deterministic checks and one AI reviewer. One context of principles, sources and boundaries keeps a reviewer from pushing too hard or too little (section 6).
 
 ## Open questions
 
@@ -103,6 +139,9 @@ Different reviewers find partly different things, a static analyzer and an AI re
 | 6 | Deterministic checks matter because AI review costs money | **Agrees**. The static analyzer and AI cover different vulnerabilities | [arXiv 2610.38617](https://arxiv.org/abs/2610.38617) | 2026-12-14 |
 | 7 | Mature teams run specialist reviewers, verify findings and tier depth | **Agrees** for Anthropic, OpenAI and Cloudflare, from their own posts | the pages in section 4 | 2026-12-14 |
 | 8 | Microsoft's AI reviewer covers over 90% of PRs | **Agrees**, by Microsoft's own report | [Microsoft](https://devblogs.microsoft.com/engineering-at-microsoft/enhancing-code-quality-at-scale-with-ai-powered-code-reviews/) | 2026-12-14 |
+| 9 | One context of principles, sources and boundaries guides each review step | **Lecture-specific** | S03E04 review-flow figure | 2026-12-20 |
+| 10 | The feasibility matrix from S03E01 is a source of boundaries | **Unverified**. No such matrix in my S03E01 notes. Verify before presenting | S03E04 lesson text | 2026-12-20 |
+| 11 | My review-loop skill caps rounds and pushes back on nits | **Agrees**, read in the skill file | [`SKILL.md`](../.claude/skills/review-loop/SKILL.md) | 2026-12-20 |
 
 ## Sources
 

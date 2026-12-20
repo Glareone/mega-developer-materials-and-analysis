@@ -99,6 +99,16 @@ I would run each check on a test PR before enabling it. `auto_approvals.enabled`
 - **It cannot prove the evidence is true.** It checks that evidence is present and well formed. CI required checks prove the run ([note 04](04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md)).
 - **Inconclusive is not passed.** The check can end in passed, failed or inconclusive.
 
+## 6. The summary lists the sections affected and the material types
+
+`reviews.high_level_summary_instructions` in my `.coderabbit.yaml` sets the shape of CodeRabbit's summary. It appends to the PR description unless the description holds the `@coderabbitai summary` placeholder. My summary has five parts:
+
+| Part | Holds |
+|---|---|
+| Sections affected | A table: area (lecture folder, root README, reminders, skills, CHANGELOG), file counts, new and renamed files |
+| Material types | Each type added or extended, from the same names as the topic groups of the root README (for example Agent risks, guardrails and trust, SDLC and PR review, Harness, loop and hooks, Context, caching and memory) |
+| Navigation and open items | README rows and Related lines touched, and unverified claims |
+
 ## Cautions
 
 - The criteria are natural language, so a result can be wrong. I calibrate in warning mode and count false results before I move to `error`.
@@ -130,6 +140,7 @@ CodeRabbit can check the description, check that evidence is shown, label the do
 | 9 | Start new checks in warning mode, then move to error | **Agrees** | [Pre-merge checks](https://docs.coderabbit.ai/pr-reviews/pre-merge-checks.md) | 2026-12-13 |
 | 10 | `error` mode blocks only with the request-changes workflow or auto approvals | **Agrees** on the schema text | same schema | 2026-12-13 |
 | 11 | The configuration in section 3 and the table in section 4 | **My own proposal**, not run | none | 2026-12-13 |
+| 12 | `high_level_summary_instructions` shapes the summary, and the summary is appended to the description unless the placeholder is used | **Agrees**, not run | [Summaries](https://docs.coderabbit.ai/pr-reviews/summaries), via Context7 | 2026-12-20 |
 
 ## Sources
 

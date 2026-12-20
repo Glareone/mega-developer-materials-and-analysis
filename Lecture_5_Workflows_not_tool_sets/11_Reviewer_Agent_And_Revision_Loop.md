@@ -2,7 +2,7 @@
 
 > The procedure is a skill and the limits are an agent file: the reviewer gets the diff and the intent, returns findings with evidence, and the loop stops after three rounds.
 
-Related: [02 Before the merge](02_Merge_Review_Second_Pair_Of_Eyes.md) · [12 The way back](12_The_Way_Back_After_The_Merge.md) · [01 Skill or agent for exploring](01_Skill_Or_Agent_For_Explore_Loops.md) · [13 Sol-loop history](13_How_The_Sol_Loop_Got_Here.md) · [W3L3 04 Verification skills](../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 01 PR review deterministic skills](../Week3_Lecture_3_AI_Native_Product_development/01_PR_Review_Deterministic_Skills.md)
+Related: [W3 L3 03 Several reviewers](../Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md#6-context-that-keeps-a-reviewer-from-pushing-too-little-or-too-hard) · [02 Before the merge](02_Merge_Review_Second_Pair_Of_Eyes.md) · [12 The way back](12_The_Way_Back_After_The_Merge.md) · [01 Skill or agent for exploring](01_Skill_Or_Agent_For_Explore_Loops.md) · [13 Sol-loop history](13_How_The_Sol_Loop_Got_Here.md) · [W3L3 04 Verification skills](../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3L3 01 PR review deterministic skills](../Week3_Lecture_3_AI_Native_Product_development/01_PR_Review_Deterministic_Skills.md)
 
 Source: S01E05 transcript (the sol-loop), and the pages in Sources. Checked 2026-11-09.
 
@@ -80,6 +80,7 @@ flowchart TD
 - **Stop after three rounds.** The lecturer's number, added after loops "way longer than they should" caused scope creep.
 - **The author may push back.** A finding is a claim to check, not an order. Each pushback is one line with a reason.
 - **The loop lives in the parent.** The author agent calls the reviewer each round, as the sol-loop does. Only the reviewer runs isolated.
+- **When the reviewer and the author disagree,** a one-way door goes to a person first, whoever owns the file. A confirmed defect or regression is fixed or deferred, never pushed back. Then the ticket's intent decides, then a principle (users and data first), then the last round, which drops style nits and hands open defects to a person or a stronger model. A file another agent edits gets a note for its owner. The flow is in [W3 L3 03 §6](../Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md#6-context-that-keeps-a-reviewer-from-pushing-too-little-or-too-hard).
 
 ### After the PR: reconciling the reviewer with the bots
 
