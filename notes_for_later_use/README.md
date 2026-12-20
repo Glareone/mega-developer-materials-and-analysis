@@ -16,7 +16,7 @@ flowchart LR
     E6["S03E01 reminders (2)"] --> L6["Week 3, Lecture 1: Product engineering"]
     E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     E8["S03E03 reminders (1)"] --> L8["Week 3, Lecture 3: AI-native product development"]
-    E9["S03E04 reminders (2)"] --> L9["Week 3, Lecture 4: Verify product outcomes"]
+    E9["S03E04 reminders (4)"] --> L9["Week 3, Lecture 4: Verify product outcomes"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -169,3 +169,5 @@ Lecture README: [Week 3, Lecture 4](../Week3_Lecture_4_Verify_Outcome/README.md)
 |---|---|---|---|---|
 | [2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md](2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md) | Adjust my real project's process to evidence by risk | Map R1 to R4 to the three levels, add evidence per level and the door to the ticket, add the acceptance table to the PR, keep evidence out of the agent's hands, and a small test where an agent drafts the guide's evidence chapter and the change steps from my last PRs | evidence, risk level, door, Gherkin, acceptance table | 01 |
 | [2026-12-20-use-system-diff-on-my-repos-s03e04-note-04.md](2026-12-20-use-system-diff-on-my-repos-s03e04-note-04.md) | Use the system-diff skill on my repos | Check upstream for a newer version, run it on this repo's lecture branch, then on three work PRs of different levels and compare with the raw diff | system diff, skill, PR review, level | 04 |
+| [2026-12-20-adjust-my-r1-r4-matrix-s03e04-note-03.md](2026-12-20-adjust-my-r1-r4-matrix-s03e04-note-03.md) | Adjust my R1 to R4 matrix | R3 for multi-service changes confirmed by an engineer, R4 for one-way changes (migration, onboarding, offboarding) that a feature flag cannot cover, and the five questions to settle first | R1 to R4, one-way door, contract, feature flag | 03 |
+| [2026-12-20-write-a-polyglot-quality-gate-script-s03e04-note-05.md](2026-12-20-write-a-polyglot-quality-gate-script-s03e04-note-05.md) | Write a quality gate script for Python, C# and TypeScript | Pin the packages per language, write one script that runs the base gate side by side with one verdict, add the R-level extras, and prove each check fails on a deliberately broken example | quality gate, ruff, mypy, dotnet format, pip-audit, final check | 05 |
