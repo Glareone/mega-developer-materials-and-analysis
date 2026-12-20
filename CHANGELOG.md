@@ -7,11 +7,13 @@ What's done, what's in progress, and what gaps remain. This is the only place th
 ### Done
 
 - **Notes 01 to 03** (2026-12-20) — 01 evidence by risk and kind of change with both lecture figures (ImpossibleBench, EvilGenie and Meta ACH abstracts read, Bezos 2015 letter via search summary only because its PDF could not be read); 02 a ticket for an agent (Cucumber Gherkin pages and Atlassian's blog read, Atlassian's spec-driven guide page returned only navigation); 03 my R1 to R4 against the confidence curve, higher wins.
+- **04 The system-diff skill** (2026-12-20) — overment's `system-diff` 0.3.0 (commit 8c6ea24) read in full, `check.mjs` read and not run, copied unchanged to `.claude/skills/system-diff/` with `SOURCE.md` and the MIT license; the note maps its five layers and six design choices to earlier notes on showing a change; the reminder (note 04) says how to try it on this repo and on three work PRs. Lecturer's demo page not opened. Section 6 added to note 01 (reading a PR from broad to narrow, system diff figure).
+- **Review flow figure** (2026-12-20) — principles, sources and boundaries added as section 6 of W3 L3 03 (with the tie-break flow for reviewer against author) and as a bullet in Lecture 5: 11; my `review-loop` skill has the round cap and nit pushback but no rule for a file another agent edits or for a one-way door going to a person, left unchanged; the S03E01 feasibility matrix is not in my notes and is marked unverified.
 - **Navigation** (2026-12-20) — folder README, root grid row, a "Gating, guardrails, confidence and trust" group in the SDLC section, links in the guardrails, governance and where-to-find tables, the S03E04 reference-setup table, the reminder and its index row, and back-links from W3 L1 03, 04, 06, W3 L2 03 to 06 and W3 L3 05.
 
 ### Gaps
 
-- Not yet noted: the agentic lab and its clips (VMPal and alternatives next to my Docker `sbx` and Pi notes, Playwright clips for before and after), system diff, the review flow, quality gates (the Kody validate workflow).
+- Not yet noted: the agentic lab and its clips (VMPal and alternatives next to my Docker `sbx` and Pi notes, Playwright clips for before and after), the review flow, quality gates (the Kody validate workflow).
 - Unverified: Amazon 2015 letter wording (PDF unreadable here), Claude 3.7 Sonnet system card special-casing passage, Atlassian spec-driven guide page, VMPal and alternatives (prices and features seen on a fetched page only).
 - The Gherkin and R-level mapping in notes 02 and 03 is my own proposal and is not tested on a real ticket.
 

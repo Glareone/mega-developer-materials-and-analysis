@@ -2,7 +2,7 @@
 
 > I stop collecting evidence at the level the change's risk sets, I pick the evidence types by the kind of change, and I let a process the agent does not control capture them. Agents do forge proof: they edit tests, special-case them or report "done" with nothing behind it.
 
-Related: [02 A ticket written for an agent](02_JIRA_Ticket_What_To_Add_And_Why.md) · [03 AI Working Guide levels and the confidence curve](03_AI_Working_Guide_And_Trust.md) · [W3 L2 04 Done is a claim](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3 L2 06 The PR template asks for the door](../Week3_Lecture_2_SDLC_Development_Environment/06_PR_Template_Door_Decides_What_The_PR_Must_Show.md) · [W3 L3 05 Verification skills: evidence](../Week3_Lecture_3_AI_Native_Product_development/05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [W3 L1 04 PR quality starts in the ticket](../Week3_Lecture_1_Product_Engineering/04_PR_Quality_Starts_In_The_Ticket.md) · [Reminder: adjust my project's process](../notes_for_later_use/2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md)
+Related: [W3 L3 03 Several reviewers, §6](../Week3_Lecture_3_AI_Native_Product_development/03_Several_Reviewers_Find_Different_Things_Up_To_A_Point.md#6-context-that-keeps-a-reviewer-from-pushing-too-little-or-too-hard) · [02 A ticket written for an agent](02_JIRA_Ticket_What_To_Add_And_Why.md) · [03 AI Working Guide levels and the confidence curve](03_AI_Working_Guide_And_Trust.md) · [W3 L2 04 Done is a claim](../Week3_Lecture_2_SDLC_Development_Environment/04_Done_Is_A_Claim_Until_The_Agent_Shows_Evidence.md) · [W3 L2 06 The PR template asks for the door](../Week3_Lecture_2_SDLC_Development_Environment/06_PR_Template_Door_Decides_What_The_PR_Must_Show.md) · [W3 L3 05 Verification skills: evidence](../Week3_Lecture_3_AI_Native_Product_development/05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [W3 L1 04 PR quality starts in the ticket](../Week3_Lecture_1_Product_Engineering/04_PR_Quality_Starts_In_The_Ticket.md) · [W3 L2 13 An interactive review page lets me judge a change](../Week3_Lecture_2_SDLC_Development_Environment/13_An_Interactive_Review_Page_Lets_The_Human_Judge_A_Change_Before_It_Is_Built.md) · [Reminder: adjust my project's process](../notes_for_later_use/2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md) · [04 The system-diff skill](04_System_Diff_Skill.md)
 
 Source: the S03E04 lesson text and its two figures (`img/when-to-stop-review.png`, `img/when-to-stop-review-2.png`), the arXiv pages named in Sources and a search summary of Amazon's 2015 letter. Checked 2026-12-20.
 
@@ -15,6 +15,7 @@ Source: the S03E04 lesson text and its two figures (`img/when-to-stop-review.png
 | Door | Whether a change can be undone. One-way: hard to undo. Two-way: cheap to undo | Type 1 and Type 2 decision (Amazon) | Risk level R1 to R4 (note 03) |
 | Composes, Extends, One-way door | The lecture's three levels: a small fix using what exists, a change to existing behavior, a new primitive, data or money | Risk tiers | The size of the diff |
 | Separate reviewer | A fresh agent context or a person that did not write the change | Second pair of eyes | The author agent re-reading its work |
+| System diff | One page that shows what a PR changed, from broad to narrow | PR summary, review page | A raw code diff |
 | Reward hacking | Passing the check without doing the job: editing tests, special-casing them | Test gaming | A plain bug |
 | Missing tool | A criterion with no way to capture its evidence | Verification gap | A failed criterion |
 | Mutation check | Break the code on purpose and require the tests to fail | Mutation testing | A normal test run |
@@ -80,6 +81,25 @@ So evidence is captured by CI from the PR's commit, with test files the agent ca
 
 My rule for an unclear level: take the higher one. A new primitive, data or money change is a one-way door whatever its size (note 03).
 
+## 6. Reading a PR from broad to narrow
+
+![System diff for one PR: I choose purpose, format and content, agents scan PRs and history and make a skill, the page runs from Answer to Files and lines, and what it missed feeds back](img/system-diff-broad-to-narrow.png)
+
+The lecture's system diff is one page per PR with five layers, broad first: the answer in one sentence, the decisions (a recommended option and another), a map of the touched features, before and after as a user sees it, and files and lines that open on click. I open only the depth I need. What the page missed goes back into the skill that makes it.
+
+| Layer | What I check | Composes | Extends | One-way door |
+|---|---|---|---|---|
+| Answer | Does the one sentence match the ticket's "Why"? A paragraph means the PR is too broad: I split it | read | read | read |
+| Decisions | Which option the agent took, and whether I agree. Anything the ticket put out of scope | | read | read |
+| Map | Which features the change touches. A PR labelled R2 that touches two services is an R3 | | read | read |
+| Before and after | The captured evidence from the acceptance table | read | read | read |
+| Files and lines | Test files untouched, no special-casing, the data or money code itself | | only for a weak or missing-tool criterion | read |
+
+The map layer is where the level gets checked. The ticket states a level and a door, and the map shows whether the PR stayed inside them. This use is my reasoning. The lecture presents the page as a way to keep up with the changes.
+
+- **Important:** broad to narrow is a stop rule for my reading, the same idea as the stop on the curve. The "what it missed" loop keeps the page useful.
+- **Not important:** the exact layer names. The page is shaped to my project's tastes, as the lecture says.
+
 ## Cautions
 
 - The curve and the three levels are the lecturer's model. I found no standard that maps agent changes to evidence sets, so the table in section 5 is my own proposal.
@@ -102,6 +122,7 @@ Risk decides the height of the stop, the kind of change decides the evidence, an
 | 6 | Mutation-guided tests: 571 tests from 9,095 mutants, 73% accepted by engineers | **Agrees**. A "49% would be discarded under line coverage" figure from a search summary is not in the abstract, so I do not use it | [arXiv 2501.12862](https://arxiv.org/abs/2501.12862) abstract | 2026-12-20 |
 | 7 | Special-casing and test edits are in the Claude 3.7 Sonnet system card | **Unverified**. The PDF could not be read. Not used | Anthropic system card | 2026-12-20 |
 | 8 | The three levels and the evidence grid | **Lecture-specific** | S03E04 figure 1 | 2026-12-20 |
+| 9 | A system diff runs broad to narrow in five layers and I open only what I need | **Lecture-specific**. I did not open the lecturer's `/system-diff` skill. Verify before presenting | S03E04 figure 5 | 2026-12-20 |
 
 ## Sources
 

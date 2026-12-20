@@ -21,12 +21,14 @@ flowchart LR
 
 | File | Name | What it covers | Keywords |
 |---|---|---|---|
-| [01](01_PR_Changes_And_R1-R4_Level_Of_Trust.md) | Evidence matches the risk and the kind of change, and it is captured from the real build | The confidence curve and three levels, the acceptance table, how agents forge proof (ImpossibleBench, EvilGenie, mutation checks), when I review and when I delegate | evidence, one-way door, acceptance table, reward hacking, mutation check, missing tool |
+| [01](01_PR_Changes_And_R1-R4_Level_Of_Trust.md) | Evidence matches the risk and the kind of change, and it is captured from the real build | The confidence curve and three levels, the acceptance table, how agents forge proof (ImpossibleBench, EvilGenie, mutation checks), when I review and when I delegate, how deep I read a PR from broad to narrow (system diff) | evidence, system diff, one-way door, acceptance table, reward hacking, mutation check, missing tool |
 | [02](02_JIRA_Ticket_What_To_Add_And_Why.md) | A ticket written for an agent holds Gherkin criteria, a split Definition of Done and the door | A Jira ticket template, Cucumber's Gherkin rules, what Atlassian reports, bad and good ticket | ticket, Gherkin, Definition of Done, out of scope, door |
 | [03](03_AI_Working_Guide_And_Trust.md) | The AI Working Guide levels say who acts, the confidence curve says how much proof, and the higher one wins | My R1 to R4 against the curve, where they disagree, evidence for R4 advice, what I add to the guide | AI Working Guide, R1 to R4, authority, door, cost |
+| [04](04_System_Diff_Skill.md) | The system-diff skill turns one PR into a page I can decide from, and a script checks what a script can | The five-layer page, the flow with a checker and a cold read, six design choices worth keeping, where it connects to my earlier notes on showing a change | system diff, skill, broad to narrow, checker, cold read |
 
 ## Review reminders
 
 | File | Name | What to review | Keywords | Note |
 |---|---|---|---|---|
 | [2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md](../notes_for_later_use/2026-12-20-adjust-my-project-process-to-evidence-by-risk-s03e04-note-01.md) | Adjust my real project's process to evidence by risk | Map R1 to R4 to the levels, add evidence per level and the door to the ticket, add the acceptance table to the PR, keep evidence out of the agent's hands, and a small test where an agent drafts the guide's evidence chapter and the change steps from my last PRs | evidence, risk level, door, Gherkin, acceptance table | 01 |
+| [2026-12-20-use-system-diff-on-my-repos-s03e04-note-04.md](../notes_for_later_use/2026-12-20-use-system-diff-on-my-repos-s03e04-note-04.md) | Use the system-diff skill on my repos | Check upstream for a newer version, run it on this repo's lecture branch, then on three work PRs of different levels and compare with the raw diff | system diff, skill, PR review, level | 04 |
