@@ -2,7 +2,7 @@
 
 > A released feature leaves traces in logs, webhooks, scheduled scans, sales transcripts and support channels. Evals in CI and cost reports cover what I expected. Real-use signals show what I did not, and I only keep a source when I can say which decision it changes.
 
-Related: [01 Friction loop](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [02 Weekly night run](02_Weekly_Night_Run_Proposes_What_To_Delete.md) · [W2 L5 01 G-Eval and metrics](../Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md) · [W2 L5 04 Local eval stack](../Week2_Lecture_5_Agent_Reliability/04_Local_Eval_Stack_With_Only_The_Judge_Endpoint_Exposed.md) · [Reminder: audit my signals](../notes_for_later_use/2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md) · [Reminder: triage and injection](../notes_for_later_use/2026-12-27-triage-signals-with-an-agent-and-resist-injection-s03e05-note-03.md)
+Related: [01 Friction loop](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [02 Weekly night run](02_Weekly_Night_Run_Proposes_What_To_Delete.md) · [04 Signal to reply](04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [W2 L5 01 G-Eval and metrics](../Week2_Lecture_5_Agent_Reliability/01_GEval_Scores_Rubrics_Code_Checks_Come_First.md) · [W2 L5 04 Local eval stack](../Week2_Lecture_5_Agent_Reliability/04_Local_Eval_Stack_With_Only_The_Judge_Endpoint_Exposed.md) · [Reminder: audit my signals](../notes_for_later_use/2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md) · [Reminder: triage and injection](../notes_for_later_use/2026-12-27-triage-signals-with-an-agent-and-resist-injection-s03e05-note-03.md)
 
 Source: the S03E05 lesson, section "Signals", and its figure (the slide below). Anthropic's evals post, its multi-agent research post and the OpenTelemetry GenAI conventions read in full 2026-12-27. Vendor observability pages and the deep research benchmarks from search summaries.
 
@@ -20,7 +20,7 @@ Source: the S03E05 lesson, section "Signals", and its figure (the slide below). 
 
 I run evals in CI and I keep two reports, how well the agent works and what its calls cost. That covers what I thought to test. I want to know what else tells me how the product behaves after release, and how to pick sources that help instead of piling up.
 
-## 2. The lesson's picture
+## 2. The lesson's two pictures
 
 ![The released feature leaves traces. They flow into signal sources: system logs, webhooks (events from other services), heartbeats (scheduled scans), transcripts (sales meetings) and support channels (user feedback). Signals go to the teams: engineering, product, marketing and sales. A red line returns feature requests from the teams to the released feature.](img/signals.png)
 
@@ -29,8 +29,18 @@ I run evals in CI and I keep two reports, how well the agent works and what its 
 - The loop closes in red: the signal ends as a request on the feature, not as a dashboard.
 - Logs are one of five boxes, and user feedback is another.
 
+The second slide shows who holds which signal.
+
+![Teams: management gives vision and priorities and needs results and trends. The product manager gives direction and user feedback and needs detailed user activity. Marketing gives social media feedback and needs upcoming features. Sales gives requests and reasons not to buy and needs product facts and numbers. Arrows between them carry vision and priorities, results and trends, what is coming and why, and customer words and lost deals. A red arrow, evidence, context and needs, goes to engineering plus agents. They produce product improvements for customers and internal tools for teams. A dashed line, back into use, returns both to the teams.](img/signals-2.png)
+
+**Important**
+- Every team gives something and needs something, so a signal I do not collect may sit with product, marketing, sales or management.
+- Management gives vision and priorities and needs results and trends. That is the filter for which signal I act on.
+- Evidence, context and needs flow in red to engineering and agents. They produce improvements for customers and internal tools for teams.
+- The dashed line closes the loop: what ships goes back to the teams as a new signal.
+
 **Not important**
-- The order of the five sources and of the four teams.
+- The order of the sources and teams, and which team sits on which side.
 
 ## 3. My sources and what each answers
 
@@ -43,6 +53,7 @@ I run evals in CI and I keep two reports, how well the agent works and what its 
 | Heartbeats | Is the feature still doing what its agreement says? | High, my own scan | Fix, change the agreement, switch off | To check |
 | Support and user feedback | What hurts, in the user's words? | Low to medium, text from outside | A friction entry, see [01](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | To check |
 | Sales transcripts | What stops people from buying? | Medium, second-hand | A feature request | To check |
+| Management context | What must the product achieve, and are results moving? | High, internal | Which signal I act on first | To check |
 
 ## 4. Why one source is not enough
 
@@ -54,9 +65,8 @@ Anthropic compares six methods and says the most effective teams combine them.
 | Production monitoring | Shows real behavior | Reactive | After launch |
 | A/B testing | Measures real outcomes | Slow, "only tests changes you deploy" | With enough traffic |
 | User feedback | Direct | "Sparse and self-selected" | Ongoing |
-| Manual transcript review | Builds intuition for failure modes | Takes time, does not scale | Ongoing |
 
-Two more points from the same post. "An eval at 100% tracks regressions but provides no signal for improvement." And a grader cannot be trusted until I read the transcripts and grades from many trials. So logs and user feedback are peers, and neither is enough alone.
+Two more points from the same post. "An eval at 100% tracks regressions but provides no signal for improvement." And a grader cannot be trusted until I read the transcripts and grades from many trials. Manual transcript review builds intuition for failure modes, but it takes time and does not scale. So logs and user feedback are peers, and neither is enough alone.
 
 ## 5. Traces need a convention, and content is opt-in
 
@@ -95,24 +105,19 @@ Researchers warn about the output. ReportBench found statement hallucination (a 
 
 1. It answers one question I can write down.
 2. I know its trust level, and untrusted text never goes to an agent with write or send rights (see the triage reminder).
-3. A person or agent owns reading it, and I know the decision it changes.
+3. A person or agent owns reading it, and I know the decision it changes. A source that fails this point is noise, and I drop it, as in [02](02_Weekly_Night_Run_Proposes_What_To_Delete.md).
 4. It is compared with the agreement for the feature, so that "18% came back" means something (the lesson's feature track).
 5. I know what it stores and for how long.
 
-A source that fails the third point is noise, and I drop it, as in [02](02_Weekly_Night_Run_Proposes_What_To_Delete.md).
-
 ## Cautions
 
-- **Logs are reactive.** I see a failure after it happened, and the log does not say why.
-- **Feedback is a thin sample.** It covers failures loud enough to be reported.
-- **A passing eval can mislead.** It measures my cases, so I read real traces as well.
+- **Each source is partial.** Logs are reactive and do not say why, feedback is a thin sample, and a passing eval measures only my cases.
 - **Capturing content is a privacy decision.** I set it before I turn tracing on.
-- **Vendor guides sell their tools.** The online-eval claims below come from them.
-- **A research agent can invent a source.** Every proposed signal needs a link I open.
+- **Vendor guides sell their tools, and a research agent can invent a source.** I open every link behind a claim.
 
 ## Summary
 
-CI evals and the two reports are the base. A scout agent proposes the sources, and I check them. I add real-run traces, a regular read of transcripts, scheduled scans and the non-engineering sources, and I give each a question, a trust level and a decision.
+CI evals and the two reports are the base. A scout agent proposes more sources and I check them. Each source gets a question, a trust level and a decision.
 
 ## Open questions
 
@@ -125,7 +130,7 @@ CI evals and the two reports are the base. A scout agent proposes the sources, a
 
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
-| 1 | Signals come from logs, webhooks, heartbeats, transcripts and support channels, and reach all teams | **Agrees** with the lesson's own figure | S03E05 lesson | 2026-12-27 |
+| 1 | Signals come from logs, webhooks, heartbeats, transcripts and support channels, and reach all teams | **Agrees** with the lesson's two figures | S03E05 lesson | 2026-12-27 |
 | 2 | Automated evals, production monitoring, A/B tests, feedback and transcript review complement each other | **Agrees**, published 2026-01-09 | [Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | 2026-12-27 |
 | 3 | An eval at 100% gives no signal for improvement | **Agrees** | same | 2026-12-27 |
 | 4 | Logs and user feedback are equally important | **Agrees in part**: both are listed as partial, neither is enough alone | same | 2026-12-27 |
