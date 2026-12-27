@@ -70,6 +70,16 @@ Alternatives when the cloud does not fit: a self-hosted environment (my runner i
 3. A weekly schedule, at a minute that is not the hour, for example `7 2 * * 1` in UTC.
 4. Check, in this order: the skill loads, the analyzers run, the run can create a draft PR or issue, the setup stays under five minutes, and the report reaches me.
 
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) | The three kinds of deletion proposal and the evidence for each |
+| [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | Review dates for guardrails |
+| [W3 L4 05 Quality gate by R level](../Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) | The gate every proposal passes |
+| [Reminder: compact my memory file](2026-12-27-compact-my-memory-file-in-the-work-repo-s03e05-note-02.md) | The same idea for one file in my work repository |
+| [Reminder: make my repos self-driven](2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md) | The parts a repository must hold |
+
 ## Open questions
 
 - Does AGENTS.md load in a cloud run through CLAUDE.md, and can the run create a draft PR or issue with `gh api`?

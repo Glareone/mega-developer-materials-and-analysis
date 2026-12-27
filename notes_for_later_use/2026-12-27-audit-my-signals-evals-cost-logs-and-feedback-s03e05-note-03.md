@@ -33,6 +33,15 @@ I run evals in CI and I keep two reports: how well the agent works and what its 
 
 Pass: for at least three of the ten failures I can name the signal that should have caught them, one new eval case exists from a real trace, and every source on my list has a decision attached, and every source the scout proposed has a link I opened.
 
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) | Signal sources, the question each answers, its trust and the decision it changes |
+| [W2 L5 04 Local eval stack](../Week2_Lecture_5_Agent_Reliability/04_Local_Eval_Stack_With_Only_The_Judge_Endpoint_Exposed.md) | Running evals locally with only the judge endpoint exposed |
+| [Reminder: triage and injection](2026-12-27-triage-signals-with-an-agent-and-resist-injection-s03e05-note-03.md) | A read-only triage run and the planted-signal test |
+| [Reminder: make my repos self-driven](2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md) | The parts a repository must hold |
+
 ## Open questions
 
 - Does the cost report separate prompt, completion and tool time?

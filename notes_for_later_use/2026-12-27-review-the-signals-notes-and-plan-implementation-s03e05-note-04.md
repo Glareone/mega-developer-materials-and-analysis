@@ -46,6 +46,16 @@ Each stage needs the one before it, and I stop at a stage when its test fails.
 
 Write a one-page plan with stages 1 to 3 filled in: the first source, the owner of each step, the test and the date. Pass: a person who has not read the notes could start stage 1 from the page.
 
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) | Signal sources and their questions |
+| [S03E05 04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) | The seven-step workflow with a checkable handoff per step |
+| [S03E05 05 When the agent stops](../Week3_Lecture_5_Product_That_Learns_After_Release/05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) | The three-test rule for calling a person |
+| [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | The loop from blocker to fix |
+| [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) | The weekly deletion run |
+
 ## Open questions
 
 - Do I run stages 1 to 3 on this repository's own signals, such as review comments and CI failures, before touching a product?

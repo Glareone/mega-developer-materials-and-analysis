@@ -40,6 +40,16 @@ I want to decide which of these parts my repositories already have, and add the 
 
 Take three real blockers from the last two weeks. Write each as an entry and run the filter. Fix one at its contract and record the decision. Pass: at least two entries pass the filter, the fix needed no workaround in a caller, and the signal is not seen again in two weeks.
 
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | The five-step loop and the entry fields |
+| [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) | The weekly deletion run |
+| [W3 L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) | The entry file that tells an agent where answers live |
+| [W3 L4 03 AI Working Guide and trust](../Week3_Lecture_4_Verify_Outcome/03_AI_Working_Guide_And_Trust.md) | What an agent may do alone and what needs me |
+| [Reminder: weekly compaction and review run](2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md) | A report-only first run |
+
 ## Open questions
 
 - Where do entries live: GitHub issues with a label, a file in the repo, or cards on a board?

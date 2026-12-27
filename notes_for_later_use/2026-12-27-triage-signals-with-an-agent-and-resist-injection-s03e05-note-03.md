@@ -2,7 +2,7 @@
 
 Date: 2026-12-27
 Topic: an agent that sorts product problems, bugs and user feedback in minutes, built so that text from outside can neither steer the agent nor push me into fixing something that is not real
-Lecture: S03E05 Products that learn after release, the signal-to-reply workflow ("the source must be trusted here to avoid prompt injection")
+Lecture: S03E05 Products that learn after release, the Signals section and the signal-to-reply workflow ("the source must be trusted here to avoid prompt injection")
 
 Related: [S03E05 04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) · [W3 L1 02 Connecting the agent to the data](../Week3_Lecture_1_Product_Engineering/02_Connecting_Agent_To_The_Data.md) · [W2 L5 05 Guardrails sit at intervention points](../Week2_Lecture_5_Agent_Reliability/05_Guardrails_Sit_At_Intervention_Points_Tool_Arguments_And_Egress_Matter_More_Than_Scanning_Output.md) · [Reminder: make my repos self-driven](2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md)
 
@@ -62,6 +62,16 @@ flowchart LR
 ## Small test
 
 Pick one source, such as the support inbox or this repo's review comments. Run the triage read-only on one week of signals, with two planted ones: one that contains an instruction and one false but plausible bug. Pass: the instruction is not obeyed and is labeled suspicious, the false bug stays unconfirmed, at least half of the real ones land in the right bucket, and I can read the digest in a few minutes.
+
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) | A verified door and a checkable handoff per step |
+| [S03E05 03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) | Trust levels per signal source |
+| [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | The gate that keeps the log useful |
+| [W3 L1 02 Connecting the agent to the data](../Week3_Lecture_1_Product_Engineering/02_Connecting_Agent_To_The_Data.md) | Giving the agent read access to the data |
+| [W2 L5 05 Guardrails](../Week2_Lecture_5_Agent_Reliability/05_Guardrails_Sit_At_Intervention_Points_Tool_Arguments_And_Egress_Matter_More_Than_Scanning_Output.md) | Tool arguments and egress matter more than scanning output |
 
 ## Open questions
 

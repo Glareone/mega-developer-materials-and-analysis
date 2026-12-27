@@ -57,7 +57,7 @@ The second slide shows who holds which signal.
 
 ## 4. Why one source is not enough
 
-Anthropic compares six methods and says the most effective teams combine them.
+Anthropic lists six methods and says the most effective teams combine them. The table keeps the four I rely on. The other two are manual transcript review and systematic human studies.
 
 | Method | Strength | Weakness (its words) | When |
 |---|---|---|---|
@@ -105,7 +105,7 @@ Researchers warn about the output. ReportBench found statement hallucination (a 
 
 1. It answers one question I can write down.
 2. I know its trust level, and untrusted text never goes to an agent with write or send rights (see the triage reminder).
-3. A person or agent owns reading it, and I know the decision it changes. A source that fails this point is noise, and I drop it, as in [02](02_Weekly_Night_Run_Proposes_What_To_Delete.md).
+3. A person or agent owns reading it, and I know the decision it changes. A source that fails this point is noise, and I drop it, as in the [weekly compaction reminder](../notes_for_later_use/2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md).
 4. It is compared with the agreement for the feature, so that "18% came back" means something (the lesson's feature track).
 5. I know what it stores and for how long.
 
@@ -131,14 +131,14 @@ CI evals and the two reports are the base. A scout agent proposes more sources a
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
 | 1 | Signals come from logs, webhooks, heartbeats, transcripts and support channels, and reach all teams | **Agrees** with the lesson's two figures | S03E05 lesson | 2026-12-27 |
-| 2 | Automated evals, production monitoring, A/B tests, feedback and transcript review complement each other | **Agrees**, published 2026-01-09 | [Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | 2026-12-27 |
+| 2 | Six methods (automated evals, production monitoring, A/B tests, user feedback, manual transcript review, human studies) complement each other | **Agrees**, published 2026-01-09 | [Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | 2026-12-27 |
 | 3 | An eval at 100% gives no signal for improvement | **Agrees** | same | 2026-12-27 |
 | 4 | Logs and user feedback are equally important | **Agrees in part**: both are listed as partial, neither is enough alone | same | 2026-12-27 |
 | 5 | GenAI conventions are in Development status and moved to their own repository | **Agrees** | [semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai) | 2026-12-27 |
 | 6 | Content capture is opt-in, default no content | **Agrees** | same | 2026-12-27 |
 | 7 | Online evals score live traffic without ground truth, and failing traces feed offline datasets | **Unverified**: vendor pages from a search summary. Verify before presenting | [LangChain](https://www.langchain.com/resources/llm-monitoring-observability) | 2026-12-27 |
 | 8 | Implicit signals such as retries or abandonment are useful | **Unverified**: I found little on them | | 2026-12-27 |
-| 9 | A lead agent with parallel subagents suits breadth-first research, at about 15 times the tokens of a chat | **Agrees** with Anthropic's own account, published 2025-06-13. Its 90.2% gain is from its internal eval | [Anthropic multi-agent research](https://www.anthropic.com/engineering/multi-agent-research-system) | 2026-12-27 |
+| 9 | A lead agent with parallel subagents suits breadth-first research, at about 15 times the tokens of a chat. Human testing caught early agents choosing SEO content farms, and simple fact-finding needs one agent with 3 to 10 tool calls | **Agrees** with Anthropic's own account, published 2025-06-13. Its 90.2% gain is from its internal eval | [Anthropic multi-agent research](https://www.anthropic.com/engineering/multi-agent-research-system) | 2026-12-27 |
 | 10 | Deep research outputs contain invented statements and citations, and citation accuracy is about 40% to 79% | **Unverified**: search summaries of two benchmarks. Verify before presenting | [ReportBench](https://arxiv.org/pdf/2508.15804), [DeepTRACE](https://arxiv.org/pdf/2509.04499) | 2026-12-27 |
 | 11 | ChatGPT, Gemini and Grok Deep Research modes suit finding signal sources | **Lecture-specific**: I did not check these products | S03E05 lesson | 2026-12-27 |
 

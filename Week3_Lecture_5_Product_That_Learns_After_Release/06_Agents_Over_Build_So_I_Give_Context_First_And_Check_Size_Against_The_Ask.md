@@ -11,7 +11,7 @@ Source: the S03E05 lesson, section "Synthesis" (root causes, over- and under-eng
 | Term | What it means here | Same thing elsewhere | Not to be confused with |
 |---|---|---|---|
 | Over-engineering | A change larger or wider than the ask needs | Scope creep, gold plating | A thorough fix |
-| Over-Engineering Score (OES) | The agent's changed lines divided by the reference fix's changed lines | Size ratio | A correctness score |
+| Creep ratio (the paper's Over-Engineering Score, OES) | The agent's changed lines divided by the reference fix's changed lines | Size ratio | A correctness score |
 | Creep | Changed lines in files the reference fix did not touch | Out-of-scope change | A related refactor I asked for |
 | Tripwire | A deterministic check during the work that stops it when the diff leaves the plan | Guardrail | A review at the end |
 | Decision record | A short note saying why a change was made | ADR | A commit message |
@@ -62,7 +62,7 @@ flowchart LR
 | Before the code | A plan reviewer says first if the plan is larger than the request. It blocks only on rules the project already states, and anything it adds is advice | Reviewer prompts from agent packages, untested |
 | During | A tripwire compares the diff with the plan: files not named, new dependencies, new abstractions. It stops the run and asks me | My idea, no study found |
 | At review | Size against the ask, the creep ratio and the extras listed in section 2 | Adapted from the paper's metrics |
-| Weekly | The deletion run in [02](02_Weekly_Night_Run_Proposes_What_To_Delete.md) removes what slipped through | Note 02 |
+| Weekly | The deletion run in [02](02_Weekly_Night_Run_Proposes_What_To_Delete.md) proposes deletions for me to review and merge | Note 02 |
 
 Without a reference fix I use the plan as the yardstick: changed lines in files the plan did not name, divided by the lines it planned. This is my adaptation of the paper's creep measure.
 
@@ -75,7 +75,7 @@ The lesson's root-cause slide shows the agent digging through earlier issues, re
 
 ## 6. The cheap first layer, and its limit
 
-The paper's prompt, prepended to the system prompt: "Make the MINIMAL change needed to solve the problem. Do not add tests, documentation, type annotations, error handling, or refactoring unless explicitly requested. Your patch should modify as few lines as possible while correctly resolving the issue." The authors tested it with an agent that could not run tests. In a setup where agents run tests they say the right wording is probably "do not commit unrequested tests", which they did not test.
+The paper's prompt, prepended to the system prompt: "Make the MINIMAL change needed to solve the problem. Do not add tests, documentation, type annotations, error handling, or refactoring unless explicitly requested. Your patch should modify as few lines as possible while correctly resolving the issue." The authors tested it with an agent that could not run tests. In a setup where agents run tests they suggest "do not commit unrequested tests" instead, which they did not test.
 
 ## Cautions
 

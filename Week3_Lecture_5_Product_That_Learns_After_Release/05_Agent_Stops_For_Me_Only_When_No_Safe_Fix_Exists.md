@@ -1,8 +1,8 @@
 # 5. The agent stops for me only when no safe fix exists, and it brings one question that becomes a rule
 
-> Synthesis sorts many check results into fine, agents can fix and needs a decision. I am called only for the last group, and only when a fix would damage the evidence, the feature's completeness or another feature. The rest is delivered semi-automatically through the quality gate.
+> Synthesis sorts many check results into fine, agents can fix and needs a decision. I am called only for the last group, and only when a fix would damage the evidence, the feature's completeness or another feature. The rest is delivered semi-automatically through the quality gate. The rule decides only when I am called because no safe fix exists. It does not remove the confirmation the gate asks for at R3 or the person who must act at R4.
 
-Related: [04 Signal to reply](04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [06 Agents over-build](06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) · [01 Friction loop](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [W3 L3 04 Feature map and evidence](../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3 L4 03 AI Working Guide and trust](../Week3_Lecture_4_Verify_Outcome/03_AI_Working_Guide_And_Trust.md) · [W3 L4 05 Quality gate by R level](../Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) · [Reminder: review the signals notes](../notes_for_later_use/2026-12-27-review-the-signals-notes-and-plan-implementation-s03e05-note-04.md) · [08 Agent disaster recovery](08_Agent_Disaster_Recovery_Is_A_Runbook_Written_Before_The_Incident.md)
+Related: [04 Signal to reply](04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [06 Agents over-build](06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) · [01 Friction loop](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [W3 L3 04 Feature map and evidence](../Week3_Lecture_3_AI_Native_Product_development/04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [W3 L4 03 AI Working Guide and trust](../Week3_Lecture_4_Verify_Outcome/03_AI_Working_Guide_And_Trust.md) · [W3 L4 05 Quality gate by R level](../Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) · [Reminder: review the signals notes](../notes_for_later_use/2026-12-27-review-the-signals-notes-and-plan-implementation-s03e05-note-04.md) · [08 Agent disaster recovery](08_Agent_Disaster_Recovery_Is_A_Runbook_Written_Before_The_Incident.md) · [W3 L5 07 Returning signal](07_Returning_Signal_Reopens_The_Fix_And_I_Link_Fixes_To_Find_The_Root_Cause.md) · [W3 L5 10 Repeated misses become enforcement](10_Repeated_Misses_Become_Enforcement_And_Only_A_Required_Check_Cannot_Be_Skipped.md)
 
 Source: the S03E05 lesson, sections "Synthesis" and "Decisions", and its synthesis figure. Anthropic's "Building effective agents" read in full and two arXiv abstracts (preprints, October 2026) read 2026-12-27.
 
@@ -34,7 +34,7 @@ A check can return dozens of results. If every one reaches me I become the bottl
 
 ## 3. My rule for calling a person
 
-A person is called when a decision is a must and no simple, effective fix exists that leaves all three things below untouched.
+A person is called when a decision is a must and no simple, effective fix exists that leaves all three things below untouched. R3 confirmation and R4 action stay as [the quality gate](../Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) sets them.
 
 | Test | How I check it | If it fails |
 |---|---|---|

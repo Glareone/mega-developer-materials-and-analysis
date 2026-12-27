@@ -2,7 +2,7 @@
 
 > A quick fix can close a symptom and leave the cause. When the problem comes back in a new form, I do not fix it the same way. The agent finds the earlier fix, links the two, looks for the single cause behind both, and waits for me before it builds the better solution. The proof that it worked is that the signal goes quiet.
 
-Related: [05 When the agent stops](05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) · [06 Agents over-build](06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) · [01 Friction loop](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [04 Signal to reply](04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [Reminder: a simplicity check](../notes_for_later_use/2026-12-27-add-a-simplicity-check-to-my-agent-workflow-s03e05-note-06.md)
+Related: [05 When the agent stops](05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) · [06 Agents over-build](06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) · [01 Friction loop](01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [04 Signal to reply](04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [Reminder: a simplicity check](../notes_for_later_use/2026-12-27-add-a-simplicity-check-to-my-agent-workflow-s03e05-note-06.md) · [W3 L5 09 Where the lesson goes](09_Every_Activity_Ends_With_Where_Did_The_Lesson_Go.md)
 
 Source: the S03E05 lesson, "Synthesis" and its second figure. Sentry's issue-status docs (updated 2026-12-08), Sentry's recurrence cookbook and Datadog's regression docs read 2026-12-27. One reopened-bugs study from its abstract.
 
@@ -39,7 +39,7 @@ Hard problems often get a quick fix that covers one case. If the problem returns
 | Notice that it came back | A watched signal tied to the earlier fix | Sentry marks a resolved issue that returns as Regressed, and a plain Resolve counts any later event as one. Resolving by release tells it which versions are expected noise. Datadog tags a regression the same way |
 | Find the earlier fix | Fix records, issue links, the resolving commit, and a search by the same files and error | Sentry's activity history shows when and how an issue was resolved. A cookbook agent then runs `git log` from the resolving commit over the same files. It works only if the repository is connected and the fix was resolved through a commit or pull request |
 | Link a return in a new form | A match on cause, not only on error text | The Sentry page does not say how events are grouped into the same issue, so a changed form may arrive as a new issue and the link is my job |
-| Propose one better fix | Both symptoms reproduced, the earlier decision read, the cause stated | The cookbook agent opens a pull request for one to three files or comments instead. It treats the symptom, so my loop adds the approval step |
+| Propose one better fix | Both symptoms reproduced, the earlier decision read, the cause stated | The cookbook agent opens a pull request that changes one to three files, or posts comments. It treats the symptom, so my loop adds the approval step |
 
 ## 4. The loop
 
@@ -66,7 +66,7 @@ flowchart TD
 | Cause | A reproduction of each symptom passes with the new fix, and the old fix's reproduction still passes |
 | Approval | A fix that would undo an earlier decision is a case for me, as in [05](05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) |
 | Size | The new fix is checked against the ask, as in [06](06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) |
-| Quiet | No new events for a period I set, such as four weeks |
+| Quiet | No new events for a period I set, such as four weeks, **and** the signal was still being collected, **and** the affected behavior was used in that period (a usage count or a synthetic check). Silence alone is not evidence |
 
 ## Cautions
 
@@ -96,7 +96,6 @@ I record every complex fix, watch its signal, and when it returns I have the age
 | 4 | Sentry groups a changed form of an error as a new issue | **Unverified**: the status page does not describe grouping, and I did not read the grouping page | | 2026-12-27 |
 | 5 | A regressed issue can start an agent that finds the original fix through history and opens a pull request for small fixes | **Agrees**, a vendor cookbook, undated | [Sentry cookbook](https://sentry.io/cookbook/regressed-issue-to-pr-cursor/index.md) | 2026-12-27 |
 | 6 | Bugs are reopened for four main reasons across 47 JIRA projects | **Agrees**: abstract, preprint | [arXiv 2202.08701](https://arxiv.org/abs/2202.08701) | 2026-12-27 |
-| 7 | A large share of fixed bugs needs more than one attempt | **Unverified**: from a search summary, the paper page returned an error. Verify before presenting | | 2026-12-27 |
 
 ## Sources
 

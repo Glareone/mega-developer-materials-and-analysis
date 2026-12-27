@@ -10,7 +10,7 @@ I want to get back to this on Monday or Tuesday and change how I work in my work
 
 ## The problem
 
-My `Memory.md` in the work repository doubles as a changelog and has become too large. A loop that only adds makes agents worse, because they struggle to find the current state among history (the lesson's "deleting is as important as adding"). This knowledge base has the same shape: its `CHANGELOG.md` is about 181 KB in 560 lines and 17 sections, each with a long Done list and a short Gaps list.
+My `Memory.md` in the work repository doubles as a changelog and has become too large. A loop that only adds makes agents worse, because they struggle to find the current state among history (the lesson's "deleting is as important as adding"). This knowledge base has the same shape: its `CHANGELOG.md` is over 180 KB in more than 560 lines and 17 sections, each with a long Done list and a short Gaps list.
 
 ## The idea
 
@@ -31,6 +31,14 @@ My `Memory.md` in the work repository doubles as a changelog and has become too 
 ## Small test
 
 Give an agent the compacted file and one real task. Pass: it finds the open gaps and the relevant decision without opening the archive, and the file read costs clearly fewer tokens than before.
+
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) | Why code and notes pile up, and the weekly run that proposes deletions |
+| [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | The loop that only adds rules makes agents worse, so every guardrail gets a review date |
+| [W3 L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) | Keeping the agent's entry file short and pointing to the rest |
 
 ## Open questions
 

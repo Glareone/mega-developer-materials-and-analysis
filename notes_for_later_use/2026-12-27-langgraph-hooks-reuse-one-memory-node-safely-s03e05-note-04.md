@@ -24,16 +24,18 @@ My case, writing API calls and agent answers to the same memory node, probably u
 flowchart LR
     A["API request"] --> W["One memory writer:<br/>deterministic key, upsert"]
     B["before_agent hook"] --> W
-    C["after_model hook:<br/>the agent answer"] --> W
+    C["after_agent hook:<br/>the completed answer"] --> W
     W --> R[("Redis store")]
     style W fill:#2a7,stroke:#2a7,color:#fff
 ```
+
+`after_model` runs after every model response, including one that only asks for a tool, so it would store intermediate entries. `after_agent` runs once, when the agent has finished, so only the completed answer is written.
 
 ## Principles from the LangChain docs
 
 | Principle | Why it matters here | Source |
 |---|---|---|
-| A node re-runs from the start on retry or resume, so side effects must be safe to repeat. Use idempotency keys, upserts or read-before-write | A replayed node would write the same memory twice | [Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api), [fault tolerance](https://docs.langchain.com/oss/python/langgraph/fault-tolerance) |
+| A node re-runs from the start on retry or resume, so side effects must be safe to repeat. Use idempotency keys and an atomic conditional write or an idempotent upsert. A separate read followed by a write still races when the API path and the agent path both see the entry absent | A replayed node would write the same memory twice | [Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api), [fault tolerance](https://docs.langchain.com/oss/python/langgraph/fault-tolerance) |
 | The key must be durable before the effect runs, and missing local state is not proof the effect did not happen | Build the key from the request id and the role, not from a random id | fault tolerance |
 | Move non-idempotent effects out of retryable nodes, or into a separate node | A write that cannot be repeated does not belong next to a retried model call | fault tolerance, [interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) |
 | Keep each middleware focused on one thing, think about order, unit test it alone | Memory writing, PII removal and summarization are three hooks, not one | [Custom middleware](https://docs.langchain.com/oss/python/langchain/middleware/custom) |
@@ -55,6 +57,14 @@ The docs' own memory example writes with a random `uuid7()` key inside a node. U
 ## Small test
 
 Force a retry of the node after the Redis write and send one request. Pass: Redis holds one entry per request and role, the hook order matches what I wrote down, and a write failure does what I decided.
+
+Where the topic already appears:
+
+| Where | What it holds |
+|---|---|
+| [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) | Why feedback loops need reliable, repeatable writes |
+| [W2 L5 05 Guardrails](../Week2_Lecture_5_Agent_Reliability/05_Guardrails_Sit_At_Intervention_Points_Tool_Arguments_And_Egress_Matter_More_Than_Scanning_Output.md) | Where checks sit on the path of a call, which is where hook order matters |
+| [Reminder: make my repos self-driven](2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md) | The parts a repository must hold |
 
 ## Open questions
 

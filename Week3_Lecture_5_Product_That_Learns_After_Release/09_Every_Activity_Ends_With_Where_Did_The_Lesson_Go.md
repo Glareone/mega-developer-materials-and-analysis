@@ -11,7 +11,7 @@ Source: the S03E05 lesson, "Feedback loops". Anthropic's evals post read in full
 | Term | What it means here | Same thing elsewhere | Not to be confused with |
 |---|---|---|---|
 | Feedback loop | The path from what happened to a place that changes how the next piece of work goes | Learning loop | A dashboard |
-| Product memory | In the lesson, one destination: decisions made by people. I use the word for every place the next activity reads from: feature map, vision, decision records, knowledge base, eval cases and agent context | Product knowledge | The agent's chat history |
+| Product memory | In the lesson, one of five destinations: decisions made by people. I also use the word for the right side of my picture, the places the next activity reads from: decision records, knowledge base, eval cases, agent context and vision. The feature map sits on the changes side | Product knowledge | The agent's chat history |
 | Feature map | One entry per feature with its links to other features | Capability map | A list of files |
 | Decision record | A short note of a decision a person made and why | ADR | A commit message |
 | Eval case | A saved check built from a failure that may return | Regression test | A one-off manual check |
@@ -90,7 +90,7 @@ The PR template is the door for this, as in [W3 L2 06](../Week3_Lecture_2_SDLC_D
 - **Outside text does not write to memory.** A lesson drawn from a support ticket or a transcript is outside text. AGENTS.md and decision records are the most trusted files, so an agent proposes the change and I approve it.
 - **Repeated guidance becomes enforcement.** If the same lesson is written twice, it becomes a check, as in [01](01_Friction_Loop_Turns_Blockers_Into_Fixes.md).
 - **A skip is allowed.** Most activities teach nothing new, and a loop that writes every time fills the memory with noise.
-- **Memory is kept small.** The weekly pass from [02](02_Weekly_Night_Run_Proposes_What_To_Delete.md) also removes notes that no longer help.
+- **Memory is kept small.** The weekly pass in the [compaction reminder](../notes_for_later_use/2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md) also prunes notes that no longer help.
 - **A person decides what changes direction.** The vision and a decision record are mine, as in [05](05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md).
 
 ## Cautions

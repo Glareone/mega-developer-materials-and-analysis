@@ -2,7 +2,7 @@
 
 > When an agent is blocked by my repo, I log it once with a strict filter, route it to the owner, fix the contract instead of working around it, and measure the signal again. The practice rests on OpenAI's engineering account and open-source tools. No study I found tests friction logs.
 
-Related: [W3 L3 10 Feedback structures for agents](../Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md) · [W3 L3 08 Product engineer position](../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W3 L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [W3 L4 03 AI Working Guide and trust](../Week3_Lecture_4_Verify_Outcome/03_AI_Working_Guide_And_Trust.md) · [W3 L4 05 Quality gate by R level](../Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) · [W2 L5 14 Replay is evidence](../Week2_Lecture_5_Agent_Reliability/14_Replay_Is_Evidence_Only_As_A_Controlled_Experiment_One_Changed_Thing_A_Placebo_Edit_Stubbed_Tools_And_Counts_And_A_Confirmed_Fix_Becomes_A_Regression_Case.md) · [S03E05 07 Returning signal](07_Returning_Signal_Reopens_The_Fix_And_I_Link_Fixes_To_Find_The_Root_Cause.md) · [W3 L5 10 Repeated misses become enforcement](10_Repeated_Misses_Become_Enforcement_And_Only_A_Required_Check_Cannot_Be_Skipped.md)
+Related: [W3 L3 10 Feedback structures for agents](../Week3_Lecture_3_AI_Native_Product_development/10_Feedback_Structures_For_Agents.md) · [W3 L3 08 Product engineer position](../Week3_Lecture_3_AI_Native_Product_development/08_Product_Engineer_Position_Within_Organization.md) · [W3 L2 02 AGENTS.md is a map](../Week3_Lecture_2_SDLC_Development_Environment/02_AGENTS_md_Is_A_Map_Without_A_Hard_Line_Cap.md) · [W3 L4 03 AI Working Guide and trust](../Week3_Lecture_4_Verify_Outcome/03_AI_Working_Guide_And_Trust.md) · [W3 L4 05 Quality gate by R level](../Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) · [W2 L5 14 Replay is evidence](../Week2_Lecture_5_Agent_Reliability/14_Replay_Is_Evidence_Only_As_A_Controlled_Experiment_One_Changed_Thing_A_Placebo_Edit_Stubbed_Tools_And_Counts_And_A_Confirmed_Fix_Becomes_A_Regression_Case.md) · [S03E05 07 Returning signal](07_Returning_Signal_Reopens_The_Fix_And_I_Link_Fixes_To_Find_The_Root_Cause.md) · [W3 L5 10 Repeated misses become enforcement](10_Repeated_Misses_Become_Enforcement_And_Only_A_Required_Check_Cannot_Be_Skipped.md) · [W3 L5 02 Weekly night run](02_Weekly_Night_Run_Proposes_What_To_Delete.md) · [W3 L5 03 Signals](03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) · [W3 L5 04 Signal to reply](04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [W3 L5 05 When the agent stops](05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) · [W3 L5 08 Agent disaster recovery](08_Agent_Disaster_Recovery_Is_A_Runbook_Written_Before_The_Incident.md)
 
 Source: the S03E05 lesson text (Feedback loops), Kody's `friction-log.md`, `harness-engineering.md`, `file-friction` skill, ADR 0056, issue 2966 and PR 2986 read through `gh` on `main`, OpenAI's harness-engineering post, the papercuts repositories, and one arXiv abstract. Checked 2026-12-27.
 
@@ -38,12 +38,12 @@ flowchart LR
     style F fill:#2a7,stroke:#2a7,color:#fff
 ```
 
-- **Important:** the last step. A merged fix is not the end: the loop is closed when the signal is measured again and stays quiet (lecturer's rule, section 6).
+- **Important:** the last step. A merged fix is not the end: the loop is closed when the signal is measured again and stays quiet (the lesson's last step, which no tool in section 6 covers).
 - **Not important:** the tool that holds the entries. Kody, a markdown file and a JSONL ledger all work.
 
 ## 3. What an entry holds
 
-Kody's issue 2966 used five fields. I copy them, because the next agent must be able to act without my session.
+Kody's current friction log files each entry as a card on a factory board with nightly triage. Its issue 2966, from October 2026 and labeled `friction`, used five fields. I copy them, because the next agent must be able to act without my session.
 
 | Field | Content in the Kody example (shortened) |
 |---|---|
@@ -104,12 +104,12 @@ My own reasoning, not from the lecture.
 
 - The evidence is thin. OpenAI describes the practice, and the tools are young. I found no study that tests friction logs.
 - An entry can carry words from an untrusted source. The lesson says to keep prompt injection in mind, so an entry holds facts and reproduction steps, not instructions.
-- A loop that only adds rules makes agents worse. Every guardrail I add gets a review date, and I remove what no longer fires.
+- A loop that only adds rules makes agents worse. Every guardrail I add gets a review date. At that date I check whether the invariant it protects still matters. A quiet guardrail may be quiet because it works, so I remove one only when its invariant is gone.
 - Too many entries bury the real ones. The gate is what keeps the log useful.
 
 ## Summary
 
-A friction loop has five steps: catch, filter, route, fix at the contract, measure. The sources give me the first four. The fifth I add: I close the loop only when the signal goes quiet, and I delete the guardrail when it no longer fires.
+A friction loop has five steps: catch, filter, route, fix at the contract, measure. The sources give me the first four. The fifth I add: I close the loop only when the signal goes quiet, and I remove a guardrail only when the invariant it protects no longer matters, not because it stopped firing.
 
 ## Open questions
 
@@ -128,9 +128,8 @@ A friction loop has five steps: catch, filter, route, fix at the contract, measu
 | 6 | A recurring doc-gardening agent works like garbage collection on stale docs | **Agrees** | same page | 2026-12-27 |
 | 7 | Log only what is reproducible and fixable in the repo | **Agrees** for the open-seo skill. It is one project's rule | [SKILL.md](https://raw.githubusercontent.com/every-app/open-seo/main/.agents/skills/papercuts/SKILL.md) | 2026-12-27 |
 | 8 | 90.5% of misalignment episodes cost effort and trust | **Agrees**, from the abstract only | [arXiv 2605.29442](https://arxiv.org/abs/2605.29442) | 2026-12-27 |
-| 9 | The friction log idea comes from Steve Ruiz | **Unverified**: the papercuts README links his X profile and does not say friction log. Verify before presenting | [papercuts README](https://github.com/treygoff24/papercuts) | 2026-12-27 |
-| 10 | No study tests friction logs | **Unverified**: from two standard searches. Verify before presenting | web search | 2026-12-27 |
-| 11 | The loop is closed when the signal goes quiet | **Lecture-specific**. No source tool measures it | S03E05 lesson | 2026-12-27 |
+| 9 | No study tests friction logs | **Unverified**: from two standard searches. Verify before presenting | web search | 2026-12-27 |
+| 10 | The loop is closed when the signal goes quiet | **Lecture-specific**. No source tool measures it | S03E05 lesson | 2026-12-27 |
 
 ## Sources
 

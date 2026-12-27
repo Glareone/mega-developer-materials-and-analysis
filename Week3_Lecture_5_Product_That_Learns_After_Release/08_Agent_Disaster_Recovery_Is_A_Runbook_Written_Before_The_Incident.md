@@ -49,6 +49,15 @@ Kody is run by one operator, and I read its design as stated, not as proven by m
 
 This table is my proposal, built from the practices above and Lecture 5: 12.
 
+```mermaid
+flowchart LR
+    I["Incident"] --> C["Contain first:<br/>stop, revoke, pause"]
+    C --> R["Recover through a<br/>rehearsed path"]
+    R --> P["Blameless postmortem"]
+    P --> L["Lesson becomes a rule,<br/>a check or a log line"]
+    style C fill:#d44,stroke:#d44,color:#fff
+```
+
 | Situation | Contain first | Recover | Who decides |
 |---|---|---|---|
 | An agent deleted or overwrote data | Stop its session, revoke its token, pause deploys | Restore a sealed backup through the rehearsed path | Me |
@@ -84,7 +93,7 @@ I write one index and one page per scenario, separate the agent's credentials fr
 
 | # | Claim | Verdict | Source | Checked |
 |---|---|---|---|---|
-| 1 | Kody's design: separate DR account, locked buckets, signed manifests, drill before production restore | **Agrees** with its docs, as a statement of design. Kody itself says items are unproven until the evidence log shows them | [Kody DR](https://github.com/kody-hq/kody/blob/main/docs/contributing/disaster-recovery.md) | 2026-12-27 |
+| 1 | Kody's design: separate DR account, locked buckets, signed manifests, drill before production restore, a key escrow test proven on 2026-08-07, and a CI rule that rejects destructive deletion commands in workflows unless an operator triggers them | **Agrees** with its docs, as a statement of design. Kody itself says items are unproven until the evidence log shows them | [Kody DR](https://github.com/kody-hq/kody/blob/main/docs/contributing/disaster-recovery.md) | 2026-12-27 |
 | 2 | A restore drill failed on 2026-11-15 on one table | **Agrees**, from Kody's evidence log | [Evidence log](https://github.com/kody-hq/kody/blob/main/docs/contributing/disaster-recovery/evidence-log.md) | 2026-12-27 |
 | 3 | A postmortem is a blameless written record with impact, actions, causes and follow-ups | **Agrees** | [Google SRE book](https://sre.google/sre-book/postmortem-culture/) | 2026-12-27 |
 | 4 | NIST places incident response inside the CSF 2.0 risk management functions | **Unverified**: only the abstract was readable. Verify before presenting | [NIST SP 800-61r3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | 2026-12-27 |
