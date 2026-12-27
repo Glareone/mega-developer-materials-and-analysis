@@ -2,7 +2,7 @@
 
 > The merge is a point on a line, and what I owe after it is as long as what I do before it: revert, flag, rollout, rollback or a log of agent actions.
 
-Related: [02 Before the merge](02_Merge_Review_Second_Pair_Of_Eyes.md) · [11 Reviewer agent](11_Reviewer_Agent_And_Revision_Loop.md) · [03 The gap](03_The_Gap_Build_Speed_Vs_Keeping_Up.md)
+Related: [02 Before the merge](02_Merge_Review_Second_Pair_Of_Eyes.md) · [11 Reviewer agent](11_Reviewer_Agent_And_Revision_Loop.md) · [03 The gap](03_The_Gap_Build_Speed_Vs_Keeping_Up.md) · [W3 L5 08 Agent disaster recovery](../Week3_Lecture_5_Product_That_Learns_After_Release/08_Agent_Disaster_Recovery_Is_A_Runbook_Written_Before_The_Incident.md)
 
 Source: S01E05 transcript and the lecturer's sketch, and the pages in Sources. Checked 2026-11-09.
 
