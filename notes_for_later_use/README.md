@@ -17,7 +17,7 @@ flowchart LR
     E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     E8["S03E03 reminders (1)"] --> L8["Week 3, Lecture 3: AI-native product development"]
     E9["S03E04 reminders (4)"] --> L9["Week 3, Lecture 4: Verify product outcomes"]
-    E10["S03E05 reminders (5)"] --> L10["Week 3, Lecture 5: Products that learn after release"]
+    E10["S03E05 reminders (6)"] --> L10["Week 3, Lecture 5: Products that learn after release"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -184,3 +184,4 @@ Lecture README: [Week 3, Lecture 5](../Week3_Lecture_5_Product_That_Learns_After
 | [2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md](2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md) | Run a weekly compaction and review pass | One scheduled run over problems, knowledge, tests and the codebase, its rules and a report-only first test | weekly run, compaction, dead code, mutation check, report | [02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) |
 | [2026-12-27-triage-signals-with-an-agent-and-resist-injection-s03e05-note-03.md](2026-12-27-triage-signals-with-an-agent-and-resist-injection-s03e05-note-03.md) | Triage bugs and feedback with an agent and resist injection | A read-only triage run, a digest with confirmed, unconfirmed and suspicious buckets, corroboration against false signals, a test with two planted signals | triage, prompt injection, lethal trifecta, corroboration, digest | [01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) |
 | [2026-12-27-langgraph-hooks-reuse-one-memory-node-safely-s03e05-note-04.md](2026-12-27-langgraph-hooks-reuse-one-memory-node-safely-s03e05-note-04.md) | Reuse one memory node from several places in a LangGraph agent | Three meanings of hook, one writer with a deterministic key, replay safety, hook order, store versus checkpointer, a retry test | LangGraph, middleware, hooks, idempotency, Redis, memory | [W2 L5 05 Guardrails](../Week2_Lecture_5_Agent_Reliability/05_Guardrails_Sit_At_Intervention_Points_Tool_Arguments_And_Egress_Matter_More_Than_Scanning_Output.md) |
+| [2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md](2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md) | Audit my signals: CI evals, cost reports, logs, transcripts and feedback | A table of what I have and check, a first-steps list, a test on ten known failures | signals, evals, traces, transcripts, cost report | [03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) |
