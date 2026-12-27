@@ -2,7 +2,7 @@
 
 > Agents need real-time data about the system, and software rarely offers it. I decide what an agent must see, then extend the system to deliver it. In the sandbox the agent drives the app and observes it. In production it only reads signals. Both feed proof and trust.
 
-Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [05 Verification evidence](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [06 Background agents](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [08 Product engineer position](08_Product_Engineer_Position_Within_Organization.md) · [Research 02: four proposals, proposal C](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md)
+Related: [04 Verification skills](04_Verification_Skills_Generate_The_Driver_And_Keep_Its_Feature_Map_Honest.md) · [05 Verification evidence](05_Verification_Skills_Evidence_When_They_Help_And_Where_They_Fail.md) · [06 Background agents](06_Background_Agents_Find_Edge_Cases_And_I_Keep_The_Plan_Under_Control.md) · [08 Product engineer position](08_Product_Engineer_Position_Within_Organization.md) · [Research 02: four proposals, proposal C](../real_researchers/01_Why_Clients_Pay_For_A_Personalized_Agent/02_Four_Proposals_To_Make_The_Agent_Worth_Paying_For.md) · [W3 L5 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md)
 
 Source: S03E03 lesson, section "Feedback" and its figure 9, and the vendor pages linked in the fact-check, read 2026-12-19. I ran nothing.
 

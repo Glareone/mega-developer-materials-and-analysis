@@ -17,6 +17,7 @@ flowchart LR
     E7["S03E02 reminders (16)"] --> L7["Week 3, Lecture 2: SDLC development environment"]
     E8["S03E03 reminders (1)"] --> L8["Week 3, Lecture 3: AI-native product development"]
     E9["S03E04 reminders (4)"] --> L9["Week 3, Lecture 4: Verify product outcomes"]
+    E10["S03E05 reminders (3)"] --> L10["Week 3, Lecture 5: Products that learn after release"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -171,3 +172,13 @@ Lecture README: [Week 3, Lecture 4](../Week3_Lecture_4_Verify_Outcome/README.md)
 | [2026-12-20-use-system-diff-on-my-repos-s03e04-note-04.md](2026-12-20-use-system-diff-on-my-repos-s03e04-note-04.md) | Use the system-diff skill on my repos | Check upstream for a newer version, run it on this repo's lecture branch, then on three work PRs of different levels and compare with the raw diff | system diff, skill, PR review, level | 04 |
 | [2026-12-20-adjust-my-r1-r4-matrix-s03e04-note-03.md](2026-12-20-adjust-my-r1-r4-matrix-s03e04-note-03.md) | Adjust my R1 to R4 matrix | R3 for multi-service changes confirmed by an engineer, R4 for one-way changes (migration, onboarding, offboarding) that a feature flag cannot cover, and the five questions to settle first | R1 to R4, one-way door, contract, feature flag | 03 |
 | [2026-12-20-write-a-polyglot-quality-gate-script-s03e04-note-05.md](2026-12-20-write-a-polyglot-quality-gate-script-s03e04-note-05.md) | Write a quality gate script for Python, C# and TypeScript | Pin the packages per language, write one script that runs the base gate side by side with one verdict, add the R-level extras, and prove each check fails on a deliberately broken example | quality gate, ruff, mypy, dotnet format, pip-audit, final check | 05 |
+
+## S03E05: products that learn after release
+
+Lecture README: [Week 3, Lecture 5](../Week3_Lecture_5_Product_That_Learns_After_Release/README.md)
+
+| File | Name | What to review | Keywords | Note |
+|---|---|---|---|---|
+| [2026-12-27-compact-my-memory-file-in-the-work-repo-s03e05-note-02.md](2026-12-27-compact-my-memory-file-in-the-work-repo-s03e05-note-02.md) | Compact the memory and changelog file in my work repository | Move history to an archive, keep state and open gaps, add a compaction rule and test it on one real task | memory file, changelog, compaction, archive, context size | [02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) |
+| [2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md](2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md) | Make my repositories self-driven by resolving friction | The parts a repo must hold, three loops, first steps per repository, a test on three real blockers | self-driven repo, friction, loops, AGENTS.md map, owner | [01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) |
+| [2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md](2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md) | Run a weekly compaction and review pass | One scheduled run over problems, knowledge, tests and the codebase, its rules and a report-only first test | weekly run, compaction, dead code, mutation check, report | [02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md) |

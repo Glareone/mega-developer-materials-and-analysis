@@ -2,6 +2,20 @@
 
 What's done, what's in progress, and what gaps remain. This is the only place that tracks the state of the knowledge base. See [AGENTS.md](AGENTS.md).
 
+## Week 3 Lecture 5 — Products that learn after release (in progress)
+
+### Done
+
+- **01 Friction loop** (2026-12-27) — the five-step loop (catch, filter, route, fix at the contract, measure), checked against Kody's `friction-log.md`, issue 2966, PR 2986 and ADR 0056 read through `gh`, OpenAI's harness-engineering post, the open-seo and papercuts tools, and the abstract of arXiv 2605.29442. The lesson's "issues labeled friction, daily sweep" is outdated: the current doc files cards on a board with nightly triage. Folder README with the lecture map slide, root README rows, back-links in six notes.
+- **02 Weekly deletion run** (2026-12-27) — scheduled night run that finds deletable code with an analyzer and leaves small proposals: why code piles up (arXiv 2602.17091, OpenAI, GitClear), three kinds of proposal, safety rules from Uber AutoClean and GitHub's dead-code agent, runners compared (Claude Code scheduled tasks read in full; Codex, LangSmith and Pi from summaries).
+- **Reminders** (2026-12-27) — three, indexed in `notes_for_later_use/README.md` and the lecture README: compact the memory and changelog file in my work repository (state in the main file, history in an archive, a rule and a test); make my repositories self-driven by resolving friction (parts, three loops, a test on three blockers); run a weekly compaction and review pass (problems, knowledge, tests, codebase, report-only first run).
+
+### Gaps
+
+- Notes still to write: the signal-to-reply bug-report workflow and prompt-injection limits, observation primitives, synthesis, decisions, deleting what loops leave behind.
+- Unverified: Steve Ruiz as the origin of the friction log, that no study tests friction logs, GitClear's figures, and the Codex, LangSmith and Pi scheduling details (summaries only).
+- The audio transcript was not read.
+
 ## Week 3 Lecture 4 — Verifying product outcomes (in progress)
 
 ### Done
