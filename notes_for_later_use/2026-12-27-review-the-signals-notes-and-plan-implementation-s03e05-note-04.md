@@ -4,7 +4,7 @@ Date: 2026-12-27
 Topic: one place to come back to all the S03E05 notes on signals, review them together, and decide how to build them in my repositories
 Lecture: S03E05 Products that learn after release, the Signals section and its bug-report example
 
-Related: [S03E05 03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) · [S03E05 04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md)
+Related: [S03E05 03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) · [S03E05 04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) · [S03E05 05 When the agent stops](../Week3_Lecture_5_Product_That_Learns_After_Release/05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) · [S03E05 01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md) · [S03E05 02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md)
 
 I want to read these notes again in one sitting, check that they agree with each other, and write a plan for what I build first. I do this before I build anything.
 
@@ -16,6 +16,7 @@ I want to read these notes again in one sitting, check that they agree with each
 | [04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) | Are the eight properties of a proper signal and the handoff per step realistic for my first source? |
 | [Reminder: audit my signals](2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md) | What did the audit of ten known failures show? |
 | [Reminder: triage and injection](2026-12-27-triage-signals-with-an-agent-and-resist-injection-s03e05-note-03.md) | Does read-only triage with evidence buckets hold up on real signals? |
+| [05 When the agent stops](../Week3_Lecture_5_Product_That_Learns_After_Release/05_Agent_Stops_For_Me_Only_When_No_Safe_Fix_Exists.md) | Do my three tests (evidence, completeness, other features) have checks behind them, and where does an answer become a rule? |
 | [01 Friction loop](../Week3_Lecture_5_Product_That_Learns_After_Release/01_Friction_Loop_Turns_Blockers_Into_Fixes.md), [reminder: self-driven repos](2026-12-27-make-my-repos-self-driven-resolve-friction-s03e05-note-01.md) | Where do friction entries live, and who owns each contract? |
 | [02 Weekly night run](../Week3_Lecture_5_Product_That_Learns_After_Release/02_Weekly_Night_Run_Proposes_What_To_Delete.md), [reminder: weekly pass](2026-12-27-weekly-compaction-and-review-run-s03e05-note-02.md) | Does a cloud run fit, and does AGENTS.md load there? |
 
