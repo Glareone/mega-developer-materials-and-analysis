@@ -43,8 +43,36 @@ flowchart LR
 
 Run it once as a report on one repository, with no changes made. Pass: at least half of the proposals are ones I would accept, no proposal is wrong in a way that loses behavior, and I know what the run cost in time and usage. Then allow it to open small deletion PRs for one area only.
 
+## Can it run in the cloud, or only locally?
+
+It can run in a Claude Code cloud scheduled task, which is in research preview. Source: the Claude Code docs on scheduled tasks, cloud sessions and cloud environments, read 2026-12-27. The catch is that every run starts from a fresh clone on an Ubuntu VM, so the process must live in the repo, not on my machine.
+
+| In the cloud run | What it means for this pass |
+|---|---|
+| A fresh clone each run, with no gitignored files, no `.env`, no `~/.claude` | Everything the run needs is committed: the prompt as a repo skill, the analyzer config, the list of rejected proposals, the archive |
+| Node 22 and 24, Python with ruff, mypy and pytest, and Go are installed. The .NET SDK is not | A setup script installs it. It should finish in about five minutes, or the environment is not cached. The cache lasts about two days, so a weekly run probably reruns it. nuget.org is on the allowlist |
+| Network is Limited by default, with package managers allowed. GitHub is reachable at every level | Add domains for any analyzer that needs them. The new policy applies from the next run |
+| `gh` is installed, but GraphQL is blocked, so `gh pr` and `gh issue` return 403 | Use `gh api` with REST. Creating an issue or PR that way is not documented, so I test it first |
+| Pushes go to a `claude/` branch, branch deletions are rejected, and branch rules on GitHub decide the rest | The run proposes on a branch and I merge. Protect the default branch |
+| The repo's CLAUDE.md, rules, skills, agents and hooks load. Personal settings and `allow` rules do not. AGENTS.md is not mentioned in the docs | Keep the weekly pass as a repo skill, and keep CLAUDE.md importing AGENTS.md. Verify the import in a first run |
+| 4 vCPUs, 16 GB RAM, 30 GB disk. A foreground command waits 2 minutes by default and up to 10 | A mutation check may be too slow. Run it per area, in the background, or only on files changed this week |
+| Nothing carries over between runs except the setup cache and what I push | State is files in the repo: the rejected list, a last-run date, the archive |
+| Each run is its own session on claude.ai/code. No notification setting is documented. A connector such as Slack can post | The morning report is a draft PR with a report file, or a Slack message. I test which one I actually see |
+| The run acts as me, all my connectors are on by default, and environment variables are visible to anyone using the environment | Remove connectors the task does not need. Keep secrets as network secrets |
+| Team and Enterprise need an Owner to enable scheduled tasks. Zero Data Retention organizations cannot use cloud sessions | At work, check the organization's policy and approved providers before anything runs |
+
+Alternatives when the cloud does not fit: a self-hosted environment (my runner image, so .NET can be installed, with no network secrets; I did not read its pages), a desktop scheduled task that runs on my machine (not read), or a scheduled workflow in the repository, as in GitHub's dead-code agent.
+
+### First cloud test
+
+1. A repo skill `weekly-review` that writes one report file and nothing else.
+2. A setup script that installs only the analyzers I use.
+3. A weekly schedule, at a minute that is not the hour, for example `7 2 * * 1` in UTC.
+4. Check, in this order: the skill loads, the analyzers run, the run can create a draft PR or issue, the setup stays under five minutes, and the report reaches me.
+
 ## Open questions
 
-- Which runner: a Claude Code cloud scheduled task (it acts as me), or a scheduled workflow in the repo?
+- Does AGENTS.md load in a cloud run through CLAUDE.md, and can the run create a draft PR or issue with `gh api`?
+- Is a cloud session allowed on my work repository at all?
 - Which dead-code analyzer fits each of Python, C# and TypeScript?
 - What is the first measure of "simpler": lines, flags, or the time an agent needs for the same task?

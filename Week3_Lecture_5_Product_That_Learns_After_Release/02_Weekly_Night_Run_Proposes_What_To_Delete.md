@@ -69,7 +69,7 @@ SmellBench reports that the best agent eliminated only 50.34 of smell eliminatio
 
 | Runner | Fit | Limits I found |
 |---|---|---|
-| Claude Code cloud scheduled task | Weekly preset or a custom cron (UTC), clones the repo each run, works while my laptop is off | Research preview. No run more often than hourly. 100 scheduled runs per hour per account. Commits and PRs carry my GitHub identity. No inbox: results are in History |
+| Claude Code cloud scheduled task | Weekly preset or a custom cron (UTC), clones the repo each run, works while my laptop is off | Research preview. Fresh clone each run, .NET not preinstalled, setup script cached about two days. No run more often than hourly. 100 scheduled runs per hour per account. Commits and PRs carry my GitHub identity. No inbox: results are in History |
 | Codex automations | Local project or a background worktree, results in a Scheduled inbox | Machine and app must be on. Narrowest access advised. From a page summary |
 | LangSmith cron | Cron on the Agent Server, per assistant, stateless threads | Beta for managed agents. Delete crons you no longer use, because they cost money. Search summary |
 | Pi | In-session loops only fire while Pi is open | Unattended needs OS cron, CI or a hosted runner. Community packages. Search summary |
@@ -105,7 +105,7 @@ A weekly night run with an analyzer, an agent that sorts candidates and small pr
 | 4 | Uber removed over 16,000 flags and 1,000,000 lines, with a human reviewer | **Agrees**, a vendor's own post | [Uber](https://www.uber.com/nl/en/blog/ai-code-cleanup/) | 2026-12-27 |
 | 5 | DCE-LLM reaches over 94% F1 on unused and unreachable code | **Agrees**, abstract, its own benchmark | [arXiv 2506.11076](https://arxiv.org/abs/2506.11076) | 2026-12-27 |
 | 6 | The best agent reaches 50.34 on smell elimination | **Agrees**, abstract | [arXiv 2606.05574](https://arxiv.org/abs/2606.05574) | 2026-12-27 |
-| 7 | Cloud scheduled tasks: research preview, hourly minimum, `claude/` branches, runs as me | **Agrees**, read in full | [Claude Code docs](https://code.claude.com/docs/en/routines) | 2026-12-27 |
+| 7 | Cloud scheduled tasks: research preview, hourly minimum, `claude/` branches, runs as me, a fresh VM and clone each run, GraphQL blocked for `gh` | **Agrees**, read in full | [scheduled tasks](https://code.claude.com/docs/en/routines), [cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web), [environments](https://code.claude.com/docs/en/cloud-environments) | 2026-12-27 |
 | 8 | Codex automations run locally or in a worktree and report to an inbox | **Unverified**: page summary only. Verify before presenting | [Codex automations](https://developers.openai.com/codex/app/automations) | 2026-12-27 |
 | 9 | LangSmith crons exist and need deleting when unused | **Unverified**: search summary | [LangSmith cron jobs](https://docs.langchain.com/langsmith/cron-jobs) | 2026-12-27 |
 | 10 | Pi has no official scheduler, community packages exist | **Unverified**: search summary. The "pi-until" and "pi-durable" packages named in S02E02 did not appear | [pi-loop](https://github.com/j3ssie/pi-loop) | 2026-12-27 |
