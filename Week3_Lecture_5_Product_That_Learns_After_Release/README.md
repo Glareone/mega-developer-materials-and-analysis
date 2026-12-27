@@ -23,6 +23,33 @@ The slide is the lecture map. Steps 1 to 3 are the earlier lectures: agents make
 - **Important:** the end state. I keep only product and architecture calls, and I make that possible by building the signal path, the agreement, the gates, the limits and the places where lessons go.
 - **Not important:** the speaker's picture and the slide styling.
 
+## How signals, changes and product memory connect
+
+```mermaid
+flowchart LR
+    subgraph Signals["1. Signals"]
+        S["Logs, webhooks, scans,<br/>support, sales, evals"]
+    end
+    subgraph Changes["2. Changes mapped to real problems and features"]
+        P["Problem:<br/>an issue"] --> C["Change:<br/>a pull request"] --> F["Feature:<br/>a feature map entry"]
+    end
+    subgraph Memory["3. Product memory"]
+        D["Decision records,<br/>knowledge base"]
+        E["Eval cases"]
+        X["AGENTS.md,<br/>principles, skills"]
+        V["Product vision"]
+    end
+    S --> P
+    F --> V
+    C --> D
+    C --> E
+    C --> X
+    Memory -.->|"context for the next activity"| P
+    style Memory fill:#fff,stroke:#d44
+```
+
+Signals enter as problems, every change is tied to a problem and a feature, and the lesson is written into the product memory. Details: [09](09_Every_Activity_Ends_With_Where_Did_The_Lesson_Go.md).
+
 ## Notes
 
 | File | Name | What it covers | Keywords |
@@ -35,6 +62,8 @@ The slide is the lecture map. Steps 1 to 3 are the earlier lectures: agents make
 | [06](06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) | Agents over-build when they lack context, so I give the why first and check size against the ask | What causes the bloat, studies on patch size and degradation, a plan check, a tripwire and a size review, context to give first | over-engineering, scope creep, simplicity, tripwire, context, decision record |
 | [07](07_Returning_Signal_Reopens_The_Fix_And_I_Link_Fixes_To_Find_The_Root_Cause.md) | A returning signal reopens the earlier fix, so I link fixes to find the root cause | The lesson's recurrence slide, what the agent must do (notice, find, link, propose), Sentry and Datadog regression signals, the loop with approval and silence as proof | regression, recurrence, fix record, root cause, link, approval |
 | [08](08_Agent_Disaster_Recovery_Is_A_Runbook_Written_Before_The_Incident.md) | Agent disaster recovery is a runbook written before the incident | How control over an agent is split in five layers, what Kody's recovery document teaches, a what-to-do-when table, the evidence log, the postmortem | disaster recovery, runbook, evidence log, stop switch, restore drill, credentials |
+| [09](09_Every_Activity_Ends_With_Where_Did_The_Lesson_Go.md) | After every activity the agent asks where the lesson goes | The feedback loop, five places a lesson can go, mapping each change to a problem and a feature, guards against outside text writing to memory | feedback loop, product memory, feature map, decision record, eval case, skip |
+| [10](10_Repeated_Misses_Become_Enforcement_And_Only_A_Required_Check_Cannot_Be_Skipped.md) | A repeated miss becomes enforcement, and only a required check cannot be skipped | The ladder from an AGENTS.md line to a Stop hook, a git hook and a required CI check, one check script for ruff, mypy, ESLint, tsc and dotnet, who can bypass each layer | enforcement, Stop hook, Husky, pre-commit, CI, lint, bypass |
 
 ## Review reminders
 
