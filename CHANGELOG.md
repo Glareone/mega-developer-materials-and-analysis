@@ -2,6 +2,30 @@
 
 What's done, what's in progress, and what gaps remain. This is the only place that tracks the state of the knowledge base. See [AGENTS.md](AGENTS.md).
 
+## Week 4 Lecture 1 — Software factory (in progress)
+
+### Done
+
+- **01 Software factory** (2027-01-02) — Main and supporting agents, the five pillars, the lab, built-in branching in Pi and Claude Code against `/split`, build, adopt or buy, the Sonar-sponsored "dim factory" piece and the NBER w35275 abstract; folder README, root README rows and S04E01 reference-setup rows added.
+- **02 A site from a repo** (2027-01-02) — here.now against GitHub Pages, Cloudflare, GitLab Pages, Netlify and Vercel free tiers, Quartz, Starlight, MkDocs Material and VitePress, and an audience-first rule for publishing repo Markdown.
+- **03 The lab and testing** (2027-01-02) — how herdr-pi-lab runs a check, what it does not cover, and testing guidance from Anthropic, Playwright and StrongDM, with a minimum-stay example and starting steps.
+- **04 Isolation options** (2027-01-02) — five rungs from worktree and lab directory to OS sandbox, container, gVisor, microVM, VM and hosted sandboxes, rated by strength and setup, with how each is beaten, what passes through the wall, and next steps.
+- **05 Screenshots and video** (2027-01-02) — capture by change type, Playwright CLI and MCP, Chrome DevTools MCP, VHS, attaching with `gh --attach`, the Jira REST endpoint and the Atlassian MCP tool, and a sketch of an evidence skill.
+- **06 Herdr and the lab** (2027-01-02) — diagrams of Herdr, where agents come from, how `/lab new` grows an agent, what the lab separates, a first session and a command sheet.
+- **Note 05 renamed** (2027-01-02) to "Proof on the PR and the ticket".
+- **Reminders** (2027-01-02) — three: test my isolation, build the evidence skill, run the first lab session.
+
+### Gaps
+
+- Note 06 is untested: no command in it has been run.
+- Note 05 is untested: no command was run and no evidence skill exists yet.
+- Note 04 is untested: none of the isolation options was run for it.
+- Note 03 rests on the lab README: no lab was run and the code was not read.
+- Note 02 is untested: no account or site was created, and Quartz was not run on this repo.
+- Notes still to write: the autonomy mechanics from the lesson text (runtime, state, control, observation and recovery, the Specter example).
+- The Critic and lab experiment on RentAPlace has no results yet.
+- Not read: the S04E01 build guide, the code of the three Pi extensions, the NBER PDF (the 2,450% figure is unverified).
+
 ## Week 3 Lecture 5 — Products that learn after release (in progress)
 
 ### Done
