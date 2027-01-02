@@ -2,7 +2,7 @@
 
 > A software factory is agents placed on my team's friction. I take the harness, workspace and models from others, and I build what says what "good" means in my business: agent jobs, expectations, stop triggers and checks.
 
-Related: [W3 L2 17 AI factory and code lenses](../Week3_Lecture_2_SDLC_Development_Environment/17_AI_Factory_And_Code_Lenses.md) · [L4 13 Herdr vs Orca](../Lecture_4_Harness/13_Herdr_vs_Orca_Agent_Orchestration.md) · [L5 07 Herdr or Orca for my fleet](../Lecture_5_Workflows_not_tool_sets/07_Herdr_Or_Orca_For_My_Fleet.md)
+Related: [03 The lab and testing](03_The_Lab_Tests_What_A_User_Sees_And_Is_One_Layer.md) · [02 A site from a repo](02_A_Site_From_A_Repo_Start_With_Who_May_Read_It.md) · [W3 L2 17 AI factory and code lenses](../Week3_Lecture_2_SDLC_Development_Environment/17_AI_Factory_And_Code_Lenses.md) · [L4 13 Herdr vs Orca](../Lecture_4_Harness/13_Herdr_vs_Orca_Agent_Orchestration.md) · [L5 07 Herdr or Orca for my fleet](../Lecture_5_Workflows_not_tool_sets/07_Herdr_Or_Orca_For_My_Fleet.md)
 
 Source: the S04E01 video transcript, the Critic and lab remarks in the S04E01 lesson text, the READMEs of the lecturer's three Pi extensions, and the pages in [Sources](#sources). Checked 2027-01-02.
 

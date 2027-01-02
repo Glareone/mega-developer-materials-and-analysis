@@ -224,7 +224,7 @@ Each row opens the folder README, which has the notes grid with descriptions and
 | W3 L3 [AI-native product development](Week3_Lecture_3_AI_Native_Product_development/README.md) | Deterministic skills, several AI reviewers, verification skills, background and cloud agents | 10 |
 | W3 L4 [Verifying product outcomes](Week3_Lecture_4_Verify_Outcome/README.md) | Evidence by risk, forged proof, tickets for agents, R1–R4 and trust, system diff, quality gate | 5 |
 | W3 L5 [Products that learn after release](Week3_Lecture_5_Product_That_Learns_After_Release/README.md) | Signals, observation, synthesis, decisions and feedback loops: friction loop, weekly deletion run, signals, signal-to-reply workflow, when the agent stops, over-building agents, recurring problems, disaster recovery, feedback loop, enforcing checks | 10 |
-| W4 L1 [Software factory](Week4_Lecture_1_Software_Factory/README.md) | Main and supporting agents, the lab, build, adopt or buy, dim factory | 1 |
+| W4 L1 [Software factory](Week4_Lecture_1_Software_Factory/README.md) | Main and supporting agents, the lab, build, adopt or buy, dim factory, publishing repos as sites, testing agents | 3 |
 | W2–W3 [Review reminders](notes_for_later_use/README.md) | What I want to check or decide later, by episode | 97 |
 | Extra [Real researchers](real_researchers/README.md) | Why a client pays for my agent: market, pricing, proposals | 2 |
 | Setup | [How to start a Challenge](how-to-start-mega-dev-challenge.md), [known sign-in issues](mega-mcp-auth-issues.md) | 2 |
@@ -308,7 +308,7 @@ The tools and workflows the lecturer names across the lectures. They are the lec
 | S04E01 | [Herdr desktop app](https://github.com/herdrdev/herdr-app), [Pi](https://github.com/earendil-works/pi) | Workspace and harness for the software factory | [W4 L1 01](Week4_Lecture_1_Software_Factory/01_Buy_The_Factory_Parts_Build_Its_Judgment.md) |
 | S04E01 | [herdr-pi-split](https://github.com/johnlindquist/herdr-pi-split), [herdr-pi-lab](https://github.com/johnlindquist/herdr-pi-lab), [herdr-pi-role](https://github.com/johnlindquist/herdr-pi-role) | Pi extensions for `/split`, `/lab` and `/agent` | [W4 L1 01](Week4_Lecture_1_Software_Factory/01_Buy_The_Factory_Parts_Build_Its_Judgment.md) |
 | S04E01 | [RentAPlace](https://github.com/johnlindquist/rentaplace) | Sample vacation rental app the factory grows around | [W4 L1 01](Week4_Lecture_1_Software_Factory/01_Buy_The_Factory_Parts_Build_Its_Judgment.md) |
-| S04E01 | [here.now](https://here.now/) | Static hosting for snapshot pages from a side conversation | Not yet covered |
+| S04E01 | [here.now](https://here.now/) | Static hosting for snapshot pages from a side conversation | [W4 L1 02](Week4_Lecture_1_Software_Factory/02_A_Site_From_A_Repo_Start_With_Who_May_Read_It.md) |
 | S04E01 | [celld](https://github.com/denoland/celld), [Specter](https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/specter) | Self-hosted runtime and the lesson text's example background agent | Not yet covered |
 
 <details>
