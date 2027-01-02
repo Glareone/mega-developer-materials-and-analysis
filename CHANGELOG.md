@@ -2,6 +2,18 @@
 
 What's done, what's in progress, and what gaps remain. This is the only place that tracks the state of the knowledge base. See [AGENTS.md](AGENTS.md).
 
+## Week 4 Lecture 1 — Software factory (in progress)
+
+### Done
+
+- **01 Software factory** (2027-01-02) — Main and supporting agents, the five pillars, the lab, built-in branching in Pi and Claude Code against `/split`, build, adopt or buy, the Sonar-sponsored "dim factory" piece and the NBER w35275 abstract; folder README, root README rows and S04E01 reference-setup rows added.
+
+### Gaps
+
+- Notes still to write: the autonomy mechanics from the lesson text (runtime, state, control, observation and recovery, the Specter example).
+- The Critic and lab experiment on RentAPlace has no results yet.
+- Not read: the S04E01 build guide, the code of the three Pi extensions, the NBER PDF (the 2,450% figure is unverified).
+
 ## Week 3 Lecture 5 — Products that learn after release (in progress)
 
 ### Done
