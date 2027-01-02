@@ -18,6 +18,7 @@ flowchart LR
     E8["S03E03 reminders (1)"] --> L8["Week 3, Lecture 3: AI-native product development"]
     E9["S03E04 reminders (4)"] --> L9["Week 3, Lecture 4: Verify product outcomes"]
     E10["S03E05 reminders (8)"] --> L10["Week 3, Lecture 5: Products that learn after release"]
+    E11["S04E01 reminders (3)"] --> L11["Week 4, Lecture 1: Software factory"]
     style E5 fill:#d44,stroke:#d44,color:#fff
 ```
 
@@ -187,3 +188,13 @@ Lecture README: [Week 3, Lecture 5](../Week3_Lecture_5_Product_That_Learns_After
 | [2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md](2026-12-27-audit-my-signals-evals-cost-logs-and-feedback-s03e05-note-03.md) | Audit my signals: CI evals, cost reports, logs, transcripts and feedback | A table of what I have and check, a first-steps list, a test on ten known failures | signals, evals, traces, transcripts, cost report | [03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md) |
 | [2026-12-27-review-the-signals-notes-and-plan-implementation-s03e05-note-04.md](2026-12-27-review-the-signals-notes-and-plan-implementation-s03e05-note-04.md) | Review the signals notes and plan how to implement them | One list of the signals notes and reminders with a check for each, a seven-stage build order with pass conditions, the decisions to make first | signals, review, implementation plan, build order | [03 Signals](../Week3_Lecture_5_Product_That_Learns_After_Release/03_Signals_Come_From_Real_Use_And_Each_Needs_A_Question_Trust_And_Decision.md), [04 Signal to reply](../Week3_Lecture_5_Product_That_Learns_After_Release/04_Signal_To_Reply_Needs_A_Verified_Door_And_Checkable_Handoffs.md) |
 | [2026-12-27-add-a-simplicity-check-to-my-agent-workflow-s03e05-note-06.md](2026-12-27-add-a-simplicity-check-to-my-agent-workflow-s03e05-note-06.md) | Add a simplicity check to my agent workflow | Measure the bloat in my last ten agent changes, try the minimal-change line, a scope challenge, a tripwire and decision records | over-engineering, simplicity, tripwire, scope | [06 Agents over-build](../Week3_Lecture_5_Product_That_Learns_After_Release/06_Agents_Over_Build_So_I_Give_Context_First_And_Check_Size_Against_The_Ask.md) |
+
+## S04E01: software factory
+
+Lecture README: [Week 4, Lecture 1](../Week4_Lecture_1_Software_Factory/README.md)
+
+| File | Name | What to review | Keywords | Note |
+|---|---|---|---|---|
+| [2027-01-02-try-my-isolation-options-and-try-to-beat-them-s04e01-note-04.md](2027-01-02-try-my-isolation-options-and-try-to-beat-them-s04e01-note-04.md) | Try to beat my own isolation | Test what my walls stop and pick a rung per kind of work | isolation, sandbox, orchestrator, worktree | [04](../Week4_Lecture_1_Software_Factory/04_Isolation_Options_The_Wall_And_What_I_Let_Through_It.md) |
+| [2027-01-02-build-an-evidence-skill-for-pr-and-jira-s04e01-note-05.md](2027-01-02-build-an-evidence-skill-for-pr-and-jira-s04e01-note-05.md) | Build an evidence skill for PR and Jira | Run the capture commands on one flow and attach the result | evidence, video, Playwright, Jira, gh | [05](../Week4_Lecture_1_Software_Factory/05_Proof_On_The_PR_And_Ticket_Screenshots_Video_Trace.md) |
+| [2027-01-02-run-my-first-herdr-lab-session-s04e01-note-06.md](2027-01-02-run-my-first-herdr-lab-session-s04e01-note-06.md) | Run my first Herdr lab session | Follow the first session, count passes and cost | Herdr, lab, Critic, first run | [06](../Week4_Lecture_1_Software_Factory/06_Herdr_Arranges_Agents_And_The_Lab_Proves_Them.md) |

@@ -2,7 +2,7 @@
 
 > `/lab` runs an agent or tool in a separate workspace, types like a user, and judges only what is on screen against expectations I wrote first. It proves behaviour. It does not review code, and it does not replace unit tests.
 
-Related: [01 Software factory: buy the parts, build the judgment](01_Buy_The_Factory_Parts_Build_Its_Judgment.md) · [W2 L5 Agent reliability](../Week2_Lecture_5_Agent_Reliability/README.md) · [W3 L4 Verifying product outcomes](../Week3_Lecture_4_Verify_Outcome/README.md)
+Related: [06 Herdr and the lab](06_Herdr_Arranges_Agents_And_The_Lab_Proves_Them.md) · [05 Screenshots and video](05_Proof_On_The_PR_And_Ticket_Screenshots_Video_Trace.md) · [04 Isolation](04_Isolation_Options_The_Wall_And_What_I_Let_Through_It.md) · [01 Software factory: buy the parts, build the judgment](01_Buy_The_Factory_Parts_Build_Its_Judgment.md) · [W2 L5 Agent reliability](../Week2_Lecture_5_Agent_Reliability/README.md) · [W3 L4 Verifying product outcomes](../Week3_Lecture_4_Verify_Outcome/README.md)
 
 Source: the S04E01 video transcript, the [herdr-pi-lab README](https://github.com/johnlindquist/herdr-pi-lab), and the pages in the fact-check table. Checked 2027-01-02. I read the README, not the code, and ran no lab.
 

@@ -224,8 +224,8 @@ Each row opens the folder README, which has the notes grid with descriptions and
 | W3 L3 [AI-native product development](Week3_Lecture_3_AI_Native_Product_development/README.md) | Deterministic skills, several AI reviewers, verification skills, background and cloud agents | 10 |
 | W3 L4 [Verifying product outcomes](Week3_Lecture_4_Verify_Outcome/README.md) | Evidence by risk, forged proof, tickets for agents, R1–R4 and trust, system diff, quality gate | 5 |
 | W3 L5 [Products that learn after release](Week3_Lecture_5_Product_That_Learns_After_Release/README.md) | Signals, observation, synthesis, decisions and feedback loops: friction loop, weekly deletion run, signals, signal-to-reply workflow, when the agent stops, over-building agents, recurring problems, disaster recovery, feedback loop, enforcing checks | 10 |
-| W4 L1 [Software factory](Week4_Lecture_1_Software_Factory/README.md) | Main and supporting agents, the lab, build, adopt or buy, dim factory, publishing repos as sites, testing agents | 3 |
-| W2–W3 [Review reminders](notes_for_later_use/README.md) | What I want to check or decide later, by episode | 97 |
+| W4 L1 [Software factory](Week4_Lecture_1_Software_Factory/README.md) | Main and supporting agents, the lab, build, adopt or buy, dim factory, publishing repos as sites, testing agents, isolation, visual evidence, Herdr and the lab | 6 |
+| W2–W4 [Review reminders](notes_for_later_use/README.md) | What I want to check or decide later, by episode | 100 |
 | Extra [Real researchers](real_researchers/README.md) | Why a client pays for my agent: market, pricing, proposals | 2 |
 | Setup | [How to start a Challenge](how-to-start-mega-dev-challenge.md), [known sign-in issues](mega-mcp-auth-issues.md) | 2 |
 
@@ -299,7 +299,7 @@ The tools and workflows the lecturer names across the lectures. They are the lec
 | S03E03 | The speaker's `ship` package | Walks the steps to merge and deploy | [W3 L3 01](Week3_Lecture_3_AI_Native_Product_development/01_PR_Review_Deterministic_Skills.md) (package not read) |
 | S03E04 | [Kody validate workflow](https://github.com/kody-hq/kody/blob/main/.github/workflows/validate.yml) | About 30 deterministic checks as one quality gate on GitHub Actions | [W3 L4 05](Week3_Lecture_4_Verify_Outcome/05_Quality_Gate_By_R_Level.md) |
 | S03E04 | [/system-diff skill](https://github.com/overment/skills/tree/main/skills/system-diff) | Builds a system diff page for one PR: answer, decisions, map, parts, files | [W3 L4 04](Week3_Lecture_4_Verify_Outcome/04_System_Diff_Skill.md) |
-| S03E04 | [VMPal](https://vmpal.com/) | Virtual machines on Apple silicon for GUI tests an agent can drive | Not yet covered |
+| S03E04 | [VMPal](https://vmpal.com/) | Virtual machines on Apple silicon for GUI tests an agent can drive | [W4 L1 04](Week4_Lecture_1_Software_Factory/04_Isolation_Options_The_Wall_And_What_I_Let_Through_It.md) |
 | S03E04 | [Clerk](https://clerk.com/) | Sign-in service the lab tests with a special mode | [L4 09](Lecture_4_Harness/09_Teamwork_Knowledge_Base_Tool_Stack.md) (as part of the stack, the test mode is not covered) |
 | S03E04 | [Superwhisper](https://superwhisper.com/) | Voice notes with comments on a system diff | Not yet covered |
 | S03E04 | [Claude Code cloud routines](https://code.claude.com/docs/en/routines) | Scheduled or event-triggered routines that read job history | [L5 04](Lecture_5_Workflows_not_tool_sets/04_Executable_Markdown_Skills_As_Programs.md) (scheduled prompts) |
